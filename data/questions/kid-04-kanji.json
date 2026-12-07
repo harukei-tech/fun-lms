@@ -1,0 +1,1524 @@
+[
+  {
+    "id": "k-0132",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「山」は なんと よむ？",
+    "choices": [
+      "やま",
+      "かわ",
+      "いし"
+    ],
+    "answer": "やま",
+    "hint": "とがった おやまの かたちに にて いるね。"
+  },
+  {
+    "id": "k-0133",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「川」は なんと よむ？",
+    "choices": [
+      "た",
+      "かわ",
+      "やま"
+    ],
+    "answer": "かわ",
+    "hint": "3本の せんは、ながれる みずの ようす だよ。"
+  },
+  {
+    "id": "k-0134",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「花」は なんと よむ？",
+    "choices": [
+      "くさ",
+      "き",
+      "はな"
+    ],
+    "answer": "はな",
+    "hint": "あかや きいろに さく ものだよ。"
+  },
+  {
+    "id": "k-0135",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「雨」は なんと よむ？",
+    "choices": [
+      "あめ",
+      "そら",
+      "くも"
+    ],
+    "answer": "あめ",
+    "hint": "なかの てんてんは、ふって くる みずの つぶ だよ。"
+  },
+  {
+    "id": "k-0136",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「森」は なんと よむ？",
+    "choices": [
+      "はやし",
+      "もり",
+      "き"
+    ],
+    "answer": "もり",
+    "hint": "木が 2つで はやし。木が 3つ あつまると…？"
+  },
+  {
+    "id": "k-0137",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「空」は なんと よむ？",
+    "choices": [
+      "うみ",
+      "そら",
+      "あめ"
+    ],
+    "answer": "そら",
+    "hint": "上を 見あげると 見える、あおい ところ だよ。"
+  },
+  {
+    "id": "k-0138",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「一つ」は なんと よむ？",
+    "choices": [
+      "いちつ",
+      "ひとつ",
+      "いっつ"
+    ],
+    "answer": "ひとつ",
+    "hint": "ものを かぞえる とき、ひとつ、ふたつ…と いうね。"
+  },
+  {
+    "id": "k-0139",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「出る」は なんと よむ？",
+    "choices": [
+      "でる",
+      "はいる",
+      "たつ"
+    ],
+    "answer": "でる",
+    "hint": "そとへ いく ことを なんと いうかな？"
+  },
+  {
+    "id": "k-0140",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「火よう日」は なんと よむ？",
+    "choices": [
+      "ひようび",
+      "かようび",
+      "すいようび"
+    ],
+    "answer": "かようび",
+    "hint": "げつ、か、すい、もく…。月よう日の つぎの 日 だよ。"
+  },
+  {
+    "id": "k-0141",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "「三月」は なんと よむ？",
+    "choices": [
+      "さんげつ",
+      "みつき",
+      "さんがつ"
+    ],
+    "answer": "さんがつ",
+    "hint": "1年の 3ばんめの 月の よびかた だよ。"
+  },
+  {
+    "id": "k-0142",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「大きい」は なんと よむ？",
+    "choices": [
+      "おおきい",
+      "だいきい",
+      "ちいさい"
+    ],
+    "answer": "おおきい",
+    "hint": "「大」は、人が 手と 足を ひろげた かたち だよ。"
+  },
+  {
+    "id": "k-0143",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "「先生」は なんと よむ？",
+    "choices": [
+      "さきせい",
+      "せんせい",
+      "せんしょう"
+    ],
+    "answer": "せんせい",
+    "hint": "がっこうで べんきょうを おしえて くれる 人 だよ。"
+  },
+  {
+    "id": "k-0144",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「やま」を かんじで かくと どれ？",
+    "choices": [
+      "山",
+      "出",
+      "川"
+    ],
+    "answer": "山",
+    "hint": "まんなかが いちばん たかい かんじ だよ。"
+  },
+  {
+    "id": "k-0145",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「き」を かんじで かくと どれ？（にわに はえて いる き）",
+    "choices": [
+      "本",
+      "木",
+      "林"
+    ],
+    "answer": "木",
+    "hint": "ねっこと えだの ある かたち。1本だけの き だよ。"
+  },
+  {
+    "id": "k-0146",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「め」を かんじで かくと どれ？（かおに ある め）",
+    "choices": [
+      "月",
+      "日",
+      "目"
+    ],
+    "answer": "目",
+    "hint": "なかに よこぼうが 2本 ある、たてながの かんじ だよ。"
+  },
+  {
+    "id": "k-0147",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「みみ」を かんじで かくと どれ？",
+    "choices": [
+      "耳",
+      "目",
+      "手"
+    ],
+    "answer": "耳",
+    "hint": "目と にて いるけど、下の ほうが すこし ちがうよ。"
+  },
+  {
+    "id": "k-0148",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「いぬ」を かんじで かくと どれ？",
+    "choices": [
+      "大",
+      "犬",
+      "太"
+    ],
+    "answer": "犬",
+    "hint": "「大」の 右上に てんが ある かんじ だよ。"
+  },
+  {
+    "id": "k-0149",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "「ひだり」を かんじで かくと どれ？",
+    "choices": [
+      "右",
+      "石",
+      "左"
+    ],
+    "answer": "左",
+    "hint": "右は 下が「口」。ひだりは 下が「エ」の かたち だよ。"
+  },
+  {
+    "id": "k-0150",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「しろ」を かんじで かくと どれ？",
+    "choices": [
+      "白",
+      "百",
+      "日"
+    ],
+    "answer": "白",
+    "hint": "「日」の 上に ちょんと てんが ある かんじ だよ。"
+  },
+  {
+    "id": "k-0151",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「むし」を かんじで かくと どれ？",
+    "choices": [
+      "中",
+      "虫",
+      "口"
+    ],
+    "answer": "虫",
+    "hint": "「中」の 下に、むしの あしの ような かたちが あるよ。"
+  },
+  {
+    "id": "k-0152",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "「ゆう」を かんじで かくと どれ？（ゆうがたの ゆう）",
+    "choices": [
+      "名",
+      "夕",
+      "多"
+    ],
+    "answer": "夕",
+    "hint": "ゆうがたの 「ゆう」。お月さまに にた かたち だよ。"
+  },
+  {
+    "id": "k-0153",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「あか」を かんじで かくと どれ？",
+    "choices": [
+      "青",
+      "赤",
+      "白"
+    ],
+    "answer": "赤",
+    "hint": "しんごうの 「とまれ」の いろ だよ。"
+  },
+  {
+    "id": "k-0154",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき",
+      "おくりがな"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「やすむ」を かんじで かくと どれ？",
+    "choices": [
+      "休む",
+      "体む",
+      "木む"
+    ],
+    "answer": "休む",
+    "hint": "人が 木に よりかかって やすんで いる かたち だよ。"
+  },
+  {
+    "id": "k-0155",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "「ちから」を かんじで かくと どれ？",
+    "choices": [
+      "刀",
+      "九",
+      "力"
+    ],
+    "answer": "力",
+    "hint": "うでに ちからこぶを つくった ような かたち だよ。"
+  },
+  {
+    "id": "k-0156",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「天気」は なんと よむ？",
+    "choices": [
+      "てんけ",
+      "てんき",
+      "あまぎ"
+    ],
+    "answer": "てんき",
+    "hint": "はれ・くもり・あめ の ことを なんと いうかな？"
+  },
+  {
+    "id": "k-0157",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「教室」は なんと よむ？",
+    "choices": [
+      "きょうしつ",
+      "おしえしつ",
+      "きょうしち"
+    ],
+    "answer": "きょうしつ",
+    "hint": "がっこうで じゅぎょうを うける へや だよ。"
+  },
+  {
+    "id": "k-0158",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「電車」は なんと よむ？",
+    "choices": [
+      "てんしゃ",
+      "でんくるま",
+      "でんしゃ"
+    ],
+    "answer": "でんしゃ",
+    "hint": "せんろの 上を はしる のりもの だよ。"
+  },
+  {
+    "id": "k-0159",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「朝ごはん」は なんと よむ？",
+    "choices": [
+      "ひるごはん",
+      "あさごはん",
+      "ちょうごはん"
+    ],
+    "answer": "あさごはん",
+    "hint": "おきて すぐに たべる ごはん だよ。"
+  },
+  {
+    "id": "k-0160",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「明るい」は なんと よむ？",
+    "choices": [
+      "あかるい",
+      "めいるい",
+      "あきるい"
+    ],
+    "answer": "あかるい",
+    "hint": "「日」と「月」で、ひかって いる ようす だよ。"
+  },
+  {
+    "id": "k-0161",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "「新しい」は なんと よむ？",
+    "choices": [
+      "しんしい",
+      "あらたしい",
+      "あたらしい"
+    ],
+    "answer": "あたらしい",
+    "hint": "「ふるい」の はんたいの ことば だよ。"
+  },
+  {
+    "id": "k-0162",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「売る」は なんと よむ？",
+    "choices": [
+      "かう",
+      "うる",
+      "ばいる"
+    ],
+    "answer": "うる",
+    "hint": "おみせの 人が、しなものを わたして おかねを もらう ことだよ。"
+  },
+  {
+    "id": "k-0163",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「歌う」は なんと よむ？",
+    "choices": [
+      "うたう",
+      "おどる",
+      "かう"
+    ],
+    "answer": "うたう",
+    "hint": "おんがくの じかんに、こえを だして する ことだよ。"
+  },
+  {
+    "id": "k-0164",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「毎日」は なんと よむ？",
+    "choices": [
+      "まいび",
+      "まいにち",
+      "ごとにち"
+    ],
+    "answer": "まいにち",
+    "hint": "「日」を「にち」と よむ ことばだよ。"
+  },
+  {
+    "id": "k-0165",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "「東西南北」は なんと よむ？",
+    "choices": [
+      "とうざいなんぼく",
+      "とうさいなんほく",
+      "ひがしにしみなみきた"
+    ],
+    "answer": "とうざいなんぼく",
+    "hint": "4つの ほうがくを まとめた ことば。おとで よむよ。"
+  },
+  {
+    "id": "k-0166",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「話す」は なんと よむ？",
+    "choices": [
+      "わす",
+      "はなす",
+      "かたす"
+    ],
+    "answer": "はなす",
+    "hint": "くちで ことばを いう ことだよ。"
+  },
+  {
+    "id": "k-0167",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「弟」は なんと よむ？",
+    "choices": [
+      "あに",
+      "いもうと",
+      "おとうと"
+    ],
+    "answer": "おとうと",
+    "hint": "じぶんより 年下の おとこの きょうだい だよ。"
+  },
+  {
+    "id": "k-0168",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「あに」を かんじで かくと どれ？",
+    "choices": [
+      "兄",
+      "弟",
+      "姉"
+    ],
+    "answer": "兄",
+    "hint": "「口」の 下に 「儿（ひとあし）」が ある かんじ だよ。"
+  },
+  {
+    "id": "k-0169",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「なつ」を かんじで かくと どれ？",
+    "choices": [
+      "春",
+      "夏",
+      "秋",
+      "冬"
+    ],
+    "answer": "夏",
+    "hint": "あつくて、プールに はいる きせつ だよ。"
+  },
+  {
+    "id": "k-0170",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「にく」を かんじで かくと どれ？",
+    "choices": [
+      "内",
+      "肉",
+      "同"
+    ],
+    "answer": "肉",
+    "hint": "「内」に にて いるけど、なかに「人」が 2つ あるよ。"
+  },
+  {
+    "id": "k-0171",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「くも」を かんじで かくと どれ？（そらに うかぶ くも）",
+    "choices": [
+      "雪",
+      "電",
+      "雲"
+    ],
+    "answer": "雲",
+    "hint": "あめかんむりの 下が 「云」の かたち だよ。"
+  },
+  {
+    "id": "k-0172",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "「きしゃ」を かんじで かくと どれ？",
+    "choices": [
+      "汽車",
+      "気車",
+      "記車"
+    ],
+    "answer": "汽車",
+    "hint": "ゆげ（じょうき）で はしる くるま。さんずい（みず）が つくよ。"
+  },
+  {
+    "id": "k-0173",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "「こうえん」を かんじで かくと どれ？",
+    "choices": [
+      "公遠",
+      "工園",
+      "公園"
+    ],
+    "answer": "公園",
+    "hint": "みんなで あそぶ ところ。「えん」は くにがまえの かこみが ある かんじ だよ。"
+  },
+  {
+    "id": "k-0174",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき",
+      "おくりがな"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「たかい」を かんじで かくと どれ？",
+    "choices": [
+      "高い",
+      "高かい",
+      "校い"
+    ],
+    "answer": "高い",
+    "hint": "おくりがなは 「い」だけ だよ。"
+  },
+  {
+    "id": "k-0175",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき",
+      "おくりがな"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "「すくない」を かんじで かくと どれ？",
+    "choices": [
+      "少い",
+      "少ない",
+      "小ない"
+    ],
+    "answer": "少ない",
+    "hint": "「すく」までが かんじ。おくりがなは 「ない」だよ。"
+  },
+  {
+    "id": "k-0176",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき",
+      "おくりがな"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "「かんがえる」を かんじで かくと どれ？",
+    "choices": [
+      "考る",
+      "考がえる",
+      "考える"
+    ],
+    "answer": "考える",
+    "hint": "「かんが」までが かんじ。おくりがなは 「える」だよ。"
+  },
+  {
+    "id": "k-0177",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「あたま」を かんじで かくと どれ？",
+    "choices": [
+      "頭",
+      "顔",
+      "豆"
+    ],
+    "answer": "頭",
+    "hint": "左が 「豆」、右が 「頁（おおがい）」の かんじ だよ。"
+  },
+  {
+    "id": "k-0178",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「とり」を かんじで かくと どれ？",
+    "choices": [
+      "島",
+      "鳥",
+      "鳴"
+    ],
+    "answer": "鳥",
+    "hint": "山が つくと 「しま」、口が つくと 「なく」に なるよ。"
+  },
+  {
+    "id": "k-0179",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき",
+      "おくりがな"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「よむ」を かんじで かくと どれ？",
+    "choices": [
+      "話む",
+      "読む",
+      "語む"
+    ],
+    "answer": "読む",
+    "hint": "ごんべんに 「売」を あわせた かんじ だよ。"
+  },
+  {
+    "id": "k-0180",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "「水泳」は なんと よむ？",
+    "choices": [
+      "すいえい",
+      "みずおよぎ",
+      "すいよう"
+    ],
+    "answer": "すいえい",
+    "hint": "「泳」は およぐ こと。プールで する スポーツ だよ。"
+  },
+  {
+    "id": "k-0181",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「平和」は なんと よむ？",
+    "choices": [
+      "ひらわ",
+      "へいわ",
+      "へいか"
+    ],
+    "answer": "へいわ",
+    "hint": "せんそうが なく、おだやかな ようす だよ。"
+  },
+  {
+    "id": "k-0182",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "「病院」は なんと よむ？",
+    "choices": [
+      "やまいいん",
+      "ひょういん",
+      "びょういん"
+    ],
+    "answer": "びょういん",
+    "hint": "びょうきや けがを なおして もらう ところ だよ。"
+  },
+  {
+    "id": "k-0183",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "「旅行」は なんと よむ？",
+    "choices": [
+      "りょこう",
+      "たびこう",
+      "りょぎょう"
+    ],
+    "answer": "りょこう",
+    "hint": "とおくへ でかけて あそぶ ことだよ。"
+  },
+  {
+    "id": "k-0184",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「急ぐ」は なんと よむ？",
+    "choices": [
+      "きゅうぐ",
+      "いそぐ",
+      "あせぐ"
+    ],
+    "answer": "いそぐ",
+    "hint": "はやく しようと する ことだよ。"
+  },
+  {
+    "id": "k-0185",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「美しい」は なんと よむ？",
+    "choices": [
+      "びしい",
+      "うつくしい",
+      "よろしい"
+    ],
+    "answer": "うつくしい",
+    "hint": "とても きれいな ようす だよ。"
+  },
+  {
+    "id": "k-0186",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "「勉強」は なんと よむ？",
+    "choices": [
+      "べんきょう",
+      "べんごう",
+      "めんきょう"
+    ],
+    "answer": "べんきょう",
+    "hint": "いま きみが して いる こと だよ！"
+  },
+  {
+    "id": "k-0187",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「温かい」は なんと よむ？",
+    "choices": [
+      "おんかい",
+      "ぬるかい",
+      "あたたかい"
+    ],
+    "answer": "あたたかい",
+    "hint": "「つめたい」の はんたいの ことば だよ。"
+  },
+  {
+    "id": "k-0188",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「宿題」は なんと よむ？",
+    "choices": [
+      "しゅくだい",
+      "やどだい",
+      "しゅくてい"
+    ],
+    "answer": "しゅくだい",
+    "hint": "いえで やって くるように 先生が だす もの だよ。"
+  },
+  {
+    "id": "k-0189",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "「鉄橋」は なんと よむ？",
+    "choices": [
+      "てつはし",
+      "てっきょう",
+      "てつきょう"
+    ],
+    "answer": "てっきょう",
+    "hint": "「てつ」と「きょう」が つながると、つまる おとに なるよ。"
+  },
+  {
+    "id": "k-0190",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "「植物」は なんと よむ？",
+    "choices": [
+      "しょくもつ",
+      "うえもの",
+      "しょくぶつ"
+    ],
+    "answer": "しょくぶつ",
+    "hint": "花や 木の なかまの ことだよ。"
+  },
+  {
+    "id": "k-0191",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "「拾う」は なんと よむ？",
+    "choices": [
+      "ひろう",
+      "すてる",
+      "あらう"
+    ],
+    "answer": "ひろう",
+    "hint": "おちて いる ものを とりあげる ことだよ。"
+  },
+  {
+    "id": "k-0192",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「さかみち」を かんじで かくと どれ？",
+    "choices": [
+      "坂道",
+      "板道",
+      "反道"
+    ],
+    "answer": "坂道",
+    "hint": "つちへんの 「さか」。いたは きへん だよ。"
+  },
+  {
+    "id": "k-0193",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "「はこ」を かんじで かくと どれ？",
+    "choices": [
+      "筆",
+      "箱",
+      "笛"
+    ],
+    "answer": "箱",
+    "hint": "たけかんむりの 下が 「相」の かんじ だよ。"
+  },
+  {
+    "id": "k-0194",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "「さら」を かんじで かくと どれ？",
+    "choices": [
+      "血",
+      "四",
+      "皿"
+    ],
+    "answer": "皿",
+    "hint": "上に てんが ない ほう だよ。てんが あると 「ち」に なるよ。"
+  },
+  {
+    "id": "k-0195",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "「ちゅうい」を かんじで かくと どれ？",
+    "choices": [
+      "注意",
+      "柱意",
+      "注医"
+    ],
+    "answer": "注意",
+    "hint": "「ちゅう」は さんずいの かんじ。きへんだと 「はしら」に なるよ。"
+  },
+  {
+    "id": "k-0196",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき",
+      "おくりがな"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「はじめる」を かんじで かくと どれ？",
+    "choices": [
+      "始める",
+      "始じめる",
+      "姉める"
+    ],
+    "answer": "始める",
+    "hint": "「はじ」までが かんじ。おくりがなは 「める」だよ。"
+  },
+  {
+    "id": "k-0197",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき",
+      "おくりがな"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "「みじかい」を かんじで かくと どれ？",
+    "choices": [
+      "短かい",
+      "短い",
+      "豆い"
+    ],
+    "answer": "短い",
+    "hint": "おくりがなは 「い」だけ。「か」は いらないよ。"
+  },
+  {
+    "id": "k-0198",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき",
+      "おくりがな"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「くるしい」を かんじで かくと どれ？",
+    "choices": [
+      "苦るしい",
+      "古しい",
+      "苦しい"
+    ],
+    "answer": "苦しい",
+    "hint": "くさかんむりの かんじ。おくりがなは 「しい」だよ。"
+  },
+  {
+    "id": "k-0199",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "「やっきょく」を かんじで かくと どれ？",
+    "choices": [
+      "薬局",
+      "楽局",
+      "薬曲"
+    ],
+    "answer": "薬局",
+    "hint": "くすりを うって いる おみせ。「楽」に くさかんむりが つくと 「くすり」だよ。"
+  },
+  {
+    "id": "k-0200",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「かかり」を かんじで かくと どれ？（きゅうしょく かかり）",
+    "choices": [
+      "系",
+      "係",
+      "糸"
+    ],
+    "answer": "係",
+    "hint": "にんべんが つく かんじ だよ。"
+  },
+  {
+    "id": "k-0201",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「いのち」を かんじで かくと どれ？",
+    "choices": [
+      "合",
+      "令",
+      "命"
+    ],
+    "answer": "命",
+    "hint": "「人」の 下に 「口」と 「卩」が ある かんじ だよ。"
+  },
+  {
+    "id": "k-0202",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "「こおり」を かんじで かくと どれ？",
+    "choices": [
+      "水",
+      "氷",
+      "永"
+    ],
+    "answer": "氷",
+    "hint": "「水」の 左上に てんが ある かんじ だよ。"
+  },
+  {
+    "id": "k-0203",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき",
+      "おくりがな"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "「おもい」を かんじで かくと どれ？（にもつが おもい）",
+    "choices": [
+      "重い",
+      "思い",
+      "主い"
+    ],
+    "answer": "重い",
+    "hint": "「おもさ」の かんじ。「思い」は こころで おもう ほう だよ。"
+  }
+]

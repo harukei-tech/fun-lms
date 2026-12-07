@@ -1,0 +1,1255 @@
+[
+  {
+    "id": "k-0075",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "10までのたし算",
+    "tags": [
+      "たしざん"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "3 + 4 は いくつ？",
+    "choices": [
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "7",
+    "hint": "ゆびを 3ぼん だして、あと 4ほん たして みよう。"
+  },
+  {
+    "id": "k-0076",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "10までのひき算",
+    "tags": [
+      "ひきざん"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "9 - 5 は いくつ？",
+    "choices": [
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "4",
+    "hint": "9こから 5こ とると、のこりは いくつかな？"
+  },
+  {
+    "id": "k-0077",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "いくつといくつ",
+    "tags": [
+      "10のまとまり"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "10は 6と いくつ？",
+    "choices": [
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "4",
+    "hint": "6に いくつ たすと 10に なるかな？"
+  },
+  {
+    "id": "k-0078",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "くり上がりのたし算",
+    "tags": [
+      "たしざん",
+      "くり上がり"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "8 + 5 は いくつ？",
+    "choices": [
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": "13",
+    "hint": "8は あと 2で 10。5を 2と 3に わけて みよう。"
+  },
+  {
+    "id": "k-0079",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "くり上がりのたし算",
+    "tags": [
+      "たしざん",
+      "くり上がり"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "7 + 9 は いくつ？",
+    "choices": [
+      "15",
+      "16",
+      "17"
+    ],
+    "answer": "16",
+    "hint": "9は あと 1で 10。7を 1と 6に わけると…？"
+  },
+  {
+    "id": "k-0080",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "くり下がりのひき算",
+    "tags": [
+      "ひきざん",
+      "くり下がり"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "13 - 8 は いくつ？",
+    "choices": [
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": "5",
+    "hint": "10から 8を ひくと 2。のこりの 3と あわせると？"
+  },
+  {
+    "id": "k-0081",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "くり下がりのひき算",
+    "tags": [
+      "ひきざん",
+      "くり下がり"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "16 - 9 は いくつ？",
+    "choices": [
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "7",
+    "hint": "10から 9を ひくと 1。それに 6を たすと？"
+  },
+  {
+    "id": "k-0082",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "20までの数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "10と 7で いくつ？",
+    "choices": [
+      "16",
+      "17",
+      "71"
+    ],
+    "answer": "17",
+    "hint": "10の まとまりが 1つと、ばらが 7こだよ。"
+  },
+  {
+    "id": "k-0083",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "20までの数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "15より 3 おおきい かずは？",
+    "choices": [
+      "12",
+      "17",
+      "18"
+    ],
+    "answer": "18",
+    "hint": "15から 3つ すすむと、16、17、…？"
+  },
+  {
+    "id": "k-0084",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "3つの数のけいさん",
+    "tags": [
+      "たしざん"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "5 + 3 + 2 は いくつ？",
+    "choices": [
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": "10",
+    "hint": "まえから じゅんに。5+3 を さきに けいさん しよう。"
+  },
+  {
+    "id": "k-0085",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "3つの数のけいさん",
+    "tags": [
+      "ひきざん"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "10 - 4 - 3 は いくつ？",
+    "choices": [
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "3",
+    "hint": "10-4 を さきに。そこから 3を ひくよ。"
+  },
+  {
+    "id": "k-0086",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "100までの数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "10が 6こで いくつ？",
+    "choices": [
+      "6",
+      "16",
+      "60"
+    ],
+    "answer": "60",
+    "hint": "10、20、30…と 6かい かぞえて みよう。"
+  },
+  {
+    "id": "k-0087",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "100までの数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "57の 十のくらいの すうじは？",
+    "choices": [
+      "5",
+      "7",
+      "57"
+    ],
+    "answer": "5",
+    "hint": "ひだりに ある すうじが 十のくらいだよ。"
+  },
+  {
+    "id": "k-0088",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "100までの数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "90より 10 おおきい かずは？",
+    "choices": [
+      "91",
+      "100",
+      "110"
+    ],
+    "answer": "100",
+    "hint": "10の まとまりが 10こに なると…？"
+  },
+  {
+    "id": "k-0089",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "何十のたし算",
+    "tags": [
+      "たしざん"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "30 + 40 は いくつ？",
+    "choices": [
+      "60",
+      "70",
+      "80"
+    ],
+    "answer": "70",
+    "hint": "10の まとまりで かんがえると 3こと 4こ。"
+  },
+  {
+    "id": "k-0090",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "数のならび",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "2、4、6、□、10 の □に はいる かずは？",
+    "choices": [
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": "8",
+    "hint": "2つずつ ふえて いるね。"
+  },
+  {
+    "id": "k-0091",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "たし算とひき算の文しょうだい",
+    "tags": [
+      "たしざん",
+      "ぶんしょうだい"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "あめが 6こ あります。3こ もらうと、ぜんぶで なんこ？",
+    "choices": [
+      "3こ",
+      "8こ",
+      "9こ"
+    ],
+    "answer": "9こ",
+    "hint": "「ぜんぶで」は たしざんだよ。"
+  },
+  {
+    "id": "k-0092",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "たし算とひき算の文しょうだい",
+    "tags": [
+      "ひきざん",
+      "ぶんしょうだい"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "ことりが 12わ いました。5わ とんで いくと、のこりは なんわ？",
+    "choices": [
+      "6わ",
+      "7わ",
+      "17わ"
+    ],
+    "answer": "7わ",
+    "hint": "「のこりは」は ひきざんだよ。"
+  },
+  {
+    "id": "k-0093",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "たし算とひき算の文しょうだい",
+    "tags": [
+      "ぶんしょうだい",
+      "じゅんばん"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "まえから 4ばんめに たって いる ゆうくんの うしろに、3にん います。ぜんぶで なんにん？",
+    "choices": [
+      "6にん",
+      "7にん",
+      "8にん"
+    ],
+    "answer": "7にん",
+    "hint": "まえから 4ばんめ ということは、ゆうくんまでで 4にん だよ。"
+  },
+  {
+    "id": "k-0094",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "20までの数",
+    "tags": [
+      "かぞえる"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "りんごは ぜんぶで なんこ？",
+    "figure": {
+      "type": "count",
+      "item": "apple",
+      "groups": [
+        7,
+        6
+      ],
+      "alt": "りんごが 7こと 6こ"
+    },
+    "choices": [
+      "12こ",
+      "13こ",
+      "14こ"
+    ],
+    "answer": "13こ",
+    "hint": "7こと 6こ。10の まとまりを つくって みよう。"
+  },
+  {
+    "id": "k-0095",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "時こくと時間",
+    "tags": [
+      "とけい"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "とけいは なんじ？",
+    "figure": {
+      "type": "clock",
+      "hour": 3,
+      "minute": 0,
+      "alt": "3じの とけい"
+    },
+    "choices": [
+      "3じ",
+      "3じはん",
+      "12じ"
+    ],
+    "answer": "3じ",
+    "hint": "みじかい はりが 3、ながい はりが 12を さして いるよ。"
+  },
+  {
+    "id": "k-0096",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "時こくと時間",
+    "tags": [
+      "とけい"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "とけいは なんじはん？",
+    "figure": {
+      "type": "clock",
+      "hour": 7,
+      "minute": 30,
+      "alt": "7じはんの とけい"
+    },
+    "choices": [
+      "6じはん",
+      "7じはん",
+      "8じはん"
+    ],
+    "answer": "7じはん",
+    "hint": "みじかい はりは 7と 8の あいだ。まだ 8には なって いないね。"
+  },
+  {
+    "id": "k-0097",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "かたちあそび",
+    "tags": [
+      "かたち"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "ころころ よく ころがる かたちは どれ？",
+    "choices": [
+      "ボールの かたち",
+      "さいころの かたち",
+      "はこの かたち"
+    ],
+    "answer": "ボールの かたち",
+    "hint": "かどが ある かたちは ころがりにくいよ。"
+  },
+  {
+    "id": "k-0098",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算",
+    "tags": [
+      "わりざん"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "12 ÷ 3 は いくつ？",
+    "choices": [
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": "4",
+    "hint": "3の だんで 12に なるのは 3× なに？"
+  },
+  {
+    "id": "k-0099",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算",
+    "tags": [
+      "わりざん"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "35 ÷ 5 は いくつ？",
+    "choices": [
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "7",
+    "hint": "5の だんで 35に なるのは？"
+  },
+  {
+    "id": "k-0100",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算",
+    "tags": [
+      "わりざん"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "54 ÷ 9 は いくつ？",
+    "choices": [
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": "6",
+    "hint": "9の だんで 54に なるのは？"
+  },
+  {
+    "id": "k-0101",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算",
+    "tags": [
+      "わりざん"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "0 ÷ 5 は いくつ？",
+    "choices": [
+      "0",
+      "1",
+      "5"
+    ],
+    "answer": "0",
+    "hint": "0こを 5にんで わけると、1にん なんこ もらえるかな？"
+  },
+  {
+    "id": "k-0102",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算の文しょうだい",
+    "tags": [
+      "わりざん",
+      "ぶんしょうだい"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "クッキーが 18まい あります。3にんで おなじ かずずつ わけると、1にん なんまい？",
+    "choices": [
+      "5まい",
+      "6まい",
+      "15まい"
+    ],
+    "answer": "6まい",
+    "hint": "3にんで わけるから 18 ÷ 3 だよ。"
+  },
+  {
+    "id": "k-0103",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算の文しょうだい",
+    "tags": [
+      "わりざん",
+      "ぶんしょうだい"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "あめが 20こ あります。1にんに 4こずつ くばると、なんにんに くばれる？",
+    "choices": [
+      "4にん",
+      "5にん",
+      "16にん"
+    ],
+    "answer": "5にん",
+    "hint": "4こずつ わけるから 20 ÷ 4 だよ。"
+  },
+  {
+    "id": "k-0104",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "あまりのあるわり算",
+    "tags": [
+      "わりざん",
+      "あまり"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "17 ÷ 5 の こたえは？",
+    "choices": [
+      "3 あまり 1",
+      "3 あまり 2",
+      "2 あまり 7"
+    ],
+    "answer": "3 あまり 2",
+    "hint": "5×3=15。あまりは わる かずより 小さく なるよ。"
+  },
+  {
+    "id": "k-0105",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "あまりのあるわり算",
+    "tags": [
+      "わりざん",
+      "あまり"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "29 ÷ 4 の こたえは？",
+    "choices": [
+      "6 あまり 5",
+      "7 あまり 1",
+      "7 あまり 2"
+    ],
+    "answer": "7 あまり 1",
+    "hint": "4×7=28。29から 28を ひくと？"
+  },
+  {
+    "id": "k-0106",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "あまりのあるわり算",
+    "tags": [
+      "わりざん",
+      "あまり",
+      "ぶんしょうだい"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "えんぴつが 23ぼん あります。1はこに 6ぽんずつ いれます。ぜんぶ いれるには、はこは いくつ いる？",
+    "choices": [
+      "3はこ",
+      "4はこ",
+      "5はこ"
+    ],
+    "answer": "4はこ",
+    "hint": "23 ÷ 6 = 3 あまり 5。あまった 5ほんも はこに いれないとね。"
+  },
+  {
+    "id": "k-0107",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "3けたのたし算",
+    "tags": [
+      "たしざん",
+      "ひっさん"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "345 + 278 は いくつ？",
+    "choices": [
+      "513",
+      "613",
+      "623"
+    ],
+    "answer": "623",
+    "hint": "一のくらいから じゅんに。くり上がりが 2かい あるよ。"
+  },
+  {
+    "id": "k-0108",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "3けたのひき算",
+    "tags": [
+      "ひきざん",
+      "ひっさん"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "702 - 365 は いくつ？",
+    "choices": [
+      "337",
+      "347",
+      "443"
+    ],
+    "answer": "337",
+    "hint": "十のくらいが 0だから、百のくらいから かりて こよう。"
+  },
+  {
+    "id": "k-0109",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "3けたのひき算",
+    "tags": [
+      "ひきざん"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "1000 - 456 は いくつ？",
+    "choices": [
+      "544",
+      "554",
+      "644"
+    ],
+    "answer": "544",
+    "hint": "999 - 456 を けいさんして、さいごに 1 たすと らくだよ。"
+  },
+  {
+    "id": "k-0110",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "何十のかけ算",
+    "tags": [
+      "かけざん"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "20 × 4 は いくつ？",
+    "choices": [
+      "8",
+      "80",
+      "800"
+    ],
+    "answer": "80",
+    "hint": "10の まとまりが 2×4 で 8こ。"
+  },
+  {
+    "id": "k-0111",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "2けたのかけ算",
+    "tags": [
+      "かけざん",
+      "ひっさん"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "23 × 3 は いくつ？",
+    "choices": [
+      "66",
+      "69",
+      "96"
+    ],
+    "answer": "69",
+    "hint": "20×3 と 3×3 を あわせよう。"
+  },
+  {
+    "id": "k-0112",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "2けたのかけ算",
+    "tags": [
+      "かけざん",
+      "ひっさん"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "37 × 4 は いくつ？",
+    "choices": [
+      "128",
+      "148",
+      "1228"
+    ],
+    "answer": "148",
+    "hint": "30×4=120、7×4=28。あわせると？"
+  },
+  {
+    "id": "k-0113",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "3けたのかけ算",
+    "tags": [
+      "かけざん",
+      "ひっさん"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "213 × 3 は いくつ？",
+    "choices": [
+      "609",
+      "639",
+      "693"
+    ],
+    "answer": "639",
+    "hint": "百・十・一の くらいごとに 3ばいしよう。"
+  },
+  {
+    "id": "k-0114",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "大きな数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "10000を 4こ、1000を 2こ あわせた かずは？",
+    "choices": [
+      "4200",
+      "40002",
+      "42000"
+    ],
+    "answer": "42000",
+    "hint": "一万の くらいが 4、千の くらいが 2だよ。"
+  },
+  {
+    "id": "k-0115",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "大きな数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "36000は 1000を いくつ あつめた かず？",
+    "choices": [
+      "36",
+      "360",
+      "3600"
+    ],
+    "answer": "36",
+    "hint": "1000が 10こで 10000。36000は 1000が なんこ？"
+  },
+  {
+    "id": "k-0116",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "大きな数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "45を 10ばいした かずは？",
+    "choices": [
+      "45",
+      "405",
+      "450"
+    ],
+    "answer": "450",
+    "hint": "10ばいすると、かずの うしろに 0が 1つ つくよ。"
+  },
+  {
+    "id": "k-0117",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "小数",
+    "tags": [
+      "しょうすう"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "0.1を 7こ あつめた かずは？",
+    "choices": [
+      "0.7",
+      "1.7",
+      "7"
+    ],
+    "answer": "0.7",
+    "hint": "0.1、0.2、0.3…と 7かい かぞえて みよう。"
+  },
+  {
+    "id": "k-0118",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "小数",
+    "tags": [
+      "しょうすう"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "1.4 + 0.8 は いくつ？",
+    "choices": [
+      "1.12",
+      "1.2",
+      "2.2"
+    ],
+    "answer": "2.2",
+    "hint": "0.1が 14こと 8こ。あわせて 0.1が なんこ？"
+  },
+  {
+    "id": "k-0119",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "分数",
+    "tags": [
+      "ぶんすう"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "5ぶんの1を 3こ あつめた かずは？",
+    "choices": [
+      "5ぶんの3",
+      "15ぶんの1",
+      "15ぶんの3"
+    ],
+    "answer": "5ぶんの3",
+    "hint": "5つに わけた 1つぶんが 3こ あるよ。"
+  },
+  {
+    "id": "k-0120",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "分数",
+    "tags": [
+      "ぶんすう"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "7ぶんの2 + 7ぶんの3 は いくつ？",
+    "choices": [
+      "7ぶんの5",
+      "14ぶんの5",
+      "7ぶんの6"
+    ],
+    "answer": "7ぶんの5",
+    "hint": "7ぶんの1が 2こと 3こ。下の かずは そのままだよ。"
+  },
+  {
+    "id": "k-0121",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "□を使った式",
+    "tags": [
+      "しき"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "□ + 25 = 60 の □に はいる かずは？",
+    "choices": [
+      "35",
+      "45",
+      "85"
+    ],
+    "answer": "35",
+    "hint": "60から 25を ひくと □が わかるよ。"
+  },
+  {
+    "id": "k-0122",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "□を使った式",
+    "tags": [
+      "しき"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "□ × 6 = 42 の □に はいる かずは？",
+    "choices": [
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "7",
+    "hint": "6の だんで 42に なるのは？"
+  },
+  {
+    "id": "k-0123",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "時こくと時間",
+    "tags": [
+      "とけい"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "9じ40ぷんの 30ぷんごの じこくは？",
+    "choices": [
+      "9じ70ぷん",
+      "10じ10ぷん",
+      "10じ20ぷん"
+    ],
+    "answer": "10じ10ぷん",
+    "hint": "あと 20ぷんで 10じ。のこりは なんぷん？"
+  },
+  {
+    "id": "k-0124",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "時こくと時間",
+    "tags": [
+      "びょう"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "1ぷん20びょうは なんびょう？",
+    "choices": [
+      "70びょう",
+      "80びょう",
+      "120びょう"
+    ],
+    "answer": "80びょう",
+    "hint": "1ぷんは 60びょう だよ。"
+  },
+  {
+    "id": "k-0125",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "長さ（kmとm）",
+    "tags": [
+      "ながさ"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "1km300mは なんm？",
+    "choices": [
+      "1003m",
+      "1030m",
+      "1300m"
+    ],
+    "answer": "1300m",
+    "hint": "1kmは 1000m だよ。"
+  },
+  {
+    "id": "k-0126",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "重さ（gとkg）",
+    "tags": [
+      "おもさ"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "1kgは なんg？",
+    "choices": [
+      "10g",
+      "100g",
+      "1000g"
+    ],
+    "answer": "1000g",
+    "hint": "kの もじは 「1000ばい」と いう いみだよ。"
+  },
+  {
+    "id": "k-0127",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "重さ（gとkg）",
+    "tags": [
+      "おもさ"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "2kg500gと 500gを あわせると、なんkg？",
+    "choices": [
+      "2kg550g",
+      "3kg",
+      "3kg500g"
+    ],
+    "answer": "3kg",
+    "hint": "500gと 500gで 1000g。1000gは なんkg かな？"
+  },
+  {
+    "id": "k-0128",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "円と球",
+    "tags": [
+      "えん"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "はんけいが 4cmの 円の ちょっけいは？",
+    "choices": [
+      "2cm",
+      "4cm",
+      "8cm"
+    ],
+    "answer": "8cm",
+    "hint": "ちょっけいは はんけいの 2つぶんだよ。"
+  },
+  {
+    "id": "k-0129",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "円と球",
+    "tags": [
+      "きゅう"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "ボールの ように、どこから 見ても 円に 見える かたちを なんと いう？",
+    "choices": [
+      "えん",
+      "きゅう",
+      "はこ"
+    ],
+    "answer": "きゅう",
+    "hint": "ひらべったい 円と ちがって、まるい たまの かたちだよ。"
+  },
+  {
+    "id": "k-0130",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "三角形",
+    "tags": [
+      "さんかくけい"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "3つの へんの ながさが ぜんぶ おなじ 三角形を なんと いう？",
+    "choices": [
+      "正三角形",
+      "二等辺三角形",
+      "直角三角形"
+    ],
+    "answer": "正三角形",
+    "hint": "2つの へんが おなじなら にとうへん。3つ ぜんぶ おなじなら…？"
+  },
+  {
+    "id": "k-0131",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "データの活用",
+    "unit": "ぼうグラフ",
+    "tags": [
+      "グラフ"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "ねこが すきな 人は なんにん？",
+    "figure": {
+      "type": "bar",
+      "labels": [
+        "いぬ",
+        "ねこ",
+        "うさぎ",
+        "とり"
+      ],
+      "values": [
+        8,
+        12,
+        4,
+        6
+      ],
+      "unit": "にん",
+      "alt": "すきな どうぶつの ぼうグラフ。いぬ 8にん、ねこ 12にん、うさぎ 4にん、とり 6にん"
+    },
+    "choices": [
+      "10にん",
+      "12にん",
+      "14にん"
+    ],
+    "answer": "12にん",
+    "hint": "ねこの ぼうの 上の はしから、よこに めもりを よもう。"
+  }
+]
