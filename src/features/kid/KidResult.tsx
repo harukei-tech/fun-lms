@@ -10,21 +10,22 @@ import { Hero, HERO_NAME } from "./Hero";
 import { kidDomains, kidLevels, kidPool, kidSubjectName } from "./kidData";
 import type { SubjectLevel } from "../../engine/level";
 import { loadHistory } from "../../storage/progress";
+import { BattleSummary } from "../adventure/AdventureParts";
+import type { BattleLog } from "../adventure/useBattle";
 
 interface Props {
   total: number;
   firstTry: number;
   xpBefore: number;
   gained: number;
-  /** gained のうち FEVER で増えた分 */
-  bonus: number;
   maxCombo: number;
   /** セッション開始時点の学習ステップ（教科ごと） */
   levelsBefore: Record<string, SubjectLevel>;
+  battleLog: BattleLog;
   onAgain: () => void;
 }
 
-export function KidResult({ total, firstTry, xpBefore, gained, bonus, maxCombo, levelsBefore, onAgain }: Props) {
+export function KidResult({ total, firstTry, xpBefore, gained, maxCombo, levelsBefore, battleLog, onAgain }: Props) {
   const { play } = useSound();
   const before = levelInfo(xpBefore);
   const after = levelInfo(xpBefore + gained);
@@ -67,7 +68,8 @@ export function KidResult({ total, firstTry, xpBefore, gained, bonus, maxCombo, 
           <span key={i} className={i < firstTry ? "star on" : "star"}>★</span>
         ))}
       </p>
-      <XpTally mode="kid" xpBefore={xpBefore} base={gained - bonus} bonus={bonus} onFinish={onTallied} />
+      <BattleSummary mode="kid" log={battleLog} />
+      <XpTally mode="kid" xpBefore={xpBefore} gained={gained} onFinish={onTallied} />
       {stepUps.map((u) => (
         <p key={u.subject} className="step-up" role="status">
           <span className="step-up-badge" aria-hidden="true">🚀</span>
@@ -89,7 +91,7 @@ export function KidResult({ total, firstTry, xpBefore, gained, bonus, maxCombo, 
         {HERO_NAME}も びっくりの パワーだ！
       </p>
       <div className="big-buttons">
-        <button type="button" className="big-button" onClick={onAgain}>もう いっかい！</button>
+        <button type="button" className="big-button" onClick={onAgain}>⚔️ つづけて たたかう！</button>
         <Link to="/kid/growth" className="big-button secondary">せいちょう きろく</Link>
         <Link to="/kid" className="big-button secondary">おわる</Link>
       </div>

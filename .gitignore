@@ -2,3 +2,9 @@ node_modules
 dist
 screenshots
 .env
+# 秘密の値（APIキー、許可するIP）。見本の *.example だけ git に入れる
+.env.*
+!.env*.example
+.dev.vars*
+# wrangler の作業ファイル
+.wrangler

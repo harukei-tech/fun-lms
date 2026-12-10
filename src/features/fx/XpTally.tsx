@@ -6,10 +6,8 @@ import type { Mode } from "../../schema/question";
 interface Props {
   mode: Mode;
   xpBefore: number;
-  /** FEVER を除いた経験値 */
-  base: number;
-  /** FEVER で増えた経験値 */
-  bonus: number;
+  /** この回で増えた経験値 */
+  gained: number;
   /** 集計が終わったら呼ぶ（レベルアップ演出はこのあと） */
   onFinish: () => void;
 }
@@ -20,11 +18,11 @@ const reduced = () => window.matchMedia?.("(prefers-reduced-motion: reduce)").ma
  * 結果画面の経験値集計。内訳 → 合計のカウントアップ → 経験値バーが伸びる（レベルをまたぐと一周して Lv が上がる）。
  * 問題中は経験値を見せず、ここでまとめて見せる。
  */
-export function XpTally({ mode, xpBefore, base, bonus, onFinish }: Props) {
+export function XpTally({ mode, xpBefore, gained, onFinish }: Props) {
   const kid = mode === "kid";
-  const total = base + bonus;
+  const total = gained;
   const { play } = useSound();
-  const [step, setStep] = useState(0); // 0: 何もなし 1: 内訳1 2: 内訳2 3: カウント中 4: 完了
+  const [step, setStep] = useState(0); // 0: 何もなし 1: 内訳 3: カウント中 4: 完了
   const [shown, setShown] = useState(0);
   const finished = useRef(false);
 
@@ -34,7 +32,7 @@ export function XpTally({ mode, xpBefore, base, bonus, onFinish }: Props) {
       setShown(total);
       return;
     }
-    const timers = [setTimeout(() => setStep(1), 300), setTimeout(() => setStep(2), 800), setTimeout(() => setStep(3), 1300)];
+    const timers = [setTimeout(() => setStep(1), 300), setTimeout(() => setStep(3), 900)];
     return () => timers.forEach(clearTimeout);
   }, [total]);
 
@@ -77,11 +75,7 @@ export function XpTally({ mode, xpBefore, base, bonus, onFinish }: Props) {
       <ul className="tally-lines">
         <li className={step >= 1 ? "show" : ""}>
           <span>{kid ? "⭐ せいかい ボーナス" : "⭐ 正解ボーナス"}</span>
-          <strong>+{base}</strong>
-        </li>
-        <li className={`tally-fever${step >= 2 ? " show" : ""}${bonus ? "" : " is-zero"}`}>
-          <span>{kid ? "🔥 フィーバー ボーナス" : "🔥 FEVER ボーナス"}</span>
-          <strong>+{bonus}</strong>
+          <strong>+{gained}</strong>
         </li>
       </ul>
       <p className={`tally-total${step >= 3 ? " show" : ""}`} aria-live="polite">

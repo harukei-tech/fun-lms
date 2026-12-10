@@ -51,18 +51,25 @@ for (const scheme of ["light", "dark"]) {
   await page.waitForSelector(".home-card");
   await shot(page, `${scheme}-home`);
   await page.goto(`${BASE}/#/kid`);
-  await page.waitForSelector(".kid-status");
+  await page.waitForSelector(".rec-list");
   await shot(page, `${scheme}-kid-home`);
-  // 10問なら1問あたり最低 +5 なので、必ず Lv2（50）に届く → レベルアップ演出を確認できる
+  // ぼうけんは「モンスターを2体たおす」まで続く（問題の数では終わらない）
   await page.click(".start-button");
-  for (let q = 0; q < 10; q++) {
+  let kq = 0;
+  while (!(await page.locator(".result-screen").count())) {
     await kidAnswer(page);
+    if (kq === 0) await shot(page, `${scheme}-kid-battle`);
+    kq++;
     await page.click(".next-button");
+    await page.waitForTimeout(50);
   }
+  console.log(`${scheme} kid run: ${kq}問`);
   await page.waitForSelector(".result-screen");
-  await page.waitForSelector(".levelup-overlay");
-  await shot(page, `${scheme}-kid-levelup`);
-  await page.click(".levelup-card .big-button");
+  // 経験値によっては Lv が上がらないこともあるので、出たときだけ撮る
+  if (await page.waitForSelector(".levelup-overlay", { timeout: 6000 }).catch(() => null)) {
+    await shot(page, `${scheme}-kid-levelup`);
+    await page.click(".levelup-card .big-button");
+  }
   await page.waitForTimeout(1200);
   await shot(page, `${scheme}-kid-result`, { fullPage: true });
   await page.goto(`${BASE}/#/kid/growth`);
@@ -135,6 +142,38 @@ for (const scheme of ["light", "dark"]) {
   ], null, 2) + "\n```";
 
   const pg = await newPage("light", { width: 1280, height: 900 });
+  // 問題生成サービスは、決まった応答で代わりをする（サブスクリプションを使わない）。
+  // 公開版と同じく Worker の中継（/api/ai）経由でつながる形にする
+  const AI_MOCK = JSON.parse(readFileSync("scripts/fixtures/ai-mock-response.json", "utf8"));
+  let polls = 0;
+  await pg.route("**/api/ai/**", (route) => {
+    const r = route.request();
+    const path = new URL(r.url()).pathname;
+    if (path === "/api/ai/status") return route.fulfill({ json: { ready: true, mock: true } });
+    if (path === "/api/ai/jobs" && r.method() === "POST") return route.fulfill({ status: 202, json: { id: "job-1" } });
+    // 1回目は「作っているところ」、2回目にできあがる
+    if (path === "/api/ai/jobs/job-1") return route.fulfill({ json: polls++ % 2 === 0 ? { state: "running", startedAt: 0 } : { state: "done", result: AI_MOCK } });
+    return route.fulfill({ status: 404, json: { error: "not found" } });
+  });
+  // みんなの問題は、開発用の DB に書かずに、ここ（ブラウザの中）だけで持つ
+  const shared = new Map();
+  const usedIds = new Set();
+  await pg.route("**/api/questions**", (route) => {
+    const r = route.request();
+    const id = decodeURIComponent(new URL(r.url()).pathname.replace(/^\/api\/questions\/?/, ""));
+    if (r.method() === "GET") return route.fulfill({ json: { questions: [...shared.values()], usedIds: [...usedIds] } });
+    const body = r.postDataJSON() ?? {};
+    if (r.method() === "DELETE") {
+      shared.delete(id);
+      return route.fulfill({ json: { ok: true } });
+    }
+    const qid = body.question?.id;
+    if (r.method() === "POST" && usedIds.has(qid)) return route.fulfill({ status: 409, json: { error: `id ${qid} はもう使われています` } });
+    const entry = { question: body.question, authorName: body.author, authorKey: "screenshot", mine: true, createdAt: 0, updatedByName: body.author, updatedAt: 0 };
+    shared.set(qid, entry);
+    usedIds.add(qid);
+    return route.fulfill({ status: r.method() === "POST" ? 201 : 200, json: entry });
+  });
   await pg.goto(`${BASE}/#/`);
   await pg.click(".parent-link");
   await pg.waitForSelector(".pin-form");
@@ -145,8 +184,13 @@ for (const scheme of ["light", "dark"]) {
   await pg.click(".pin-form button[type=submit]");
   await pg.waitForSelector(".parent-home");
   await shot(pg, "parent-list", { fullPage: true });
+  // 作成者の名前（公開した問題に記録される）
+  await pg.fill(".author-form input", "スクショ");
+  await pg.click(".author-form button[type=submit]");
+  await pg.waitForSelector(".author-line");
+  await shot(pg, "parent-author");
 
-  // ---- AIで作る（api を MOCK_AI=1 で動かしているとき） ----
+  // ---- AIで作る（生成サービスは上の route で代わりをする） ----
   await pg.click(".parent-header >> text=AIで作る");
   await pg.waitForSelector(".ai-form");
   await pg.waitForTimeout(300);
@@ -226,7 +270,7 @@ for (const scheme of ["light", "dark"]) {
   // 承認した問題が kid で出題される
   await pg.goto(`${BASE}/#/kid/play?ids=${kidId},k-0007`);
   await pg.waitForSelector(".choice");
-  console.log("kid play count:", await pg.locator(".journey-steps .step").count());
+  console.log("kid play (承認した問題):", await pg.locator(".qcard-question").innerText());
 
   // ロック → 間違ったPIN → 正しいPIN
   await pg.goto(`${BASE}/#/parent`);
@@ -248,11 +292,11 @@ for (const scheme of ["light", "dark"]) {
 }
 
 // ---- スマホ幅 ----
-for (const path of ["kid", "kid/growth", "kid/play?ids=k-0004", "adult", "adult/stats", "adult/play?ids=a-0002"]) {
+for (const path of ["", "kid", "kid/growth", "kid/play?ids=k-0004", "adult", "adult/stats", "adult/play?ids=a-0002"]) {
   const phone = await newPage("light", { width: 375, height: 740 });
   await phone.goto(`${BASE}/#/${path}`);
   await phone.waitForTimeout(400);
-  const name = `phone-${path.replace(/[^a-z0-9]+/gi, "_")}`;
+  const name = `phone-${path.replace(/[^a-z0-9]+/gi, "_") || "home"}`;
   await shot(phone, name, { fullPage: true });
   const sw = await phone.evaluate(() => document.documentElement.scrollWidth);
   console.log(`${name}: scrollWidth = ${sw}`);

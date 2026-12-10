@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "raw": {
+        "id": "tmp-001",
+        "status": "draft",
+        "mode": "kid",
+        "subject": "さんすう",
+        "domain": "測定",
+        "unit": "時こくと時間",
+        "tags": [
+          "とけい",
+          "15ふん"
+        ],
+        "difficulty": 2,
+        "grade": 1,
+        "question": "とけいは なんじ なんぷん？",
+        "figure": {
+          "type": "clock",
+          "hour": 7,
+          "minute": 15,
+          "alt": "7じ15ふんを さしている とけい"
+        },
+        "choices": [
+          "7じ15ふん",
+          "3じ35ふん",
+          "7じ3ぷん"
+        ],
+        "answer": "7じ15ふん",
+        "hint": "ながい はりが 3の ところは、5、10、15…と かぞえてみよう。"
+      },
+      "issues": []
+    },
+    {
+      "raw": {
+        "id": "tmp-002",
+        "status": "draft",
+        "mode": "kid",
+        "subject": "さんすう",
+        "domain": "数と計算",
+        "unit": "くり上がりのたし算",
+        "tags": [
+          "たしざん",
+          "ぶんしょうだい"
+        ],
+        "difficulty": 2,
+        "grade": 1,
+        "question": "ヒーローが ほしを 7こ あつめたよ。あと 6こ あつめると ぜんぶで なんこ？",
+        "figure": {
+          "type": "count",
+          "item": "star",
+          "groups": [
+            7,
+            6
+          ],
+          "alt": "ほし 7こと 6こ"
+        },
+        "choices": [
+          "12こ",
+          "13こ",
+          "1こ"
+        ],
+        "answer": "13こ",
+        "hint": "7に あと 3こ たすと 10に なるね。6は 3と いくつかな？"
+      },
+      "issues": []
+    },
+    {
+      "raw": {
+        "id": "tmp-003",
+        "status": "draft",
+        "mode": "kid",
+        "subject": "さんすう",
+        "domain": "かたち",
+        "unit": "三角形と四角形",
+        "tags": [
+          "かたち"
+        ],
+        "difficulty": 1,
+        "grade": 2,
+        "question": "かどが 4つ ある かたちは どれ？",
+        "choices": [
+          "さんかくけい",
+          "しかくけい",
+          "まる"
+        ],
+        "answer": "しかくけい",
+        "hint": "かどを ゆびで かぞえてみよう。"
+      },
+      "issues": [
+        {
+          "level": "error",
+          "field": "domain",
+          "message": "domain「かたち」は使えません（使えるもの：数と計算、図形、測定、データの活用）",
+          "questionRef": "tmp-003",
+          "source": "AI"
+        }
+      ]
+    }
+  ],
+  "note": "",
+  "repaired": false,
+  "model": "mock"
+}

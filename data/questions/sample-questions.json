@@ -42,10 +42,10 @@
     "difficulty": 2,
     "grade": 2,
     "question": "ほしは ぜんぶで なんこ？ かけざんで かんがえよう。",
-    "figure": { "type": "array", "item": "star", "rows": 3, "cols": 4, "alt": "ほしが 4こずつ 3れつ ならんでいる" },
+    "figure": { "type": "array", "item": "star", "rows": 4, "cols": 3, "alt": "ほしが 3こずつ 4れつ ならんでいる" },
     "choices": ["7こ", "12こ", "34こ"],
     "answer": "12こ",
-    "hint": "4こずつが 3れつ あるね。4×3 は いくつかな？"
+    "hint": "3こずつが 4れつ あるね。3×4 は いくつかな？"
   },
   {
     "id": "k-0004",
@@ -101,7 +101,7 @@
     "mode": "kid",
     "subject": "さんすう",
     "domain": "測定",
-    "unit": "かさ（Lとdl）",
+    "unit": "かさ（LとdL）",
     "tags": ["かさ", "L", "dL"],
     "difficulty": 2,
     "grade": 2,

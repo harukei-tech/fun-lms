@@ -1,5 +1,8 @@
-import Anthropic from "@anthropic-ai/sdk";
-import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
+/**
+ * 問題の生成：依頼 → AI → アプリと同じ検証 → エラーがあれば1回だけ直してもらう。
+ * AI の呼び出し方（Claude Code CLI など）は Model として外から渡す（generator/claudeCli.ts）。
+ */
+import { z } from "zod";
 import type { Domains, Mode } from "../src/schema/question";
 import { validateQuestions, type ValidationIssue } from "../src/schema/validate";
 import { mockOutput } from "./mock";
@@ -7,6 +10,17 @@ import { systemPrompt, userPrompt } from "./prompt";
 import { GenOutputSchema, type GenerateRequest, type GenOutput } from "./schemas";
 
 export const MODEL = "claude-opus-5-5";
+
+/**
+ * AI に返してもらう形（JSON Schema）。Claude Code の --json-schema に渡す。
+ * Claude Code の検証は 2020-12 版の $schema を読めない（"no schema with key or ref"）ので、
+ * draft-07 の形で作り、$schema の宣言は付けない。
+ */
+export const GEN_OUTPUT_JSON_SCHEMA: Record<string, unknown> = (() => {
+  const schema = z.toJSONSchema(GenOutputSchema, { target: "draft-7" }) as Record<string, unknown>;
+  delete schema.$schema;
+  return schema;
+})();
 
 export interface GeneratedItem {
   /** 問題の生データ（id は tmp-001 …、status は draft） */
@@ -64,8 +78,11 @@ function describeErrors(items: GeneratedItem[]): string {
     .join("\n");
 }
 
+/** AI を1回呼ぶ。system はルール、prompt は依頼。返り値は JSON（形はまだ確かめていない） */
+export type Model = (input: { system: string; prompt: string }) => Promise<unknown>;
+
 export interface GenerateDeps {
-  client?: Anthropic;
+  model?: Model;
   mock?: boolean;
 }
 
@@ -74,45 +91,27 @@ export async function generateQuestions(req: GenerateRequest, domains: Domains, 
     const out = mockOutput(req);
     return { items: checkItems(toRawQuestions(out, req.mode), domains), note: out.note, repaired: false, model: "mock" };
   }
-  const client = deps.client;
-  if (!client) throw new GenerateError("AIのAPIキーが設定されていません（.env の ANTHROPIC_API_KEY）", 503);
+  const model = deps.model;
+  if (!model) throw new GenerateError("AIが設定されていません", 503);
 
   const system = systemPrompt(domains);
-  const messages: Anthropic.Beta.BetaMessageParam[] = [{ role: "user", content: userPrompt(req, units) }];
-
-  const ask = async () => {
-    const res = await client.beta.messages.parse({
-      model: MODEL,
-      max_tokens: 16000,
-      // 正しさが大事なので effort は high（Opus 5.5 の既定は medium）
-      output_config: { effort: "high", format: betaZodOutputFormat(GenOutputSchema) },
-      // ルール部分はどの依頼でも同じなので、キャッシュする
-      system: [{ type: "text", text: system, cache_control: { type: "ephemeral" } }],
-      messages,
-      // 安全のための判定で断られたとき、別のモデルで続ける
-      betas: ["server-side-fallback-2026-07-01"],
-      fallbacks: "default",
-    });
-    if (res.stop_reason === "refusal") throw new GenerateError("この要望では問題を作れませんでした。言い方を変えてみてください。", 422);
-    if (res.stop_reason === "max_tokens") throw new GenerateError("問題が長すぎて途中で切れました。問題数を減らしてください。", 422);
-    if (!res.parsed_output) throw new GenerateError("AIの出力を読み取れませんでした。もう一度試してください。", 502);
-    return res;
+  const ask = async (prompt: string): Promise<GenOutput> => {
+    const parsed = GenOutputSchema.safeParse(await model({ system, prompt }));
+    if (!parsed.success) throw new GenerateError("AIの出力を読み取れませんでした。もう一度試してください。", 502);
+    return parsed.data;
   };
 
-  const first = await ask();
-  let out = first.parsed_output!;
+  const request = userPrompt(req, units);
+  let out = await ask(request);
   let items = checkItems(toRawQuestions(out, req.mode), domains);
   let repaired = false;
 
-  // エラーがあれば1回だけ、エラーの内容を伝えて直してもらう
+  // エラーがあれば1回だけ、前の出力とエラーの内容を伝えて直してもらう
   if (hasErrors(items)) {
-    messages.push({ role: "assistant", content: first.content });
-    messages.push({
-      role: "user",
-      content: `アプリの検証で次のエラーが見つかりました。エラーを直して、${out.questions.length}問すべてをもう一度出力してください。\n${describeErrors(items)}`,
-    });
-    const second = await ask();
-    out = second.parsed_output!;
+    out = await ask(
+      `${request}\n\n<previous_output>\n${JSON.stringify(out)}\n</previous_output>\n\n` +
+        `上の出力をアプリで検証したところ、次のエラーが見つかりました。エラーを直して、${out.questions.length}問すべてをもう一度出力してください。\n${describeErrors(items)}`,
+    );
     items = checkItems(toRawQuestions(out, req.mode), domains);
     repaired = true;
   }

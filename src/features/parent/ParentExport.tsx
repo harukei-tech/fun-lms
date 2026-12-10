@@ -29,7 +29,7 @@ export function ParentExport() {
   const qs = useMemo(
     () =>
       bank.entries
-        .filter((e) => e.state === "active" && e.question?.status === "published" && (scope === "all" || e.source === "local"))
+        .filter((e) => e.state === "active" && e.question?.status === "published" && (scope === "all" || e.source !== "repo"))
         .map((e) => e.question!),
     [bank, scope],
   );
@@ -43,7 +43,7 @@ export function ParentExport() {
         <fieldset className="plain">
           <label className="radio">
             <input type="radio" checked={scope === "local"} onChange={() => setScope("local")} />
-            この端末で承認した問題だけ（おすすめ）
+            親ページで公開した問題だけ（みんなに公開中のもの。リポジトリにまだ無いもの。おすすめ）
           </label>
           <label className="radio">
             <input type="radio" checked={scope === "all"} onChange={() => setScope("all")} />
@@ -66,7 +66,7 @@ export function ParentExport() {
           <li>ダウンロードしたファイルを、リポジトリの <code>data/questions/</code> に置く</li>
           <li>リポジトリにある元の下書きを承認した場合は、元のファイルからその下書きを消す（同じ id が2つあるとエラーになります）</li>
           <li><code>docker compose run --rm app npm run validate</code> で確認する</li>
-          <li>反映後、一覧の「反映済みを端末から削除」で端末の控えを消す</li>
+          <li>リポジトリに反映してデプロイすると、みんなに公開中の同じ id の問題は「反映済み」になり、リポジトリの方が使われる</li>
         </ol>
       </section>
       {qs.length > 0 && <pre className="json-preview">{json}</pre>}

@@ -18,14 +18,17 @@ export function AdultFeedback({ item, correct, message, extra, action }: Props) 
   const q = item.question;
   return (
     <div className="adult-feedback" aria-live="polite">
-      <div className="adult-reaction">
-        <Hero pose={correct ? "cheer" : "encourage"} size={88} />
-        <p className={`bubble ${correct ? "bubble-good" : "bubble-oshii"}`}>
-          {message}
-          {!correct && <span className="bubble-sub">正解は「{ADULT_LABELS[item.choices.indexOf(q.answer)]}」</span>}
-          {extra}
-        </p>
-      </div>
+      {/* 正解のときは ほめことばを スタンプで少しだけ出すので、ここには出さない（場所を取らないように） */}
+      {!correct && (
+        <div className="adult-reaction">
+          <Hero pose="encourage" size={88} />
+          <p className="bubble bubble-oshii">
+            {message}
+            <span className="bubble-sub">正解は「{ADULT_LABELS[item.choices.indexOf(q.answer)]}」</span>
+            {extra}
+          </p>
+        </div>
+      )}
       {q.explanation && (
         <div className="explanation">
           <h3>📘 解説</h3>

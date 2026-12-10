@@ -8,11 +8,13 @@ import { LevelUpOverlay } from "../fx/LevelUpOverlay";
 import { XpTally } from "../fx/XpTally";
 import { Hero } from "../kid/Hero";
 import { useAdultData } from "./useAdultData";
+import { BattleSummary } from "../adventure/AdventureParts";
+import type { BattleLog } from "../adventure/useBattle";
 
 export interface Answer {
   qid: string;
   correct: boolean;
-  /** FEVER 中に答えたか（正解なら経験値 XP_RULE.feverMultiplier 倍） */
+  /** FEVER 中に答えたか（こうげき力アップ中） */
   fever?: boolean;
 }
 
@@ -21,6 +23,7 @@ interface Props {
   xpBefore: number;
   maxCombo: number;
   onAgain: () => void;
+  battleLog: BattleLog;
 }
 
 function headline(rate: number): string {
@@ -30,14 +33,13 @@ function headline(rate: number): string {
   return "おつかれさま！";
 }
 
-export function AdultResult({ answers, xpBefore, maxCombo, onAgain }: Props) {
+export function AdultResult({ answers, xpBefore, maxCombo, battleLog, onAgain }: Props) {
   const { qmap, questions, domainList } = useAdultData();
   const { play } = useSound();
   const correct = answers.filter((a) => a.correct).length;
   const rate = correct / answers.length;
   const base = correct * XP_RULE.firstTry;
-  const bonus = answers.filter((a) => a.correct && a.fever).length * XP_RULE.firstTry * (XP_RULE.feverMultiplier - 1);
-  const gained = base + bonus;
+  const gained = base;
   const before = levelInfo(xpBefore);
   const after = levelInfo(xpBefore + gained);
   const leveledUp = after.level > before.level;
@@ -74,7 +76,8 @@ export function AdultResult({ answers, xpBefore, maxCombo, onAgain }: Props) {
         ))}
       </p>
       {maxCombo >= 2 && <p className="result-title-line">最大 {maxCombo} COMBO</p>}
-      <XpTally mode="adult" xpBefore={xpBefore} base={base} bonus={bonus} onFinish={onTallied} />
+      <BattleSummary mode="adult" log={battleLog} />
+      <XpTally mode="adult" xpBefore={xpBefore} gained={gained} onFinish={onTallied} />
 
       <section className="result-review">
         <h2>ふりかえり</h2>
@@ -99,7 +102,7 @@ export function AdultResult({ answers, xpBefore, maxCombo, onAgain }: Props) {
           </Link>
         )}
         <button type="button" className={wrongIds.length ? "big-button secondary" : "big-button"} onClick={onAgain}>
-          もう一度クエスト
+          ⚔️ 続けて戦う
         </button>
         <Link to="/adult/stats" className="big-button secondary">成績・熟練度</Link>
         <Link to="/adult" className="big-button secondary">ホームへ</Link>

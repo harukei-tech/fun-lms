@@ -1,0 +1,34 @@
+// Cloudflare Workers の設定（公開用）。使い方は docs/deploy.md
+// 秘密の値（許可するIP・APIキー）はここに書かない。.env.deploy に書いて npm run deploy:secrets で登録する
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "fun-lms",
+	"main": "server/worker.ts",
+	"compatibility_date": "2026-12-01",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	// https://fun-lms.<アカウントのサブドメイン>.workers.dev で公開する
+	"workers_dev": true,
+	// バージョンごとのプレビューURLは作らない（入口を増やさない）
+	"preview_urls": false,
+	"assets": {
+		"directory": "./dist",
+		"binding": "ASSETS",
+		// 画面のファイルも必ず Worker（IPの確認）を通してから返す
+		"run_worker_first": true,
+		"not_found_handling": "single-page-application"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "fun-lms",
+			// npx wrangler d1 create fun-lms で表示される database_id に置き換える（秘密の値ではない）
+			"database_id": "c5694f68-02ae-4f98-9201-477a46ff417e",
+			"migrations_dir": "migrations"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}

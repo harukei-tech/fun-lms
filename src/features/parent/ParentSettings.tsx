@@ -4,6 +4,7 @@ import { subscribeSync, syncStatus, type SyncStatus } from "../../storage/sync";
 import { FAST_UP, LEVEL_DOWN, LEVEL_UP } from "../../engine/level";
 import { loadHistory } from "../../storage/progress";
 import { kidLevels } from "../kid/kidData";
+import { AuthorNameForm } from "./AuthorName";
 
 const SYNC_TEXT: Record<SyncStatus, string> = {
   synced: "✅ サーバーのデータベースに保存しています。",
@@ -18,6 +19,14 @@ export function ParentSettings() {
   return (
     <main className="screen">
       <KidLevelPanel />
+      <section className="panel">
+        <h2>作成者の名前</h2>
+        <p className="muted small">
+          問題を公開・変更すると、この名前が記録され、問題の一覧に「作成：○○」と表示されます。
+          名前のほかに、このブラウザの利用者（クッキー）でも見分けているので、同じ名前の人がいても「自分の問題」は区別できます。
+        </p>
+        <AuthorNameForm />
+      </section>
       {done ? <p className="flash">PINを変更しました。</p> : <SetupPin title="PINの変更" onDone={() => setDone(true)} />}
       <section className="panel">
         <h2>学習データの保存</h2>
@@ -32,12 +41,12 @@ export function ParentSettings() {
   );
 }
 
-/** 甥っ子の、教科ごとのいまの位置（自動で決まる。保護者の操作はいらない） */
+/** 小学生モードの、教科ごとのいまの位置（自動で決まる。保護者の操作はいらない） */
 function KidLevelPanel() {
   const levels = kidLevels(loadHistory("kid"));
   return (
     <section className="panel">
-      <h2>甥っ子のいまの学習レベル</h2>
+      <h2>小学生モードのいまの学習レベル</h2>
       <p className="muted small">
         操作は不要です。教科ごとに小1のいちばん易しい問題から始め、正誤に合わせて自動で上下します（1年ステップ1〜3 → 2年ステップ1〜3 → …）。
         いまの段の問題を{FAST_UP}問つづけて、または直近{LEVEL_UP.window}問中{LEVEL_UP.need}問、1回目で正解すると1段上へ。

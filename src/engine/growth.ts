@@ -5,10 +5,16 @@ import { byId, rate, tallyBy } from "./stats";
 
 /* ===== 経験値 ===== */
 
-/** 1回目で正解 +10、2回目以降で正解 +5（kid）。adult の不正解は 0。FEVER 中の正解は 1.5倍 */
-export const XP_RULE = { firstTry: 10, retry: 5, feverMultiplier: 1.5 } as const;
+/** 1回目で正解 +10、2回目以降で正解 +5（kid）。adult の不正解は 0 */
+export const XP_RULE = { firstTry: 10, retry: 5 } as const;
 
-/** 1回目での正解がこの数だけ続くと FEVER。次の問題から経験値が1.5倍になる（間違えると終わる） */
+/**
+ * 以前は FEVER 中の正解で経験値が1.5倍だった。そのころの履歴（fever: true）はそのまま数える（レベルが下がらないように）。
+ * いまの FEVER は こうげき力アップ（engine/battle.ts の FEVER_ATTACK）で、履歴に fever は残さない。
+ */
+export const LEGACY_FEVER_XP = 1.5;
+
+/** 1回目での正解がこの数だけ続くと FEVER。次の問題から こうげき力アップ（間違えると終わる） */
 export const FEVER_AT = 3;
 /** 回答する前のコンボ数で、その問題が FEVER 中かを決める */
 export const isFever = (comboBefore: number): boolean => comboBefore >= FEVER_AT;
@@ -20,7 +26,7 @@ export function baseXp(r: AnswerRecord): number {
 
 export function xpForRecord(r: AnswerRecord): number {
   const base = baseXp(r);
-  return r.fever ? base * XP_RULE.feverMultiplier : base;
+  return r.fever ? base * LEGACY_FEVER_XP : base;
 }
 
 /** 経験値は保存せず、履歴から毎回計算する（履歴と食い違わないように） */
@@ -71,7 +77,7 @@ export const ADULT_TITLES: readonly { level: number; title: string }[] = [
   { level: 7, title: "暗号マスター" },
   { level: 10, title: "インシデント・ハンター" },
   { level: 15, title: "ゼロデイ・スレイヤー" },
-  { level: 20, title: "伝説の支援士" },
+  { level: 20, title: "伝説のセキュリティ専門家" },
 ];
 
 const pickTitle = (list: readonly { level: number; title: string }[], level: number) => {

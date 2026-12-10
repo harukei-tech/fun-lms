@@ -1,6 +1,10 @@
 import { useMemo } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { KID_SESSION, reviewCount } from "../../engine/session";
+import { reviewCount } from "../../engine/session";
+import { runGoal } from "../../engine/battle";
+import { loadAdventure } from "../../storage/adventure";
+import { DUNGEONS } from "../adventure/dungeons";
+import { KID_RUN } from "./KidPlay";
 import { sfx } from "../../audio/sfx";
 import { Hero, HERO_NAME } from "./Hero";
 import { SoundToggle } from "../fx/SoundToggle";
@@ -10,16 +14,16 @@ import { kidTitle, levelInfo, totalXp, type LevelInfo } from "../../engine/growt
 import { answersToLevelUp, DAILY_GOAL, masteryStars, streak, todayCount, type Streak } from "../../engine/motivation";
 import { loadHistory } from "../../storage/progress";
 import { updateMastery } from "../../storage/growth";
-import { XpBar } from "../growth/XpBar";
 import { domainIcon } from "../home/domainIcons";
-import { MissionCard, NextGoal, StageMap, type Stage } from "../home/HomeParts";
+import { HomeRecords, StageMap, type Stage } from "../home/HomeParts";
+import { DungeonCard } from "../adventure/AdventureParts";
 
 export { kidPool } from "./kidData";
 
 
 /** ソラのセリフ：いまの状況で一番やる気が出そうな一言を選ぶ */
 function heroLine(o: { first: boolean; today: number; goal: number; lv: LevelInfo; st: Streak; review: number }): string {
-  if (o.first) return `ぼくは ${HERO_NAME}！\nいっしょに さんすうと かんじの ぼうけんに いこう！`;
+  if (o.first) return `ぼくは ${HERO_NAME}！\nもんだいを といて モンスターを やっつけよう！`;
   if (o.today >= o.goal) return "きょうの ミッション クリア！ すごいぞ！\nもっと つよく なりに いこう！";
   const n = answersToLevelUp(o.lv);
   if (n <= 2) return `あと ${n}もん せいかいで レベルアップ！\nいまが チャンスだ！`;
@@ -39,6 +43,8 @@ export function KidHome() {
   const st = streak(history);
   const goal = DAILY_GOAL.kid;
   const review = reviewCount(pool, history);
+  // つぎの ぼうけんの目標（ボスの階なら ボスせん）
+  const runG = runGoal(loadAdventure("kid"), DUNGEONS.kid, KID_RUN.default);
   // 教科ごとの、いまの学年・ステップ（正誤から自動で決まる）
   const levels = kidLevels(history);
 
@@ -73,30 +79,28 @@ export function KidHome() {
         </p>
       </div>
 
-      <Link to="/kid/growth" className="kid-status">
-        <span className="kid-title">⭐ {kidTitle(lv.level)}</span>
-        <XpBar info={lv} />
-        <NextGoal mode="kid" lv={lv} />
-        <span className="kid-status-link">せいちょう きろくを みる →</span>
-      </Link>
-
-      <MissionCard mode="kid" count={today} goal={goal} streak={st} />
-
-      {pool.length === 0 ? (
-        <p className="notice">まだ もんだいが ないよ。おとなの ひとに きいてみてね。</p>
-      ) : (
-        <>
+      <section className="home-section home-adventure" aria-label="ぼうけん">
+        <DungeonCard mode="kid" />
+        {pool.length === 0 ? (
+          <p className="notice">まだ もんだいが ないよ。おとなの ひとに きいてみてね。</p>
+        ) : (
           <div className="start-area">
-            <button type="button" className="big-button start-button" onClick={() => go(`n=${KID_SESSION.max}`)}>
-              🚀 ぼうけん しゅっぱつ！
-              <small>{Math.min(KID_SESSION.max, pool.length)}もん ちょうせん</small>
+            <button type="button" className={`big-button start-button${runG.boss ? " is-boss" : ""}`} onClick={() => go(`t=${KID_RUN.default}`)}>
+              {runG.boss ? "👹 ボスせんに いどむ！" : "⚔️ ぼうけんに いく！"}
+              <small>{runG.boss ? "ボスを たおせ！" : `モンスターを ${runG.count}たい たおそう`}</small>
             </button>
-            <button type="button" className="big-button secondary short-button" onClick={() => go(`n=${KID_SESSION.min}`)}>
-              ⚡ さくっと {Math.min(KID_SESSION.min, pool.length)}もん
+            <button type="button" className="big-button secondary short-button" onClick={() => go("t=1")}>
+              ⚡ さくっと 1たい だけ
             </button>
           </div>
+        )}
+      </section>
 
-          <p className="stage-lead">ほしを えらんで ちょうせん！</p>
+      <HomeRecords mode="kid" lv={lv} title={kidTitle(lv.level)} today={today} goal={goal} streak={st} />
+
+      {pool.length > 0 && (
+        <section className="home-section" aria-labelledby="kid-stages">
+          <h2 className="home-section-title" id="kid-stages">🪐 ほしを えらんで たたかう</h2>
           {kidSubjects().map((s) => (
             <StageMap
               key={s}
@@ -104,10 +108,10 @@ export function KidHome() {
               sub={levels[s] && <StepMeter subject={s} lv={levels[s]} />}
               stages={kidSubjectDomains(s).map(stageOf)}
               unitLabel="もん"
-              onPick={(d) => go(new URLSearchParams({ n: String(KID_SESSION.max), domain: d }).toString())}
+              onPick={(d) => go(new URLSearchParams({ t: String(KID_RUN.default), domain: d }).toString())}
             />
           ))}
-        </>
+        </section>
       )}
     </main>
   );

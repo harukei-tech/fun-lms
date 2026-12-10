@@ -8,14 +8,16 @@ export function Home() {
       <div className="home-choices">
         <Link to="/kid" className="home-card home-card-kid">
           <Hero pose="idle" size={110} />
-          <span>さんすう・かんじ<br />ぼうけん</span>
+          <span className="home-card-who">こども</span>
+          <span className="home-card-what">さんすう・かんじ ぼうけん</span>
         </Link>
         <Link to="/adult" className="home-card home-card-adult">
           <span className="home-card-hero">
             <Hero pose="idle" size={110} />
             <span className="home-card-badge" aria-hidden="true">🔐</span>
           </span>
-          <span>支援士<br />クエスト</span>
+          <span className="home-card-who">おとな</span>
+          <span className="home-card-what">情報セキュリティ クエスト</span>
         </Link>
       </div>
       <Link to="/parent" className="parent-link">保護者・問題管理</Link>

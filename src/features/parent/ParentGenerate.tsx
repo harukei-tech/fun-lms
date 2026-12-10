@@ -9,7 +9,8 @@ import { QuestionSchema } from "../../schema/question";
 import { addEntries } from "../../storage/drafts";
 import { Hero } from "../kid/Hero";
 import { approveEntry } from "./actions";
-import { aiStatus, generate, type GeneratedItem, type GenerateResponse } from "./aiClient";
+import type { Bank } from "../../data/questionBank";
+import { aiStatus, generate, type AiStatus, type GeneratedItem, type GenerateResponse } from "./aiClient";
 import { IssueList } from "./IssueList";
 import { PreviewPlayer } from "./PreviewPlayer";
 
@@ -52,15 +53,19 @@ export function ParentGenerate() {
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<GenerateResponse | null>(null);
   const [cards, setCards] = useState<CardState[]>([]);
-  const [status, setStatus] = useState<{ ready: boolean; mock: boolean } | null | undefined>(undefined);
+  const [status, setStatus] = useState<AiStatus | null | undefined>(undefined);
   const abort = useRef<AbortController | null>(null);
 
   // 教科が複数あるとき（kid：さんすう・こくご）は、全教科の分野から選べるようにする
   const domainList = Object.entries(domains[mode] ?? {}).flatMap(([subject, ds]) => ds.map((d) => ({ subject, d })));
 
-  useEffect(() => {
+  const checkStatus = () => {
+    setStatus(undefined);
     void aiStatus().then(setStatus);
-  }, []);
+  };
+  useEffect(checkStatus, []);
+  // 生成サービスにつながり（Worker 経由か、この PC の localhost）、トークンも設定されているときだけ作れる
+  const canGenerate = !!status && (status.ready || status.mock);
 
   useEffect(() => {
     if (!loading) return;
@@ -76,6 +81,7 @@ export function ParentGenerate() {
     setElapsed(0);
     abort.current = new AbortController();
     try {
+      if (!status) throw new Error("問題生成サービスにつながっていません");
       const bank = getBank();
       const same = bank.questions.filter((q) => q.mode === mode);
       const res = await generate(
@@ -89,6 +95,7 @@ export function ParentGenerate() {
           existing: same.map((q) => q.question.slice(0, 300)).slice(0, 300),
           units: [...new Set(same.map((q) => q.unit))],
         },
+        status.via,
         abort.current.signal,
       );
       setResult(res);
@@ -108,23 +115,41 @@ export function ParentGenerate() {
     setCard(i, { status: "draft", key: entry.key });
     return entry.key;
   };
-  const publish = (i: number) => {
-    const c = cards[i];
+  const [publishing, setPublishing] = useState(false);
+  /** みんなに公開する。失敗したら下書きとして残す */
+  const publishOne = async (i: number, c: CardState, bank: () => Bank): Promise<boolean> => {
     const key = c.status === "draft" ? c.key : addEntries([result!.items[i].raw])[0].key;
     try {
-      const id = approveEntry(getBank(), key);
+      const id = await approveEntry(bank(), key);
       setCard(i, { status: "published", id });
+      return true;
     } catch (e) {
       setCard(i, { status: "draft", key });
       setError((e as Error).message);
+      return false;
     }
+  };
+  const publish = async (i: number) => {
+    setPublishing(true);
+    await publishOne(i, cards[i], getBank);
+    setPublishing(false);
   };
   const edit = (i: number) => {
     const c = cards[i];
     const key = c.status === "draft" ? c.key : saveDraft(i);
     nav(`/parent/q/${encodeURIComponent(key)}`);
   };
-  const publishAll = () => result?.items.forEach((it, i) => isValid(it) && cards[i].status !== "published" && cards[i].status !== "discarded" && publish(i));
+  // id がぶつからないよう1問ずつ順に公開する。失敗したらそこで止める
+  const publishAll = async () => {
+    if (!result) return;
+    setPublishing(true);
+    for (const [i, it] of result.items.entries()) {
+      const c = cards[i];
+      if (!isValid(it) || c.status === "published" || c.status === "discarded") continue;
+      if (!(await publishOne(i, c, getBank))) break;
+    }
+    setPublishing(false);
+  };
 
   const pending = cards.filter((c) => c.status === "new" || c.status === "draft").length;
 
@@ -135,9 +160,17 @@ export function ParentGenerate() {
         どんな問題がほしいかを、ふつうの文章で書いてください。AIが問題・選択肢・答え・ヒントや解説を作ります。
         できた問題は、実際の画面で試してから公開できます。
       </p>
-      {status === null && <p className="notice-line">問題生成サーバーにつながりません。<code>docker compose up -d</code> で api が動いているか確認してください。</p>}
+      {status === null && (
+        <p className="notice-line">
+          PC の問題生成サービスにつながらないため、いまは AI で作れません。PC で次のどちらかを動かしてから、もう一度確認してください。
+          <br />・スマホなど、どの端末からも使う：<code>docker compose --profile tunnel up -d generator tunnel</code>
+          <br />・この PC のブラウザからだけ使う：<code>docker compose up -d generator</code>
+          <br />手で問題を作る・直す・公開するのは、いつでもできます。{" "}
+          <button type="button" className="secondary-button" onClick={checkStatus}>もう一度確認する</button>
+        </p>
+      )}
       {status && !status.ready && (
-        <p className="notice-line">AIのAPIキーが設定されていません。プロジェクトの <code>.env</code> に <code>ANTHROPIC_API_KEY=...</code> を書いて、<code>docker compose up -d api</code> で再起動してください。</p>
+        <p className="notice-line">問題生成サービスに Claude Code のトークンが設定されていません。PC の <code>.env</code> に <code>CLAUDE_CODE_OAUTH_TOKEN=...</code> を書いて、<code>docker compose up -d generator</code> で再起動してください。</p>
       )}
       {status?.mock && <p className="notice-line">いまは動作確認モード（MOCK_AI=1）です。AIは呼ばずに、決まった問題を返します。</p>}
 
@@ -145,7 +178,7 @@ export function ParentGenerate() {
         <div className="mode-pick" role="radiogroup" aria-label="だれ向け">
           {(["kid", "adult"] as Mode[]).map((m) => (
             <button key={m} type="button" role="radio" aria-checked={mode === m} className={mode === m ? "pick on" : "pick"} onClick={() => { setMode(m); setDomain(""); }}>
-              {m === "kid" ? "👦 甥っ子（さんすう／かんじ）" : "🔐 自分（支援士）"}
+              {m === "kid" ? "🎒 小学生（さんすう／かんじ）" : "🔐 おとな（情報セキュリティ）"}
             </button>
           ))}
         </div>
@@ -198,7 +231,7 @@ export function ParentGenerate() {
         </div>
 
         <div className="button-row">
-          <button type="button" className="primary-button" disabled={loading || !request.trim()} onClick={run}>
+          <button type="button" className="primary-button" disabled={loading || !request.trim() || !canGenerate} onClick={run}>
             {loading ? "作っています…" : result ? "もう一度作る" : "問題を作る"}
           </button>
           {loading && <button type="button" className="secondary-button" onClick={() => abort.current?.abort()}>やめる</button>}
@@ -217,7 +250,7 @@ export function ParentGenerate() {
         <section>
           <div className="ai-result-head">
             <h2>できた問題（{result.items.length}問）</h2>
-            {pending > 0 && <button type="button" className="primary-button" onClick={publishAll}>問題のないものを全部公開</button>}
+            {pending > 0 && <button type="button" className="primary-button" disabled={publishing} onClick={() => void publishAll()}>問題のないものを全部公開</button>}
           </div>
           {result.note && <p className="notice-line">AIからのメモ：{result.note}</p>}
           {result.repaired && <p className="muted small">AIが最初の案のまちがいを自分で直しました。</p>}
@@ -230,7 +263,7 @@ export function ParentGenerate() {
                 <article key={i} className="panel ai-card">
                   <div className="ai-card-head">
                     <strong>{i + 1}問目</strong>
-                    {c.status === "published" && <span className="badge badge-good">公開しました（{c.id}）</span>}
+                    {c.status === "published" && <span className="badge badge-good">みんなに公開しました（{c.id}）</span>}
                     {c.status === "draft" && <span className="badge badge-draft">下書きに保存しました</span>}
                     {!isValid(it) && <span className="badge badge-error">直すところがあります</span>}
                   </div>
@@ -238,7 +271,7 @@ export function ParentGenerate() {
                   <IssueList issues={it.issues} />
                   {c.status !== "published" && (
                     <div className="button-row">
-                      <button type="button" className="primary-button" disabled={!isValid(it)} onClick={() => publish(i)}>公開する</button>
+                      <button type="button" className="primary-button" disabled={publishing || !isValid(it)} onClick={() => void publish(i)}>公開する</button>
                       <button type="button" className="secondary-button" onClick={() => edit(i)}>手直しする</button>
                       {c.status === "new" && <button type="button" className="secondary-button" onClick={() => saveDraft(i)}>下書きに保存</button>}
                       {c.status === "new" && <button type="button" className="danger-button" onClick={() => setCard(i, { status: "discarded" })}>いらない</button>}

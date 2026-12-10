@@ -6,16 +6,19 @@ import { totalXp } from "../../engine/growth";
 import { appendHistory, loadHistory } from "../../storage/progress";
 import { useSound } from "../../app/SoundContext";
 import { confettiBig, confettiBurst } from "../fx/celebrate";
-import { ComboBadge, isComboMilestone } from "../fx/Combo";
+import { isComboMilestone } from "../fx/Combo";
 import { SoundToggle } from "../fx/SoundToggle";
 import { AdultFeedback, ADULT_OSHII, ADULT_PRAISE, pick } from "./AdultFeedback";
 import { AdultResult, type Answer } from "./AdultResult";
+import { useBattle } from "../adventure/useBattle";
+import { BattlePanel } from "../adventure/BattlePanel";
 import { useAdultData } from "./useAdultData";
 import { FEVER_AT, isFever } from "../../engine/growth";
 import { domainIcon } from "../home/domainIcons";
-import { FeverAura, FeverGauge, FeverIntro, JourneyTrack, QuestionBanner, Stamp, useScrollTopOn, type StampInfo } from "../play/PlayParts";
+import { FeverAura, FeverGauge, FeverIntro, QuestionBanner, Stamp, useScrollTopOn, type StampInfo } from "../play/PlayParts";
 
 const STRATEGIES: Strategy[] = ["smart", "review", "random"];
+const BATCH = 5;
 
 /** 出題条件（URL）か「もう一度」で、状態ごと作り直す */
 export function AdultPlay() {
@@ -27,19 +30,31 @@ export function AdultPlay() {
 function AdultSession({ params, onAgain }: { params: URLSearchParams; onAgain: () => void }) {
   const { questions } = useAdultData();
   const { play } = useSound();
-  const n = Math.max(1, Math.min(50, Number(params.get("n")) || 10));
+  // 1回の出撃で倒す数（1〜3）。問題の数では終わらない
+  const target = Math.max(1, Math.min(3, Number(params.get("t")) || 2));
   const s = params.get("s");
   const strategy: Strategy = STRATEGIES.includes(s as Strategy) ? (s as Strategy) : "smart";
   const domain = params.get("domain");
   const unit = params.get("unit");
   const ids = params.get("ids")?.split(",").filter(Boolean);
 
-  const items = useMemo(() => {
-    const pool = questions.filter(
-      (q) => (!domain || q.domain === domain) && (!unit || q.unit === unit) && (!ids || ids.includes(q.id)),
-    );
-    return buildSession(pool, ids ? ids.length : n, { history: loadHistory("adult"), strategy: ids ? "random" : strategy });
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps -- 条件が変わったらコンポーネントごと作り直す
+  // 問題は BATCH 問ずつ組み、足りなくなったら足す。
+  // ids=（お試し）と 復習モードは、問題がなくなったらそこで終わり（復習完了）
+  const pool = useMemo(
+    () => questions.filter((q) => (!domain || q.domain === domain) && (!unit || q.unit === unit) && (!ids || ids.includes(q.id))),
+    [], // eslint-disable-line react-hooks/exhaustive-deps -- 条件が変わったらコンポーネントごと作り直す
+  );
+  const finite = !!ids || strategy === "review";
+  const plan = useCallback(
+    (exclude: readonly string[]) =>
+      buildSession(
+        pool.filter((q) => !exclude.includes(q.id)),
+        ids ? ids.length : BATCH,
+        { history: loadHistory("adult"), strategy: ids ? "random" : strategy },
+      ),
+    [pool, ids, strategy],
+  );
+  const [items, setItems] = useState(() => plan([]));
   const xpBefore = useMemo(() => totalXp(loadHistory("adult")), []);
 
   const [index, setIndex] = useState(0);
@@ -52,6 +67,9 @@ function AdultSession({ params, onAgain }: { params: URLSearchParams; onAgain: (
   const [stamp, setStamp] = useState<StampInfo | null>(null);
   const [feverIntro, setFeverIntro] = useState(false);
   const closeIntro = useCallback(() => setFeverIntro(false), []);
+  // バトル：正解でモンスターに攻撃、不正解で敵の攻撃（演出のみ）
+  const battle = useBattle("adult", target);
+  const [runOver, setRunOver] = useState(false);
   useScrollTopOn(`${index}-${done}`);
 
   const item = items[index];
@@ -63,13 +81,21 @@ function AdultSession({ params, onAgain }: { params: URLSearchParams; onAgain: (
       setSelected(c);
       const fever = correct && isFever(combo);
       setAnswers((a) => [...a, { qid: item.question.id, correct, fever }]);
-      appendHistory("adult", { qid: item.question.id, firstTry: correct, attempts: 1, at: Date.now(), ...(fever ? { fever } : {}) });
-      setStamp({ id: Date.now(), result: correct ? "good" : "miss", fever });
+      appendHistory("adult", { qid: item.question.id, firstTry: correct, attempts: 1, at: Date.now() });
+      setStamp(
+        correct
+          ? { id: Date.now(), result: "good", fever, text: pick(ADULT_PRAISE), combo: combo + 1 }
+          : { id: Date.now(), result: "miss", fever },
+      );
+      if (correct) {
+        const { achieved } = battle.attack(item.question, { firstTry: true, comboBefore: combo, fever });
+        if (achieved) setRunOver(true);
+      } else battle.enemyAttack();
       if (correct) {
         const nc = combo + 1;
         setCombo(nc);
         setMaxCombo((m) => Math.max(m, nc));
-        setMessage(pick(ADULT_PRAISE));
+        setMessage("");
         if (isComboMilestone(nc)) confettiBig();
         else confettiBurst();
         play("correct");
@@ -83,18 +109,27 @@ function AdultSession({ params, onAgain }: { params: URLSearchParams; onAgain: (
         play("oops");
       }
     },
-    [item, selected, combo, play],
+    [item, selected, combo, play, battle],
   );
 
   const next = useCallback(() => {
     if (selected === null) return;
-    if (index === items.length - 1) setDone(true);
-    else {
-      play("tap");
-      setIndex((i) => i + 1);
-      setSelected(null);
+    const outOfQuestions = finite && index === items.length - 1;
+    if (runOver || outOfQuestions) {
+      setDone(true);
+      return;
     }
-  }, [index, items.length, selected, play]);
+    // 足りなくなったら足す（出した問題は除く。なくなったら出しなおす）
+    if (index === items.length - 1) {
+      const asked = items.map((it) => it.question.id);
+      let more = plan(asked);
+      if (more.length === 0) more = plan(asked.slice(-3));
+      setItems([...items, ...more]);
+    }
+    play("tap");
+    setIndex((i) => i + 1);
+    setSelected(null);
+  }, [index, items, selected, play, runOver, finite, plan]);
 
   // キーボード：1〜4 で回答、Enter・→ で次へ
   useEffect(() => {
@@ -120,12 +155,13 @@ function AdultSession({ params, onAgain }: { params: URLSearchParams; onAgain: (
     );
   }
 
-  if (done) return <AdultResult answers={answers} xpBefore={xpBefore} maxCombo={maxCombo} onAgain={onAgain} />;
+  if (done) return <AdultResult answers={answers} xpBefore={xpBefore} maxCombo={maxCombo} battleLog={battle.log} onAgain={onAgain} />;
 
   const q = item.question;
   const answered = selected !== null;
   const correct = answered && isCorrect(q, selected);
-  const last = index === items.length - 1;
+  /** この問題で出撃終わり（目標達成、または 復習・お試しの問題がなくなった） */
+  const last = answered && (runOver || (finite && index === items.length - 1));
 
   return (
     <main className={`screen adult-play play-screen${isFever(combo) ? " is-fever" : ""}`}>
@@ -135,7 +171,7 @@ function AdultSession({ params, onAgain }: { params: URLSearchParams; onAgain: (
         <Link to="/adult" className="back-link">← 中断</Link>
         <SoundToggle mode="adult" />
       </div>
-      <JourneyTrack mode="adult" total={items.length} index={index} results={items.map((_, i) => (answers[i] ? (answers[i].correct ? "good" : "miss") : undefined))} />
+      <BattlePanel mode="adult" dungeon={battle.dungeon} state={battle.state} fx={battle.fx} turn={index} log={battle.log} />
       <FeverGauge mode="adult" combo={combo} />
       {stamp && <Stamp key={stamp.id} mode="adult" info={stamp} />}
       <QuestionCard
@@ -149,7 +185,7 @@ function AdultSession({ params, onAgain }: { params: URLSearchParams; onAgain: (
           <QuestionBanner
             mode="adult"
             index={index}
-            total={items.length}
+            total={finite ? items.length : 0}
             domain={q.domain}
             icon={domainIcon(q.domain)}
             difficulty={q.difficulty}
@@ -162,7 +198,6 @@ function AdultSession({ params, onAgain }: { params: URLSearchParams; onAgain: (
               item={item}
               correct={correct}
               message={message}
-              extra={correct && <ComboBadge count={combo} mode="adult" />}
               action={
                 <button type="button" className="big-button next-button" onClick={next} autoFocus>
                   {last ? "結果を見る！" : "次の問題 →"}

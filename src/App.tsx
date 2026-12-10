@@ -6,6 +6,7 @@ import { AdultHome } from "./features/adult/AdultHome";
 import { AdultPlay } from "./features/adult/AdultPlay";
 import { KidHome } from "./features/kid/KidHome";
 import { KidPlay } from "./features/kid/KidPlay";
+import { Zukan } from "./features/adventure/Zukan";
 
 // グラフ（recharts）と親ページは、開いたときに読み込む（最初の表示を軽くするため）
 const named = <K extends string>(p: Promise<Record<K, React.ComponentType>>, k: K) => p.then((m) => ({ default: m[k] }));
@@ -38,11 +39,13 @@ export function App() {
             <Route index element={<KidHome />} />
             <Route path="play" element={<KidPlay />} />
             <Route path="growth" element={<KidGrowth />} />
+            <Route path="zukan" element={<Zukan mode="kid" />} />
           </Route>
           <Route path="/adult" element={<ModeLayout mode="adult" />}>
             <Route index element={<AdultHome />} />
             <Route path="play" element={<AdultPlay />} />
             <Route path="stats" element={<AdultStats />} />
+            <Route path="zukan" element={<Zukan mode="adult" />} />
           </Route>
           <Route path="/parent" element={<ParentLayout />}>
             <Route index element={<ParentHome />} />

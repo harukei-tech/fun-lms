@@ -1,32 +1,16 @@
 /** ローカル用の保存先：Node 組み込みの SQLite（追加のパッケージ不要） */
+import { readdirSync, readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
-import { HISTORY_LIMIT, type Store, type StoredAnswer, type StoreMode, type UserData } from "./store";
+import { HISTORY_LIMIT, type SharedRow, type Store, type StoredAnswer, type StoreMode, type UserData } from "./store";
+import { fromSharedRow, type SharedDbRow } from "./sharedRow";
 
-const SCHEMA = `
-CREATE TABLE IF NOT EXISTS users (
-  id         TEXT PRIMARY KEY,   -- クッキーの値の SHA-256（クッキーそのものは保存しない）
-  created_at INTEGER NOT NULL,
-  last_seen  INTEGER NOT NULL
-);
-CREATE TABLE IF NOT EXISTS answers (
-  user_id   TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-  mode      TEXT NOT NULL CHECK (mode IN ('kid', 'adult')),
-  qid       TEXT NOT NULL,
-  first_try INTEGER NOT NULL,
-  attempts  INTEGER NOT NULL,
-  at        INTEGER NOT NULL,
-  fever     INTEGER NOT NULL DEFAULT 0,
-  PRIMARY KEY (user_id, mode, qid, at)
-);
-CREATE INDEX IF NOT EXISTS answers_by_time ON answers (user_id, mode, at);
-CREATE TABLE IF NOT EXISTS kv (
-  user_id    TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-  key        TEXT NOT NULL,
-  value      TEXT NOT NULL,
-  updated_at INTEGER NOT NULL,
-  PRIMARY KEY (user_id, key)
-);
-`;
+// テーブル定義は D1 と共通（migrations/*.sql を番号順に。どれも IF NOT EXISTS なので毎回流してよい）
+const MIGRATIONS = new URL("../migrations/", import.meta.url);
+const SCHEMA = readdirSync(MIGRATIONS)
+  .filter((f) => f.endsWith(".sql"))
+  .sort()
+  .map((f) => readFileSync(new URL(f, MIGRATIONS), "utf8"))
+  .join("\n");
 
 interface AnswerRow {
   qid: string;
@@ -57,6 +41,22 @@ export function openSqliteStore(path: string): Store {
     "INSERT INTO kv (user_id, key, value, updated_at) VALUES (?, ?, ?, ?) ON CONFLICT (user_id, key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at",
   );
 
+  const listShared = db.prepare("SELECT * FROM shared_questions ORDER BY id");
+  const insertShared = db.prepare(
+    "INSERT OR IGNORE INTO shared_questions (id, mode, data, author_id, author_name, created_at, updated_by_id, updated_by_name, updated_at, deleted_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, NULL)",
+  );
+  const updateShared = db.prepare(
+    "UPDATE shared_questions SET data = ?, updated_by_id = ?, updated_by_name = ?, updated_at = ? WHERE id = ? AND deleted_at IS NULL",
+  );
+  const deleteShared = db.prepare(
+    "UPDATE shared_questions SET deleted_at = ?, updated_by_id = ?, updated_by_name = ?, updated_at = ? WHERE id = ? AND deleted_at IS NULL",
+  );
+
+  const getSetting = db.prepare("SELECT value, updated_at FROM settings WHERE key = ?");
+  const setSetting = db.prepare(
+    "INSERT INTO settings (key, value, updated_at) VALUES (?, ?, ?) ON CONFLICT (key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at",
+  );
+
   const toAnswer = (r: AnswerRow): StoredAnswer => ({
     qid: r.qid,
     firstTry: r.first_try === 1,
@@ -66,16 +66,16 @@ export function openSqliteStore(path: string): Store {
   });
 
   return {
-    touchUser: (id, now) => Number(touch.run(now, id).changes) > 0,
-    createUser: (id, now) => void create.run(id, now, now),
-    isEmpty: (id) => !anyAnswer.get(id) && !anyValue.get(id),
-    load(id): UserData {
+    touchUser: async (id, now) => Number(touch.run(now, id).changes) > 0,
+    createUser: async (id, now) => void create.run(id, now, now),
+    isEmpty: async (id) => !anyAnswer.get(id) && !anyValue.get(id),
+    async load(id): Promise<UserData> {
       const rows = (mode: StoreMode) => (history.all(id, mode, HISTORY_LIMIT) as unknown as AnswerRow[]).map(toAnswer);
       const kv: Record<string, unknown> = {};
       for (const r of values.all(id) as unknown as { key: string; value: string }[]) kv[r.key] = JSON.parse(r.value);
       return { history: { kid: rows("kid"), adult: rows("adult") }, kv };
     },
-    appendAnswers(id, mode, records) {
+    async appendAnswers(id, mode, records) {
       db.exec("BEGIN");
       try {
         for (const r of records) insertAnswer.run(id, mode, r.qid, r.firstTry ? 1 : 0, r.attempts, r.at, r.fever ? 1 : 0);
@@ -85,6 +85,16 @@ export function openSqliteStore(path: string): Store {
         throw e;
       }
     },
-    putValue: (id, key, value, now) => void upsertValue.run(id, key, JSON.stringify(value), now),
+    putValue: async (id, key, value, now) => void upsertValue.run(id, key, JSON.stringify(value), now),
+    listShared: async () => (listShared.all() as unknown as SharedDbRow[]).map(fromSharedRow),
+    insertShared: async (r: SharedRow) =>
+      Number(insertShared.run(r.id, r.mode, r.data, r.authorId, r.authorName, r.createdAt, r.updatedById, r.updatedByName, r.updatedAt).changes) > 0,
+    updateShared: async (id, data, by, now) => Number(updateShared.run(data, by.id, by.name, now, id).changes) > 0,
+    deleteShared: async (id, by, now) => Number(deleteShared.run(now, by.id, by.name, now, id).changes) > 0,
+    async getSetting(key) {
+      const r = getSetting.get(key) as { value: string; updated_at: number } | undefined;
+      return r ? { value: r.value, updatedAt: r.updated_at } : null;
+    },
+    setSetting: async (key, value, now) => void setSetting.run(key, value, now),
   };
 }

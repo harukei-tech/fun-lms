@@ -1,5 +1,7 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { FEVER_AT, isFever, XP_RULE } from "../../engine/growth";
+import { FEVER_ATTACK } from "../../engine/battle";
+import { ComboBadge } from "../fx/Combo";
+import { FEVER_AT, isFever } from "../../engine/growth";
 import type { Mode } from "../../schema/question";
 import { Hero } from "../kid/Hero";
 
@@ -51,7 +53,7 @@ export function JourneyTrack({ mode, total, index, results }: { mode: Mode; tota
 }
 
 /**
- * FEVER ゲージ。1回目での正解が FEVER_AT 回続くと満タンになり FEVER（経験値 XP_RULE.feverMultiplier 倍）。
+ * FEVER ゲージ。1回目での正解が FEVER_AT 回続くと満タンになり FEVER（こうげき力 FEVER_ATTACK 倍）。
  * 経験値やレベルは問題中には出さず、結果画面でまとめて見せる。
  */
 export function FeverGauge({ mode, combo }: { mode: Mode; combo: number }) {
@@ -69,11 +71,11 @@ export function FeverGauge({ mode, combo }: { mode: Mode; combo: number }) {
       <span className="fg-text">
         {fever
           ? kid
-            ? `🔥 けいけんち ${XP_RULE.feverMultiplier}ばい！（${combo}れんぞく）`
-            : `🔥 経験値 ×${XP_RULE.feverMultiplier}（${combo} COMBO）`
+            ? `🔥 こうげき力 ${FEVER_ATTACK}ばい！（${combo}れんぞく）`
+            : `🔥 攻撃力 ×${FEVER_ATTACK}（${combo} COMBO）`
           : kid
             ? `あと ${rest}もん れんぞく せいかいで フィーバー！`
-            : `あと ${rest}連続正解で FEVER（経験値×${XP_RULE.feverMultiplier}）`}
+            : `あと ${rest}連続正解で FEVER（攻撃力×${FEVER_ATTACK}）`}
       </span>
     </div>
   );
@@ -93,7 +95,7 @@ export function FeverIntro({ mode, onDone }: { mode: Mode; onDone: () => void })
         <Hero pose="victory" size={130} />
         <p className="fever-title">{kid ? "フィーバー タイム！！" : "FEVER TIME!!"}</p>
         <p className="fever-sub">
-          {kid ? `つぎの もんだいから けいけんち ${XP_RULE.feverMultiplier}ばい！` : `次の問題から 経験値 ×${XP_RULE.feverMultiplier}！`}
+          {kid ? `つぎの もんだいから こうげき力 ${FEVER_ATTACK}ばい！` : `次の問題から 攻撃力 ×${FEVER_ATTACK}！`}
         </p>
         <p className="fever-note">{kid ? "まちがえるまで つづくよ！" : "ミスするまで継続！"}</p>
       </div>
@@ -157,8 +159,12 @@ export function QuestionBanner({ mode, index, total, domain, icon, difficulty, g
 export interface StampInfo {
   id: number;
   result: "good" | "miss";
-  /** FEVER 中の正解なら「XP ×倍率」を出す（合計は結果画面で見せる） */
+  /** FEVER 中の正解なら「ATK ×倍率」を出す */
   fever: boolean;
+  /** 正解のときの ほめことば（なければ「せいかい！」） */
+  text?: string;
+  /** 正解したあとの れんぞく正解数（2から出す） */
+  combo?: number;
 }
 
 /**
@@ -177,8 +183,9 @@ export function Stamp({ mode, info }: { mode: Mode; info: StampInfo }) {
   return (
     <div className={`stamp stamp-${info.result}`} aria-hidden="true">
       <span className="stamp-mark">{good ? "" : "✕"}</span>
-      <span className="stamp-text">{good ? (kid ? "せいかい！" : "CORRECT!") : "MISS"}</span>
-      {info.fever && good && <span className="stamp-xp">XP ×{XP_RULE.feverMultiplier}!</span>}
+      <span className="stamp-text">{good ? (info.text ?? (kid ? "せいかい！" : "CORRECT!")) : "MISS"}</span>
+      {good && info.combo !== undefined && <ComboBadge count={info.combo} mode={mode} />}
+      {info.fever && good && <span className="stamp-xp">ATK ×{FEVER_ATTACK}!</span>}
     </div>
   );
 }

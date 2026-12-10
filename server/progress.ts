@@ -26,15 +26,15 @@ export async function handleProgress(request: Request, store: Store, reply: Repl
   const secure = url.protocol === "https:" || request.headers.get("x-forwarded-proto") === "https";
 
   const token = readToken(request);
-  const known = token ? await userIdOf(token).then((id) => (store.touchUser(id, now) ? id : null)) : null;
+  const known = token ? await userIdOf(token).then(async (id) => ((await store.touchUser(id, now)) ? id : null)) : null;
 
   if (path === "/" && request.method === "GET") {
     if (known) {
-      return reply({ ...store.load(known), empty: store.isEmpty(known) }, 200, { "set-cookie": cookieHeader(token!, secure) });
+      return reply({ ...(await store.load(known)), empty: await store.isEmpty(known) }, 200, { "set-cookie": cookieHeader(token!, secure) });
     }
     // 初めてのブラウザ（またはクッキーが消えた）：新しい利用者を作る
     const fresh = newToken();
-    store.createUser(await userIdOf(fresh), now);
+    await store.createUser(await userIdOf(fresh), now);
     return reply({ history: { kid: [], adult: [] }, kv: {}, empty: true }, 200, { "set-cookie": cookieHeader(fresh, secure) });
   }
 
@@ -44,7 +44,7 @@ export async function handleProgress(request: Request, store: Store, reply: Repl
   if (path === "/answers" && request.method === "POST") {
     const p = AnswersBody.safeParse(body);
     if (!p.success) return reply({ error: "回答の形が正しくありません" }, 400);
-    store.appendAnswers(known, p.data.mode, p.data.records);
+    await store.appendAnswers(known, p.data.mode, p.data.records);
     return reply({ ok: true }, 200);
   }
 
@@ -54,7 +54,7 @@ export async function handleProgress(request: Request, store: Store, reply: Repl
     const p = ValueBody.safeParse(body);
     if (!SYNC_KEY_RE.test(key) || !p.success || p.data.value === undefined) return reply({ error: "保存できない値です" }, 400);
     if (tooBig(p.data.value)) return reply({ error: "データが大きすぎます" }, 413);
-    store.putValue(known, key, p.data.value, now);
+    await store.putValue(known, key, p.data.value, now);
     return reply({ ok: true }, 200);
   }
 
@@ -62,15 +62,15 @@ export async function handleProgress(request: Request, store: Store, reply: Repl
     const p = ImportBody.safeParse(body);
     if (!p.success) return reply({ error: "取り込むデータの形が正しくありません" }, 400);
     // すでに進捗がある利用者には上書きしない（別の端末の古いデータで消さないため）
-    if (!store.isEmpty(known)) return reply({ error: "すでに進捗があります" }, 409);
+    if (!(await store.isEmpty(known))) return reply({ error: "すでに進捗があります" }, 409);
     for (const mode of ["kid", "adult"] as const) {
       const recs = p.data.history[mode];
-      if (recs?.length) store.appendAnswers(known, mode, recs);
+      if (recs?.length) await store.appendAnswers(known, mode, recs);
     }
     for (const [key, value] of Object.entries(p.data.kv)) {
-      if (SYNC_KEY_RE.test(key) && value !== undefined && !tooBig(value)) store.putValue(known, key, value, now);
+      if (SYNC_KEY_RE.test(key) && value !== undefined && !tooBig(value)) await store.putValue(known, key, value, now);
     }
-    return reply({ ...store.load(known), empty: store.isEmpty(known) }, 200);
+    return reply({ ...(await store.load(known)), empty: await store.isEmpty(known) }, 200);
   }
 
   return reply({ error: "not found" }, 404);

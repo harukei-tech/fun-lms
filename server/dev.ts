@@ -1,4 +1,4 @@
-/** ローカル用：server/handler.ts を Node の HTTP サーバーで動かす（compose の api サービス） */
+/** ローカル用：server/handler.ts（進捗API）を Node の HTTP サーバーで動かす（compose の api サービス） */
 import { createServer } from "node:http";
 import { handle, type Env } from "./handler";
 import { openSqliteStore } from "./sqliteStore";
@@ -6,13 +6,7 @@ import { openSqliteStore } from "./sqliteStore";
 // 進捗の DB。compose では名前付きボリューム（/data）に置くので、コンテナを作り直しても消えない
 const dbPath = process.env.DB_PATH ?? "/data/fun-lms.db";
 
-const env: Env = {
-  ANTHROPIC_API_KEY: process.env.ANTHROPIC_API_KEY || undefined,
-  MOCK_AI: process.env.MOCK_AI,
-  ACCESS_TOKEN: process.env.ACCESS_TOKEN || undefined,
-  ALLOWED_ORIGIN: process.env.ALLOWED_ORIGIN || undefined,
-  store: openSqliteStore(dbPath),
-};
+const env: Env = { store: openSqliteStore(dbPath) };
 const port = Number(process.env.PORT ?? 8787);
 
 createServer(async (req, res) => {
@@ -33,6 +27,5 @@ createServer(async (req, res) => {
     res.writeHead(500).end();
   }
 }).listen(port, () => {
-  const mode = env.MOCK_AI === "1" ? "モック（AIを呼ばない）" : env.ANTHROPIC_API_KEY ? "AIあり" : "APIキー未設定";
-  console.log(`問題生成API: http://localhost:${port}  [${mode}]  進捗DB: ${dbPath}`);
+  console.log(`進捗API: http://localhost:${port}  進捗DB: ${dbPath}`);
 });

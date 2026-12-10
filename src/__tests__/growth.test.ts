@@ -14,8 +14,8 @@ describe("経験値とレベル", () => {
     expect(totalXp([rec("a", true), rec("b", false, 2), rec("c", false, 1)])).toBe(15);
   });
 
-  it("FEVER 中の正解は1.5倍。FEVER は3連続正解のあとの問題から", () => {
-    // 1回目で正解 10 × 1.5 = 15
+  it("以前の FEVER の履歴（fever: true）は1.5倍のまま。FEVER は3連続正解のあとの問題から", () => {
+    // 1回目で正解 10 × 1.5 = 15（レベルが下がらないように、昔の記録はそのまま）
     expect(xpForRecord({ ...rec("a", true), fever: true })).toBe(15);
     expect(xpForRecord({ ...rec("a", false, 1), fever: true })).toBe(0);
     expect(totalXp([rec("a", true), { ...rec("b", true), fever: true }])).toBe(25); // 10 + 15

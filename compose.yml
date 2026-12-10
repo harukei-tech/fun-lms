@@ -1,13 +1,20 @@
 # 使い方
-#   docker compose up                              開発サーバー（http://localhost:5173）
+#   docker compose up                              開発サーバー（http://localhost:5173）＋進捗API＋問題生成サービス
+#   docker compose up -d generator                 問題生成サービスだけ動かす（公開版の画面から「AIで作る」を使うとき。この PC のブラウザからだけ）
+#   docker compose --profile tunnel up -d generator tunnel
+#                                                  ＋ Cloudflare Quick Tunnel（スマホなど、ほかの端末からも「AIで作る」を使うとき）
+#   docker compose --profile tunnel down           トンネルも含めて止める
 #   docker compose run --rm app npm test           テスト
 #   docker compose run --rm app npm run validate   問題データの検証
 #   docker compose run --rm app npm run build      型チェック + ビルド
 #   docker compose --profile tools run --rm e2e    画面のスクリーンショット（app を起動しておく）
 #   docker compose down -v                         片付け（node_modules などのボリュームも消す。進捗DBも消えるので注意）
+#   docker compose --profile tools run --rm deploy Cloudflare Workers に公開（.env.deploy が必要。docs/deploy.md）
 #
-# AIで問題を作る機能を使うには、.env に ANTHROPIC_API_KEY を書く（.env.example を参照）。
-# APIキーは api コンテナにだけ渡り、ブラウザには届かない。
+# AIで問題を作る機能は、この PC の generator サービス（http://localhost:8788）で動く。
+# .env に Claude Code のトークン（CLAUDE_CODE_OAUTH_TOKEN）と、呼び出しを許可する画面（GENERATOR_ALLOWED_ORIGINS）を書く（.env.example を参照）。
+# 公開版（Cloudflare）の画面からも、この PC のブラウザなら直接このサービスを呼べる。PC で動いているときだけ「AIで作る」が使える。
+# tunnel サービスも動かすと、スマホなどからも公開版の Worker 経由で使える（.env の GENERATOR_TOKEN・PUBLIC_APP_URL が要る。docs/deploy.md）。
 
 x-source: &source
   - .:/app
@@ -32,7 +39,7 @@ services:
     # 依存が変わっていれば入れ直してから起動する（変わっていなければすぐ終わる）
     command: sh -c "npm install --no-audit --no-fund && npm run dev -- --host 0.0.0.0"
 
-  # 問題生成API ＋ 進捗API（server/handler.ts。Cloudflare Workers と同じ形）。画面からは Vite の /api プロキシ経由で呼ぶ
+  # 進捗API（server/handler.ts。公開版の Cloudflare Workers と同じ処理）。画面からは Vite の /api プロキシ経由で呼ぶ
   # 進捗は SQLite（/data/fun-lms.db、名前付きボリューム db）に保存する
   api:
     image: fun-lms-dev
@@ -42,19 +49,54 @@ services:
       - .:/app
       - node_modules:/app/node_modules
       - db:/data
-    env_file:
-      - path: .env
-        required: false
     environment:
       PORT: "8787"
-      # MOCK_AI=1 docker compose up -d api で、AIを呼ばない動作確認モード
-      MOCK_AI: ${MOCK_AI:-0}
       DB_PATH: /data/fun-lms.db
       # node:sqlite の「実験的機能」警告を出さない
       NODE_OPTIONS: --disable-warning=ExperimentalWarning
     command: npx tsx watch server/dev.ts
     depends_on:
       - app
+
+  # 問題生成サービス（generator/）。Claude Code CLI を、自分のサブスクリプションのトークンで動かす
+  # 8788：この PC の 127.0.0.1 にだけ公開する（同じ LAN のほかの端末やインターネットからは届かない）。この PC のブラウザから直接呼ぶ
+  # 8789：tunnel サービスからだけ届く口（PC の外には公開しない）。合言葉 GENERATOR_TOKEN がないと何もできない
+  generator:
+    image: fun-lms-dev
+    user: node
+    working_dir: /app
+    volumes:
+      # ソースは読むだけ（AI にはツールを持たせていないが、念のため書きかえられないようにする）
+      - .:/app:ro
+      - node_modules:/app/node_modules
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PORT: "8788"
+      # MOCK_AI=1 docker compose up -d generator で、AIを呼ばない動作確認モード
+      MOCK_AI: ${MOCK_AI:-0}
+      # 開発サーバーの画面はいつでも許可。公開版の URL は .env の GENERATOR_ALLOWED_ORIGINS に書く
+      GENERATOR_ALLOWED_ORIGINS: http://localhost:5173,${GENERATOR_ALLOWED_ORIGINS:-}
+      TUNNEL_PORT: "8789"
+      # tunnel サービスの今の URL を読む場所（tunnel を動かしていなければ、何もしない）
+      TUNNEL_METRICS_URL: http://tunnel:2000
+    ports:
+      - "127.0.0.1:8788:8788"
+    command: npx tsx generator/main.ts
+    restart: unless-stopped
+
+  # Cloudflare Quick Tunnel：generator のトンネル用の口（8789）を https://xxxx.trycloudflare.com として外につなぐ
+  # アカウントやドメインは不要。URL は起動のたびに変わり、generator が公開版の Worker に登録し直す
+  # スマホなどの画面 → 公開版の Worker（許可したIPだけ）→ このトンネル → generator（合言葉が合うときだけ）
+  tunnel:
+    image: cloudflare/cloudflared:2026.12.0
+    profiles: ["tunnel"]
+    # metrics（/quicktunnel で今の URL がわかる）は compose のネットワーク内だけ。PC には公開しない
+    command: tunnel --no-autoupdate --metrics 0.0.0.0:2000 --url http://generator:8789
+    depends_on:
+      - generator
+    restart: unless-stopped
 
   # 画面確認用（Playwright 入りの公式イメージ。ブラウザをホストに入れない）
   e2e:
@@ -69,6 +111,26 @@ services:
     command: node scripts/screenshots.mjs
     depends_on:
       - app
+
+  # 公開用：Cloudflare Workers へのデプロイ（手順は docs/deploy.md）
+  # .env.deploy（git に入れない）の Cloudflare のトークンと、許可するIP・合言葉はこのコンテナにだけ渡る
+  #   docker compose --profile tools run --rm deploy                          ビルド＋DBの更新＋デプロイ
+  #   docker compose --profile tools run --rm deploy npm run deploy:secrets   許可するIP・合言葉を登録し直す
+  deploy:
+    image: fun-lms-dev
+    profiles: ["tools"]
+    user: node
+    working_dir: /app
+    volumes:
+      - .:/app
+      - node_modules:/app/node_modules
+      - npm-cache:/home/node/.npm
+    env_file:
+      - path: .env.deploy
+        required: true
+    environment:
+      WRANGLER_SEND_METRICS: "false"
+    command: npm run deploy
 
 volumes:
   node_modules:

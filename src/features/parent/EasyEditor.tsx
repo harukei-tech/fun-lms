@@ -54,7 +54,7 @@ export function EasyEditor({ value, onChange }: { value: Obj; onChange: (v: Obj)
       <div className="form-grid">
         <label>
           対象
-          <input type="text" value={mode === "kid" ? "甥っ子（kid）" : "自分（adult）"} readOnly />
+          <input type="text" value={mode === "kid" ? "小学生（kid）" : "おとな（adult）"} readOnly />
         </label>
         <label>
           分野
@@ -107,11 +107,11 @@ export function EasyEditor({ value, onChange }: { value: Obj; onChange: (v: Obj)
       </fieldset>
 
       <label className="field">
-        ヒント（まちがえたときに出す{mode === "kid" ? "。甥っ子向けには必ず書く" : "。なくてもよい"}）
+        ヒント（まちがえたときに出す{mode === "kid" ? "。小学生向けには必ず書く" : "。なくてもよい"}）
         <textarea rows={2} value={str(value.hint)} onChange={(e) => set("hint", e.target.value)} />
       </label>
       <label className="field">
-        解説（回答のあとに出す{mode === "adult" ? "。自分向けには必ず書く" : "。なくてもよい"}）
+        解説（回答のあとに出す{mode === "adult" ? "。おとな向けには必ず書く" : "。なくてもよい"}）
         <textarea rows={3} value={str(value.explanation)} onChange={(e) => set("explanation", e.target.value)} />
       </label>
       <label className="field">

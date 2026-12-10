@@ -1,19 +1,21 @@
 import { useCallback, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { QuestionCard } from "../../components/QuestionCard";
-import { buildSession, isCorrect, KID_SESSION, type SessionItem } from "../../engine/session";
+import { buildSession, isCorrect, type SessionItem } from "../../engine/session";
 import { buildLeveledSession, type SubjectLevel } from "../../engine/level";
 import { appendHistory, loadHistory, type AnswerRecord } from "../../storage/progress";
-import { baseXp, FEVER_AT, isFever, totalXp, xpForRecord } from "../../engine/growth";
+import { FEVER_AT, isFever, totalXp, xpForRecord } from "../../engine/growth";
 import { useSound } from "../../app/SoundContext";
 import { Hero, type HeroPose } from "./Hero";
 import { SoundToggle } from "../fx/SoundToggle";
 import { confettiBig, confettiBurst } from "../fx/celebrate";
-import { ComboBadge, isComboMilestone } from "../fx/Combo";
+import { isComboMilestone } from "../fx/Combo";
 import { kidDomainLabel, kidLevels, kidPool, kidSubjectName } from "./kidData";
 import { KidResult } from "./KidResult";
+import { useBattle } from "../adventure/useBattle";
+import { BattlePanel } from "../adventure/BattlePanel";
 import { domainIcon } from "../home/domainIcons";
-import { FeverAura, FeverGauge, FeverIntro, JourneyTrack, QuestionBanner, scrollIntoViewRef, Stamp, useScrollTopOn, type StampInfo, type StepResult } from "../play/PlayParts";
+import { FeverAura, FeverGauge, FeverIntro, QuestionBanner, scrollIntoViewRef, Stamp, useScrollTopOn, type StampInfo, type StepResult } from "../play/PlayParts";
 
 const PRAISE = ["せいかい！", "すごい！", "やったね！", "かんぺき！", "さすが！"];
 const OSHII = ["おしい！", "あと すこし！", "もう いっかい やってみよう！"];
@@ -26,6 +28,11 @@ const levelSig = (lv: Record<string, SubjectLevel>) =>
     .map(([s, l]) => `${s}:${l.index}`)
     .sort()
     .join(",");
+
+/** 1回のぼうけんで たおす数（t=1 は「さくっと」） */
+export const KID_RUN = { default: 2, min: 1, max: 3 } as const;
+/** 問題は何問かずつ組んで、足りなくなったら足す（ぼうけんは問題の数では終わらない） */
+const BATCH = 6;
 
 interface Plan {
   items: SessionItem[];
@@ -51,12 +58,14 @@ function makePlan(size: number, ids: string | null, domain: string | null, exclu
 
 export function KidPlay() {
   const [params] = useSearchParams();
-  const n = Math.min(KID_SESSION.max, Math.max(KID_SESSION.min, Number(params.get("n")) || KID_SESSION.default));
+  const target = Math.min(KID_RUN.max, Math.max(KID_RUN.min, Number(params.get("t")) || KID_RUN.default));
   const [seed, setSeed] = useState(0);
   const ids = params.get("ids");
   const domain = params.get("domain");
   // 出題は最初に組むが、とちゅうで段（ステップ・学年）が変わったら、残りの問題を組み直す
-  const [plan, setPlan] = useState<Plan>(() => makePlan(n, ids, domain));
+  const [plan, setPlan] = useState<Plan>(() => makePlan(BATCH, ids, domain));
+  /** 目標（モンスターを target体）を達成した。ids=（お試し）のときは問題がなくなったら終わり */
+  const [runOver, setRunOver] = useState(false);
   const items = plan.items;
   /** この問題で段が上がった教科（「つぎから むずかしく なるよ」と知らせる） */
   const [stepUp, setStepUp] = useState<{ subject: string; lv: SubjectLevel; gradeUp: boolean } | null>(null);
@@ -66,8 +75,6 @@ export function KidPlay() {
   // セッション開始時点の経験値（結果画面でレベルアップを判定する）
   const xpBefore = useMemo(() => totalXp(loadHistory("kid")), [seed]);
   const [gained, setGained] = useState(0);
-  /** gained のうち FEVER で増えた分 */
-  const [bonus, setBonus] = useState(0);
   const [feverIntro, setFeverIntro] = useState(false);
   const closeIntro = useCallback(() => setFeverIntro(false), []);
   const [index, setIndex] = useState(0);
@@ -82,6 +89,8 @@ export function KidPlay() {
   const [results, setResults] = useState<StepResult[]>([]);
   const [stamp, setStamp] = useState<StampInfo | null>(null);
   const { play } = useSound();
+  // ぼうけん：正解でモンスターにこうげき
+  const battle = useBattle("kid", target);
   useScrollTopOn(`${seed}-${index}-${done}`);
 
   if (items.length === 0) {
@@ -96,21 +105,22 @@ export function KidPlay() {
   if (done) {
     return (
       <KidResult
-        total={items.length}
+        total={results.length}
         firstTry={firstTryCount}
         xpBefore={xpBefore}
         gained={gained}
-        bonus={bonus}
         maxCombo={maxCombo}
         levelsBefore={levelsBefore}
+        battleLog={battle.log}
         onAgain={() => {
+          battle.restart();
           setCombo(0);
           setMaxCombo(0);
           setGained(0);
-          setBonus(0);
           setFeverIntro(false);
           // 「もう いっかい」：いまの段で組み直す
-          setPlan(makePlan(n, ids, domain));
+          setPlan(makePlan(BATCH, ids, domain));
+          setRunOver(false);
           setStepUp(null);
           setSeed((s) => s + 1);
           setIndex(0);
@@ -129,13 +139,14 @@ export function KidPlay() {
 
   const item = items[index];
   const q = item.question;
-  const last = index === items.length - 1;
+  /** この問題で ぼうけん終わり（目標達成） */
+  const last = solved && runOver;
 
   const choose = (c: string) => {
     if (isCorrect(q, c)) {
       const firstTry = wrong.size === 0;
       setSolved(true);
-      setMessage(pick(PRAISE));
+      setMessage(null);
       setPose("cheer");
       if (firstTry) setFirstTryCount((x) => x + 1);
       const fever = firstTry && isFever(combo);
@@ -149,14 +160,16 @@ export function KidPlay() {
         setFeverIntro(true);
         play("fever");
       } else if (c >= 2) play("combo", c);
-      const rec: AnswerRecord = { qid: q.id, firstTry, attempts: wrong.size + 1, at: Date.now(), ...(fever ? { fever } : {}) };
+      const rec: AnswerRecord = { qid: q.id, firstTry, attempts: wrong.size + 1, at: Date.now() };
+      // こうげき！ むずかしい問題・連続正解・FEVER ほど大きなダメージ（かいしんは ランダム）
+      const { achieved } = battle.attack(q, { firstTry, comboBefore: firstTry ? combo : 0, fever });
+      if (achieved || (ids && index === items.length - 1)) setRunOver(true);
       const before = ids ? null : kidLevels(loadHistory("kid"));
       appendHistory("kid", rec);
       const xp = xpForRecord(rec);
       setGained((g) => g + xp);
-      setBonus((b) => b + xp - baseXp(rec));
       setResults((r) => [...r, firstTry ? "good" : "retry"]);
-      setStamp({ id: Date.now(), result: "good", fever });
+      setStamp({ id: Date.now(), result: "good", fever, text: pick(PRAISE), combo: c });
       // 段が上がったら、その場で知らせる（下がったときは知らせない。残りの問題は next で組み直す）
       if (before) {
         const after = kidLevels(loadHistory("kid"));
@@ -170,6 +183,7 @@ export function KidPlay() {
     } else {
       setWrong((w) => new Set(w).add(c));
       setCombo(0);
+      battle.enemyAttack();
       setMessage(pick(OSHII));
       setPose("encourage");
       play("oops");
@@ -182,13 +196,16 @@ export function KidPlay() {
       return;
     }
     play("tap");
-    // 段が変わっていたら、残りの問題をいまの段で組み直す（出した問題は除く）
+    // 段が変わっていたら、残りの問題をいまの段で組み直す。足りなくなったら足す（出した問題は除く。なくなったら出しなおす）
     if (!ids) {
       const sig = levelSig(kidLevels(loadHistory("kid")));
-      if (sig !== plan.sig) {
-        const done = items.slice(0, index + 1);
-        const rest = makePlan(items.length - done.length, ids, domain, done.map((it) => it.question.id));
-        setPlan({ items: [...done, ...rest.items], sig: rest.sig });
+      const asked = items.slice(0, index + 1);
+      const remaining = sig !== plan.sig ? [] : items.slice(index + 1);
+      if (remaining.length === 0) {
+        const askedIds = asked.map((it) => it.question.id);
+        let more = makePlan(BATCH, ids, domain, askedIds);
+        if (more.items.length === 0) more = makePlan(BATCH, ids, domain, askedIds.slice(-3));
+        setPlan({ items: [...asked, ...more.items], sig: more.sig });
       }
     }
     setStepUp(null);
@@ -207,7 +224,7 @@ export function KidPlay() {
         <Link to="/kid" className="back-link">← やめる</Link>
         <SoundToggle />
       </div>
-      <JourneyTrack mode="kid" total={items.length} index={index} results={results} />
+      <BattlePanel mode="kid" dungeon={battle.dungeon} state={battle.state} fx={battle.fx} turn={index} log={battle.log} />
       <FeverGauge mode="kid" combo={combo} />
       {stamp && <Stamp key={stamp.id} mode="kid" info={stamp} />}
 
@@ -218,12 +235,12 @@ export function KidPlay() {
         solved={solved}
         onChoose={choose}
         className={isFever(combo) ? "is-fever" : undefined}
-        header={<QuestionBanner mode="kid" index={index} total={items.length} domain={kidDomainLabel(q.domain)} icon={domainIcon(q.domain)} difficulty={q.difficulty} grade={q.grade} />}
+        header={<QuestionBanner mode="kid" index={index} total={ids ? items.length : 0} domain={kidDomainLabel(q.domain)} icon={domainIcon(q.domain)} difficulty={q.difficulty} grade={q.grade} />}
         footer={
           <div className="kid-feedback" aria-live="polite">
             <Hero pose={pose} size={96} />
             <div className="kid-feedback-body">
-              {message && <p className={`bubble ${solved ? "bubble-good" : "bubble-oshii"}`}>{message} {solved && <ComboBadge count={combo} mode="kid" />}</p>}
+              {message && !solved && <p className="bubble bubble-oshii">{message}</p>}
               {!solved && wrong.size > 0 && q.hint && <p className="hint">💡 {q.hint}</p>}
               {solved && stepUp && (
                 <p className="step-up step-up-inline" role="status">

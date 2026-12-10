@@ -10,7 +10,7 @@ export interface AnswerRecord {
   /** 何回目で正解したか（kid は正解するまで挑戦できる。adult は1） */
   attempts: number;
   at: number;
-  /** FEVER 中に答えたか（経験値が XP_RULE.feverMultiplier 倍になる） */
+  /** 以前の FEVER（経験値1.5倍）の記録。いまは保存しない（growth.ts の LEGACY_FEVER_XP） */
   fever?: boolean;
 }
 
