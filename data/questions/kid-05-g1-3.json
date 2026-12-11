@@ -1,0 +1,2218 @@
+[
+  {
+    "id": "k-0204",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "10までのたし算",
+    "tags": [
+      "たしざん"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "4 + 5 は いくつ？",
+    "choices": [
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "4から 5つ すすんで かぞえて みよう。"
+  },
+  {
+    "id": "k-0205",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "10までのひき算",
+    "tags": [
+      "ひきざん"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "8 - 3 は いくつ？",
+    "choices": [
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": "5",
+    "hint": "8こから 3こ とったら、のこりは いくつかな？"
+  },
+  {
+    "id": "k-0206",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "いくつといくつ",
+    "tags": [
+      "7のまとまり"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "7は 3と いくつ？",
+    "choices": [
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "4",
+    "hint": "3に いくつ たすと 7に なるかな？"
+  },
+  {
+    "id": "k-0207",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "20までの数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "12と 14では、どちらが 大きい？",
+    "choices": [
+      "12",
+      "14"
+    ],
+    "answer": "14",
+    "hint": "十のくらいは おなじ。一のくらいを くらべよう。"
+  },
+  {
+    "id": "k-0208",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "かたちあそび",
+    "tags": [
+      "かたち"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "さいころは どの かたちの なかま？",
+    "choices": [
+      "はこの かたち",
+      "つつの かたち",
+      "ボールの かたち"
+    ],
+    "answer": "はこの かたち",
+    "hint": "さいころの めんは、ぜんぶ たいらで しかくい ね。"
+  },
+  {
+    "id": "k-0209",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "くり上がりのたし算",
+    "tags": [
+      "たしざん"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "9 + 6 は いくつ？",
+    "choices": [
+      "14",
+      "15",
+      "16"
+    ],
+    "answer": "15",
+    "hint": "9は あと 1で 10。6を 1と 5に わけて みよう。"
+  },
+  {
+    "id": "k-0210",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "くり下がりのひき算",
+    "tags": [
+      "ひきざん"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "14 - 6 は いくつ？",
+    "choices": [
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": "8",
+    "hint": "14を 10と 4に わけて、10から 6を ひこう。"
+  },
+  {
+    "id": "k-0211",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "100までの数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "10が 4こと 1が 8こで いくつ？",
+    "choices": [
+      "48",
+      "84",
+      "408"
+    ],
+    "answer": "48",
+    "hint": "10の まとまりが 4こで 40 だね。"
+  },
+  {
+    "id": "k-0212",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "何十のひき算",
+    "tags": [
+      "ひきざん"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "50 - 20 は いくつ？",
+    "choices": [
+      "20",
+      "30",
+      "70"
+    ],
+    "answer": "30",
+    "hint": "10の まとまりで かんがえよう。5こから 2こ とると？"
+  },
+  {
+    "id": "k-0213",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "時こくと時間",
+    "tags": [
+      "とけい"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "とけいは なんじはん？",
+    "figure": {
+      "type": "clock",
+      "hour": 1,
+      "minute": 30,
+      "alt": "みじかい はりが 1と 2の あいだ、ながい はりが 6を さして いる とけい"
+    },
+    "choices": [
+      "1じはん",
+      "2じはん",
+      "6じ"
+    ],
+    "answer": "1じはん",
+    "hint": "ながい はりは 6を さして いるね。みじかい はりを よく 見よう。"
+  },
+  {
+    "id": "k-0214",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "数のならび",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "5、10、15、□、25 の □に はいる かずは？",
+    "choices": [
+      "16",
+      "20",
+      "30"
+    ],
+    "answer": "20",
+    "hint": "いくつずつ ふえて いるかな？"
+  },
+  {
+    "id": "k-0215",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "3つの数のけいさん",
+    "tags": [
+      "たしざん"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "8 + 2 + 5 は いくつ？",
+    "choices": [
+      "13",
+      "15",
+      "16"
+    ],
+    "answer": "15",
+    "hint": "さきに 8 + 2 を すると 10に なるよ。"
+  },
+  {
+    "id": "k-0216",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "たし算とひき算の文しょうだい",
+    "tags": [
+      "ぶんしょうだい"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "バスに 7にん のって います。バスていで 4にん のって きました。いま なんにん のって いる？",
+    "choices": [
+      "3にん",
+      "10にん",
+      "11にん"
+    ],
+    "answer": "11にん",
+    "hint": "のって きたから、ふえるね。"
+  },
+  {
+    "id": "k-0217",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "時こくと時間",
+    "tags": [
+      "とけい"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "とけいは なんじ なんぷん？",
+    "figure": {
+      "type": "clock",
+      "hour": 5,
+      "minute": 10,
+      "alt": "みじかい はりが 5の すこし さき、ながい はりが 2を さして いる とけい"
+    },
+    "choices": [
+      "5じ10ぷん",
+      "2じ25ふん",
+      "5じ2ふん"
+    ],
+    "answer": "5じ10ぷん",
+    "hint": "ながい はりの 1めもりは 1ぷん。すうじの 1は 5ふんの ところ だよ。"
+  },
+  {
+    "id": "k-0218",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "20までの数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "20より 4 小さい かずは？",
+    "choices": [
+      "14",
+      "16",
+      "24"
+    ],
+    "answer": "16",
+    "hint": "20から 1つずつ もどって かぞえよう。"
+  },
+  {
+    "id": "k-0219",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "たし算とひき算の文しょうだい",
+    "tags": [
+      "ぶんしょうだい"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "あかい 花が 8本、しろい 花が 5本 あります。どちらが なん本 おおい？",
+    "choices": [
+      "あかい 花が 3本",
+      "しろい 花が 3本",
+      "あかい 花が 13本"
+    ],
+    "answer": "あかい 花が 3本",
+    "hint": "おおい ほうから すくない ほうを ひこう。"
+  },
+  {
+    "id": "k-0220",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "たし算とひき算の文しょうだい",
+    "tags": [
+      "ぶんしょうだい"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "子どもが 1れつに ならんで います。ひろとさんは まえから 5ばんめ、うしろから 3ばんめ です。みんなで なんにん？",
+    "choices": [
+      "7にん",
+      "8にん",
+      "9にん"
+    ],
+    "answer": "7にん",
+    "hint": "ひろとさんを 2かい かぞえて いないかな？ ずを かいて みよう。"
+  },
+  {
+    "id": "k-0221",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "くり下がりのひき算",
+    "tags": [
+      "ひきざん"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "おりがみが 17まい あります。9まい つかいました。のこりは なんまい？",
+    "choices": [
+      "7まい",
+      "8まい",
+      "9まい"
+    ],
+    "answer": "8まい",
+    "hint": "17 - 9 の しきに なるね。"
+  },
+  {
+    "id": "k-0222",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "2けたのたし算",
+    "tags": [
+      "たしざん"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "61 + 25 は いくつ？",
+    "choices": [
+      "76",
+      "86",
+      "96"
+    ],
+    "answer": "86",
+    "hint": "一のくらい どうし、十のくらい どうしを たそう。"
+  },
+  {
+    "id": "k-0223",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "2けたのひき算",
+    "tags": [
+      "ひきざん"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "68 - 25 は いくつ？",
+    "choices": [
+      "33",
+      "43",
+      "53"
+    ],
+    "answer": "43",
+    "hint": "一のくらい どうし、十のくらい どうしを ひこう。"
+  },
+  {
+    "id": "k-0224",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "かけ算（2のだん）",
+    "tags": [
+      "かけざん"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "2 × 8 は いくつ？",
+    "choices": [
+      "14",
+      "16",
+      "18"
+    ],
+    "answer": "16",
+    "hint": "2の だんは 2ずつ ふえるよ。"
+  },
+  {
+    "id": "k-0225",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "かけ算（5のだん）",
+    "tags": [
+      "かけざん"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "5 × 6 は いくつ？",
+    "choices": [
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": "30",
+    "hint": "5の だんは 5ずつ ふえるよ。"
+  },
+  {
+    "id": "k-0226",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "かけ算（7のだん）",
+    "tags": [
+      "かけざん"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "7 × 8 は いくつ？",
+    "choices": [
+      "54",
+      "56",
+      "63"
+    ],
+    "answer": "56",
+    "hint": "7 × 7 = 49 に、もう 7 たすと…？"
+  },
+  {
+    "id": "k-0227",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "かけ算（9のだん）",
+    "tags": [
+      "かけざん"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "9 × 7 は いくつ？",
+    "choices": [
+      "56",
+      "63",
+      "72"
+    ],
+    "answer": "63",
+    "hint": "9 × 6 = 54 に、もう 9 たすと…？"
+  },
+  {
+    "id": "k-0228",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "かけ算（6のだん）",
+    "tags": [
+      "かけざん"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "6 × 9 は いくつ？",
+    "choices": [
+      "48",
+      "54",
+      "63"
+    ],
+    "answer": "54",
+    "hint": "6 × 8 = 48 に、もう 6 たすと…？"
+  },
+  {
+    "id": "k-0229",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "かけ算（8のだん）",
+    "tags": [
+      "かけざん"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "8 × 4 は いくつ？",
+    "choices": [
+      "24",
+      "32",
+      "36"
+    ],
+    "answer": "32",
+    "hint": "8の だんを 8、16、24…と となえて みよう。"
+  },
+  {
+    "id": "k-0230",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "時こくと時間",
+    "tags": [
+      "とけい"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "午前8時から 午前11時までは なん時間？",
+    "choices": [
+      "2時間",
+      "3時間",
+      "19時間"
+    ],
+    "answer": "3時間",
+    "hint": "8時、9時、10時…と じゅんに かぞえて みよう。"
+  },
+  {
+    "id": "k-0231",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "1000までの数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "10を 45こ あつめた かずは いくつ？",
+    "choices": [
+      "45",
+      "450",
+      "4500"
+    ],
+    "answer": "450",
+    "hint": "10を 10こで 100。40こで いくつかな？"
+  },
+  {
+    "id": "k-0232",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "長さ（mとcm）",
+    "tags": [
+      "ながさ"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "1m20cmは なんcm？",
+    "choices": [
+      "102cm",
+      "120cm",
+      "1200cm"
+    ],
+    "answer": "120cm",
+    "hint": "1mは 100cm だよ。"
+  },
+  {
+    "id": "k-0233",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "長さ（cmとmm）",
+    "tags": [
+      "ながさ"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "5cmと 7mmを あわせた 長さは？",
+    "choices": [
+      "5cm7mm",
+      "12mm",
+      "57cm"
+    ],
+    "answer": "5cm7mm",
+    "hint": "cmと mmは べつべつに かんがえよう。"
+  },
+  {
+    "id": "k-0234",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "かけ算の文しょうだい",
+    "tags": [
+      "かけざん",
+      "ぶんしょうだい"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "1はこに ケーキが 4こずつ 入って います。3はこでは、ケーキは ぜんぶで なんこ？",
+    "choices": [
+      "7こ",
+      "12こ",
+      "16こ"
+    ],
+    "answer": "12こ",
+    "hint": "1はこ分の かずが、いくつ分 あるかな？"
+  },
+  {
+    "id": "k-0235",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "かけ算の文しょうだい",
+    "tags": [
+      "かけざん",
+      "ぶんしょうだい"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "えんぴつを 1人に 3本ずつ、8人に くばります。えんぴつは ぜんぶで なん本 いる？",
+    "choices": [
+      "11本",
+      "24本",
+      "32本"
+    ],
+    "answer": "24本",
+    "hint": "3本の 8つ分 だね。どの だんの 九九 かな？"
+  },
+  {
+    "id": "k-0236",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "たし算とひき算の文しょうだい",
+    "tags": [
+      "ぶんしょうだい"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "まなさんは シールを 35まい もって います。お姉さんに 17まい もらい、そのあと 8まい つかいました。シールは なんまい ある？",
+    "choices": [
+      "44まい",
+      "52まい",
+      "60まい"
+    ],
+    "answer": "44まい",
+    "hint": "ふえた 分と へった 分を、じゅんばんに けいさん しよう。"
+  },
+  {
+    "id": "k-0237",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "かさ（LとdL）",
+    "tags": [
+      "かさ"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "2L4dLから 7dLを ひくと？",
+    "choices": [
+      "1L3dL",
+      "1L7dL",
+      "2L3dL"
+    ],
+    "answer": "1L7dL",
+    "hint": "2L4dLは 何dLか かんがえて みよう。"
+  },
+  {
+    "id": "k-0238",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "1000までの数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "いちばん 小さい かずは どれ？",
+    "choices": [
+      "608",
+      "680",
+      "586",
+      "865"
+    ],
+    "answer": "586",
+    "hint": "百のくらいから くらべよう。"
+  },
+  {
+    "id": "k-0239",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "時こくと時間",
+    "tags": [
+      "とけい"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "8時50分から 30分 たつと、なん時なん分？",
+    "choices": [
+      "9時10分",
+      "9時20分",
+      "9時30分"
+    ],
+    "answer": "9時20分",
+    "hint": "あと 10分で 9時 ちょうど だね。"
+  },
+  {
+    "id": "k-0240",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算",
+    "tags": [
+      "わりざん"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "48 ÷ 6 は いくつ？",
+    "choices": [
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "8",
+    "hint": "6の だんで 48に なるのは？"
+  },
+  {
+    "id": "k-0241",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算",
+    "tags": [
+      "わりざん"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "63 ÷ 7 は いくつ？",
+    "choices": [
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": "9",
+    "hint": "7の だんで 63に なるのは？"
+  },
+  {
+    "id": "k-0242",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "何十のかけ算",
+    "tags": [
+      "かけざん"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "30 × 3 は いくつ？",
+    "choices": [
+      "33",
+      "90",
+      "900"
+    ],
+    "answer": "90",
+    "hint": "10の まとまりが 3 × 3 こ あるね。"
+  },
+  {
+    "id": "k-0243",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "大きな数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "1000を 10こ あつめた 数は？",
+    "choices": [
+      "1000",
+      "10000",
+      "100000"
+    ],
+    "answer": "10000",
+    "hint": "1000の 10ばい だね。0は いくつ ふえるかな？"
+  },
+  {
+    "id": "k-0244",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "長さ（kmとm）",
+    "tags": [
+      "ながさ"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "2kmは なんm？",
+    "choices": [
+      "200m",
+      "2000m",
+      "20000m"
+    ],
+    "answer": "2000m",
+    "hint": "1kmは 1000m だよ。"
+  },
+  {
+    "id": "k-0245",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "円と球",
+    "tags": [
+      "えん"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "ちょっけいが 10cmの 円の はんけいは？",
+    "choices": [
+      "5cm",
+      "10cm",
+      "20cm"
+    ],
+    "answer": "5cm",
+    "hint": "はんけいは ちょっけいの 半分 だよ。"
+  },
+  {
+    "id": "k-0246",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "2けたのかけ算",
+    "tags": [
+      "かけざん"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "46 × 2 は いくつ？",
+    "choices": [
+      "82",
+      "92",
+      "812"
+    ],
+    "answer": "92",
+    "hint": "40 × 2 と 6 × 2 を たそう。"
+  },
+  {
+    "id": "k-0247",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "あまりのあるわり算",
+    "tags": [
+      "わりざん"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "38 ÷ 7 の こたえは？",
+    "choices": [
+      "5 あまり 3",
+      "4 あまり 10",
+      "6 あまり 4"
+    ],
+    "answer": "5 あまり 3",
+    "hint": "あまりは わる数の 7より 小さく なるよ。"
+  },
+  {
+    "id": "k-0248",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "小数",
+    "tags": [
+      "しょうすう"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "2.5 - 0.7 は いくつ？",
+    "choices": [
+      "1.2",
+      "1.8",
+      "2.2"
+    ],
+    "answer": "1.8",
+    "hint": "0.1が いくつ分 かで かんがえよう。"
+  },
+  {
+    "id": "k-0249",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "小数",
+    "tags": [
+      "しょうすう"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "0.1を 23こ あつめた 数は？",
+    "choices": [
+      "0.23",
+      "2.3",
+      "23"
+    ],
+    "answer": "2.3",
+    "hint": "0.1を 10こ あつめると 1 だね。"
+  },
+  {
+    "id": "k-0250",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "分数",
+    "tags": [
+      "ぶんすう"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "5ぶんの□ が 1と 同じ 大きさに なるのは、□が いくつの とき？",
+    "choices": [
+      "1",
+      "5",
+      "10"
+    ],
+    "answer": "5",
+    "hint": "5つに 分けた 1つ分を、いくつ あつめると もとの 大きさに なるかな？"
+  },
+  {
+    "id": "k-0251",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "重さ（gとkg）",
+    "tags": [
+      "おもさ"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "1kg200gは なんg？",
+    "choices": [
+      "120g",
+      "1020g",
+      "1200g"
+    ],
+    "answer": "1200g",
+    "hint": "1kgは 1000g だよ。"
+  },
+  {
+    "id": "k-0252",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "2けたのかけ算",
+    "tags": [
+      "かけざん"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "23 × 12 は いくつ？",
+    "choices": [
+      "69",
+      "256",
+      "276"
+    ],
+    "answer": "276",
+    "hint": "23 × 10 と 23 × 2 を たそう。"
+  },
+  {
+    "id": "k-0253",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "あまりのあるわり算",
+    "tags": [
+      "わりざん",
+      "ぶんしょうだい"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "1つの テーブルに 4人ずつ すわります。26人 ぜんいんが すわるには、テーブルは いくつ いる？",
+    "choices": [
+      "6つ",
+      "7つ",
+      "8つ"
+    ],
+    "answer": "7つ",
+    "hint": "26 ÷ 4 の あまりの 人も すわれるように しよう。"
+  },
+  {
+    "id": "k-0254",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "分数",
+    "tags": [
+      "ぶんすう"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "8ぶんの7 - 8ぶんの3 は いくつ？",
+    "choices": [
+      "8ぶんの4",
+      "8ぶんの10",
+      "16ぶんの4"
+    ],
+    "answer": "8ぶんの4",
+    "hint": "8ぶんの1が いくつ分 のこるかな？"
+  },
+  {
+    "id": "k-0255",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "重さ（gとkg）",
+    "tags": [
+      "おもさ"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "800gの かごに 2kg300gの りんごを 入れました。ぜんたいの 重さは？",
+    "choices": [
+      "3kg100g",
+      "3kg300g",
+      "10kg300g"
+    ],
+    "answer": "3kg100g",
+    "hint": "800gと 300gを あわせると 1000gを こえるね。"
+  },
+  {
+    "id": "k-0256",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "□を使った式",
+    "tags": [
+      "しき"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "□ ÷ 4 = 9 の □に はいる 数は？",
+    "choices": [
+      "5",
+      "13",
+      "36"
+    ],
+    "answer": "36",
+    "hint": "わり算の しきを、かけ算の しきに なおして みよう。"
+  },
+  {
+    "id": "k-0257",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "時こくと時間",
+    "tags": [
+      "とけい"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "午前10時40分から 午前11時25分までは なん分間？",
+    "choices": [
+      "35分間",
+      "45分間",
+      "85分間"
+    ],
+    "answer": "45分間",
+    "hint": "まず、11時まで なん分 あるか かんがえよう。"
+  },
+  {
+    "id": "k-0258",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "データの活用",
+    "unit": "ぼうグラフ",
+    "tags": [
+      "グラフ"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "1しゅうかんに 読んだ 本の さっ数を 調べました。いちばん 多い 人と いちばん 少ない 人の ちがいは なんさつ？",
+    "figure": {
+      "type": "bar",
+      "labels": [
+        "ゆい",
+        "そうた",
+        "はると",
+        "めい"
+      ],
+      "values": [
+        8,
+        5,
+        11,
+        3
+      ],
+      "unit": "さつ",
+      "alt": "読んだ 本の さっ数の ぼうグラフ。ゆい 8さつ、そうた 5さつ、はると 11さつ、めい 3さつ"
+    },
+    "choices": [
+      "6さつ",
+      "8さつ",
+      "14さつ"
+    ],
+    "answer": "8さつ",
+    "hint": "いちばん 高い ぼうと、いちばん ひくい ぼうを さがそう。"
+  },
+  {
+    "id": "k-0364",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「月よう日」は なんと よむ？",
+    "choices": [
+      "げつようび",
+      "つきようび",
+      "がつようび"
+    ],
+    "answer": "げつようび",
+    "hint": "1しゅうかんの なかの 1日の なまえ だよ。"
+  },
+  {
+    "id": "k-0365",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「名まえ」は なんと よむ？",
+    "choices": [
+      "なまえ",
+      "めいまえ",
+      "なかまえ"
+    ],
+    "answer": "なまえ",
+    "hint": "じぶんを よぶ ときの ことばだよ。"
+  },
+  {
+    "id": "k-0366",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「小さい」は なんと よむ？",
+    "choices": [
+      "ちいさい",
+      "しょうさい",
+      "こさい"
+    ],
+    "answer": "ちいさい",
+    "hint": "「大きい」の はんたいだよ。"
+  },
+  {
+    "id": "k-0367",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「百」は なんと よむ？",
+    "choices": [
+      "ひゃく",
+      "せん",
+      "じゅう"
+    ],
+    "answer": "ひゃく",
+    "hint": "10が 10こ あつまった かず だよ。"
+  },
+  {
+    "id": "k-0368",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「早い」は なんと よむ？",
+    "choices": [
+      "はやい",
+      "そうい",
+      "おそい"
+    ],
+    "answer": "はやい",
+    "hint": "あさ「○○おき」の ○○だよ。"
+  },
+  {
+    "id": "k-0369",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「へやに 入る」の「入る」は なんと よむ？",
+    "choices": [
+      "はいる",
+      "でる",
+      "にゅうる"
+    ],
+    "answer": "はいる",
+    "hint": "へやの なかへ すすむ ことだよ。"
+  },
+  {
+    "id": "k-0370",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "「青空」は なんと よむ？",
+    "choices": [
+      "あおぞら",
+      "あおそら",
+      "せいくう"
+    ],
+    "answer": "あおぞら",
+    "hint": "「あお」と「そら」が くっつくと、おとが すこし かわるよ。"
+  },
+  {
+    "id": "k-0371",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "1年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "「生きる」は なんと よむ？",
+    "choices": [
+      "いきる",
+      "うまれる",
+      "せいきる"
+    ],
+    "answer": "いきる",
+    "hint": "おくりがなの「きる」に ちゅうもく しよう。"
+  },
+  {
+    "id": "k-0372",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「みず」を かんじで かくと どれ？",
+    "choices": [
+      "水",
+      "木",
+      "火"
+    ],
+    "answer": "水",
+    "hint": "のんだり、あらったり する ときに つかう ものだよ。"
+  },
+  {
+    "id": "k-0373",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 1,
+    "question": "「くち」を かんじで かくと どれ？",
+    "choices": [
+      "口",
+      "日",
+      "目"
+    ],
+    "answer": "口",
+    "hint": "たべたり はなしたり する ところ だよ。"
+  },
+  {
+    "id": "k-0374",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「たけ」を かんじで かくと どれ？",
+    "choices": [
+      "竹",
+      "林",
+      "草"
+    ],
+    "answer": "竹",
+    "hint": "パンダが たべる、ふしの ある しょくぶつ だよ。"
+  },
+  {
+    "id": "k-0375",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 1,
+    "question": "「おう」を かんじで かくと どれ？",
+    "choices": [
+      "王",
+      "玉",
+      "土"
+    ],
+    "answer": "王",
+    "hint": "てんが ない かんじだよ。よこぼうの かずも かぞえよう。"
+  },
+  {
+    "id": "k-0376",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "「ただしい」を かんじで かくと どれ？",
+    "choices": [
+      "正しい",
+      "五しい",
+      "王しい"
+    ],
+    "answer": "正しい",
+    "hint": "「まちがい」の はんたいの いみ だよ。"
+  },
+  {
+    "id": "k-0377",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "1年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 1,
+    "question": "「てんき」を かんじで かくと どれ？",
+    "choices": [
+      "天気",
+      "大気",
+      "天木"
+    ],
+    "answer": "天気",
+    "hint": "「そら」の いみの かんじと、「げんき」の「き」だよ。"
+  },
+  {
+    "id": "k-0378",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「教える」は なんと よむ？",
+    "choices": [
+      "おしえる",
+      "きょうえる",
+      "おそわる"
+    ],
+    "answer": "おしえる",
+    "hint": "せんせいが じゅぎょうで する ことだよ。"
+  },
+  {
+    "id": "k-0379",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「弱い」は なんと よむ？",
+    "choices": [
+      "よわい",
+      "じゃくい",
+      "つよい"
+    ],
+    "answer": "よわい",
+    "hint": "「強い」の はんたいだよ。"
+  },
+  {
+    "id": "k-0380",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「黄色」は なんと よむ？",
+    "choices": [
+      "きいろ",
+      "こうしょく",
+      "きいいろ"
+    ],
+    "answer": "きいろ",
+    "hint": "バナナや ひよこの いろ だよ。"
+  },
+  {
+    "id": "k-0381",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「楽しい」は なんと よむ？",
+    "choices": [
+      "たのしい",
+      "がくしい",
+      "らくしい"
+    ],
+    "answer": "たのしい",
+    "hint": "あそんで いる ときの きもち だよ。"
+  },
+  {
+    "id": "k-0382",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「図工」は なんと よむ？",
+    "choices": [
+      "ずこう",
+      "ずく",
+      "とこう"
+    ],
+    "answer": "ずこう",
+    "hint": "えを かいたり ものを つくったり する じゅぎょう だよ。"
+  },
+  {
+    "id": "k-0383",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「近道」は なんと よむ？",
+    "choices": [
+      "ちかみち",
+      "きんどう",
+      "ちかどう"
+    ],
+    "answer": "ちかみち",
+    "hint": "はやく つける みち だよ。"
+  },
+  {
+    "id": "k-0384",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「通る」は なんと よむ？",
+    "choices": [
+      "とおる",
+      "つうる",
+      "かよる"
+    ],
+    "answer": "とおる",
+    "hint": "「とおりみち」の「とお」だよ。"
+  },
+  {
+    "id": "k-0385",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "「直線」は なんと よむ？",
+    "choices": [
+      "ちょくせん",
+      "なおせん",
+      "じきせん"
+    ],
+    "answer": "ちょくせん",
+    "hint": "まっすぐな せんの ことだよ。"
+  },
+  {
+    "id": "k-0386",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "2年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "「船長」は なんと よむ？",
+    "choices": [
+      "せんちょう",
+      "ふなちょう",
+      "せんなが"
+    ],
+    "answer": "せんちょう",
+    "hint": "ふねで いちばん えらい 人だよ。"
+  },
+  {
+    "id": "k-0387",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「ともだち」を かんじで かくと どれ？",
+    "choices": [
+      "友だち",
+      "左だち",
+      "右だち"
+    ],
+    "answer": "友だち",
+    "hint": "左や 右に にて いるけど、下の かたちが ちがうよ。"
+  },
+  {
+    "id": "k-0388",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「にし」を かんじで かくと どれ？",
+    "choices": [
+      "西",
+      "四",
+      "回"
+    ],
+    "answer": "西",
+    "hint": "おひさまが しずむ ほうがく だよ。"
+  },
+  {
+    "id": "k-0389",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 2,
+    "question": "「うみ」を かんじで かくと どれ？",
+    "choices": [
+      "海",
+      "毎",
+      "池"
+    ],
+    "answer": "海",
+    "hint": "さんずい（水の なかま）の かんじ だよ。"
+  },
+  {
+    "id": "k-0390",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「ひかり」を かんじで かくと どれ？",
+    "choices": [
+      "光",
+      "先",
+      "元"
+    ],
+    "answer": "光",
+    "hint": "ぴかっと かがやく ものだよ。"
+  },
+  {
+    "id": "k-0391",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「こえ」を かんじで かくと どれ？",
+    "choices": [
+      "声",
+      "売",
+      "古"
+    ],
+    "answer": "声",
+    "hint": "口から 出す ものだよ。下の かたちに ちゅうい しよう。"
+  },
+  {
+    "id": "k-0392",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 2,
+    "question": "「あいだ」を かんじで かくと どれ？",
+    "choices": [
+      "間",
+      "聞",
+      "門"
+    ],
+    "answer": "間",
+    "hint": "門がまえの かんじだよ。中の かたちに ちゅうい しよう。"
+  },
+  {
+    "id": "k-0393",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "「てがみ」を かんじで かくと どれ？",
+    "choices": [
+      "手紙",
+      "手組",
+      "手絵"
+    ],
+    "answer": "手紙",
+    "hint": "いとへんの かんじ だよ。"
+  },
+  {
+    "id": "k-0394",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "2年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 2,
+    "question": "「とおい」を かんじで かくと どれ？",
+    "choices": [
+      "遠い",
+      "近い",
+      "園い"
+    ],
+    "answer": "遠い",
+    "hint": "「近い」の はんたいの いみ だよ。"
+  },
+  {
+    "id": "k-0395",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "「黒板」は なんと よむ？",
+    "choices": [
+      "こくばん",
+      "くろいた",
+      "こくはん"
+    ],
+    "answer": "こくばん",
+    "hint": "きょうしつの まえに ある、チョークで かく いた だよ。"
+  },
+  {
+    "id": "k-0396",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "「運ぶ」は なんと よむ？",
+    "choices": [
+      "はこぶ",
+      "うんぶ",
+      "よぶ"
+    ],
+    "answer": "はこぶ",
+    "hint": "にもつを ほかの ところへ もって いく ことだよ。"
+  },
+  {
+    "id": "k-0397",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "「調べる」は なんと よむ？",
+    "choices": [
+      "しらべる",
+      "ちょうべる",
+      "くらべる"
+    ],
+    "answer": "しらべる",
+    "hint": "わからない ことを、本などで たしかめる ことだよ。"
+  },
+  {
+    "id": "k-0398",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「感動」は なんと よむ？",
+    "choices": [
+      "かんどう",
+      "かんうご",
+      "がんどう"
+    ],
+    "answer": "かんどう",
+    "hint": "こころが つよく うごく ことだよ。"
+  },
+  {
+    "id": "k-0399",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「表す」は なんと よむ？",
+    "choices": [
+      "あらわす",
+      "ひょうす",
+      "おもてす"
+    ],
+    "answer": "あらわす",
+    "hint": "きもちを ことばや えで 見せる ことだよ。"
+  },
+  {
+    "id": "k-0400",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「着物」は なんと よむ？",
+    "choices": [
+      "きもの",
+      "ちゃくもの",
+      "きぶつ"
+    ],
+    "answer": "きもの",
+    "hint": "むかしから ある 日本の ふく だよ。"
+  },
+  {
+    "id": "k-0401",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「神社」は なんと よむ？",
+    "choices": [
+      "じんじゃ",
+      "かみしゃ",
+      "しんしゃ"
+    ],
+    "answer": "じんじゃ",
+    "hint": "おまつりや はつもうでに いく ところ だよ。"
+  },
+  {
+    "id": "k-0402",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "「定める」は なんと よむ？",
+    "choices": [
+      "さだめる",
+      "ていめる",
+      "きめる"
+    ],
+    "answer": "さだめる",
+    "hint": "ルールなどを はっきり させる ことだよ。"
+  },
+  {
+    "id": "k-0403",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "3年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "「整列」は なんと よむ？",
+    "choices": [
+      "せいれつ",
+      "せいれ",
+      "ととのれつ"
+    ],
+    "answer": "せいれつ",
+    "hint": "きちんと ならぶ ことだよ。"
+  },
+  {
+    "id": "k-0404",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "「おきる」を かんじで かくと どれ？",
+    "choices": [
+      "起きる",
+      "走きる",
+      "記きる"
+    ],
+    "answer": "起きる",
+    "hint": "あさ ふとんから でる ことだよ。"
+  },
+  {
+    "id": "k-0405",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 3,
+    "question": "「ゆび」を かんじで かくと どれ？",
+    "choices": [
+      "指",
+      "拾",
+      "持"
+    ],
+    "answer": "指",
+    "hint": "てへんの かんじ だよ。"
+  },
+  {
+    "id": "k-0406",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「ほうそう」を かんじで かくと どれ？",
+    "choices": [
+      "放送",
+      "方送",
+      "放速"
+    ],
+    "answer": "放送",
+    "hint": "テレビや ラジオで ながす ことだよ。"
+  },
+  {
+    "id": "k-0407",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「しゃしん」を かんじで かくと どれ？",
+    "choices": [
+      "写真",
+      "写直",
+      "写具"
+    ],
+    "answer": "写真",
+    "hint": "カメラで とる ものだよ。"
+  },
+  {
+    "id": "k-0408",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「かんじ」を かんじで かくと どれ？",
+    "choices": [
+      "漢字",
+      "感字",
+      "館字"
+    ],
+    "answer": "漢字",
+    "hint": "いま この もんだいで べんきょう して いる 文字の ことだよ。"
+  },
+  {
+    "id": "k-0409",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 3,
+    "question": "「ようふく」を かんじで かくと どれ？",
+    "choices": [
+      "洋服",
+      "羊服",
+      "洋福"
+    ],
+    "answer": "洋服",
+    "hint": "「ふく」は 月へんの かんじ だよ。"
+  },
+  {
+    "id": "k-0410",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "「たいよう」を かんじで かくと どれ？",
+    "choices": [
+      "太陽",
+      "大陽",
+      "太湯"
+    ],
+    "answer": "太陽",
+    "hint": "「たい」には てんが あるよ。"
+  },
+  {
+    "id": "k-0411",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "「どうぶつ」を かんじで かくと どれ？",
+    "choices": [
+      "動物",
+      "重物",
+      "童物"
+    ],
+    "answer": "動物",
+    "hint": "「うごく もの」と いう いみ だよ。"
+  },
+  {
+    "id": "k-0412",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "3年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 3,
+    "question": "「みずうみ」を かんじで かくと どれ？",
+    "choices": [
+      "湖",
+      "港",
+      "波"
+    ],
+    "answer": "湖",
+    "hint": "さんずいの かんじ だよ。"
+  }
+]

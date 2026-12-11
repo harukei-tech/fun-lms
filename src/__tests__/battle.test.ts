@@ -10,6 +10,7 @@ describe("ダメージ", () => {
   it("むずかしい問題ほど大きい（kid は学年×ステップ、adult はむずかしさ）", () => {
     expect(powerOf({ mode: "kid", grade: 1, difficulty: 1 })).toBe(1);
     expect(powerOf({ mode: "kid", grade: 3, difficulty: 3 })).toBe(9);
+    expect(powerOf({ mode: "kid", grade: 6, difficulty: 3 })).toBe(9);
     expect(powerOf({ mode: "adult", difficulty: 3 })).toBe(6);
     expect(baseDamage(9)).toBeGreaterThan(baseDamage(1) * 3);
   });

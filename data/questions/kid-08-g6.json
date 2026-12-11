@@ -1,0 +1,1310 @@
+[
+  {
+    "id": "k-0331",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "対しょうな図形",
+    "tags": [
+      "ずけい"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "線対しょうな 図形で、折り目に なる 直線を 何と いう？",
+    "choices": [
+      "対しょうのじく",
+      "対しょうの中心",
+      "対角線"
+    ],
+    "answer": "対しょうのじく",
+    "hint": "点対しょうで 使うのは「中心」。線対しょうで 使うのは…？"
+  },
+  {
+    "id": "k-0332",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "対しょうな図形",
+    "tags": [
+      "ずけい"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "次の うち、線対しょうでも あり、点対しょうでも ある 図形は？",
+    "choices": [
+      "正三角形",
+      "平行四辺形",
+      "長方形"
+    ],
+    "answer": "長方形",
+    "hint": "2つに 折って 重なるか、180度 回して 重なるかを 調べよう。"
+  },
+  {
+    "id": "k-0333",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "対しょうな図形",
+    "tags": [
+      "ずけい"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "正八角形の 対しょうのじくは 何本？",
+    "choices": [
+      "4本",
+      "8本",
+      "16本"
+    ],
+    "answer": "8本",
+    "hint": "頂点と 頂点を 通る じくと、辺の まん中を 通る じくが あるよ。"
+  },
+  {
+    "id": "k-0334",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "文字と式",
+    "tags": [
+      "しき"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "1本 x円の ペンを 5本 買ったときの 代金を 表す 式は？",
+    "choices": [
+      "x + 5",
+      "x × 5",
+      "x ÷ 5"
+    ],
+    "answer": "x × 5",
+    "hint": "1本の ねだん × 本数 だね。"
+  },
+  {
+    "id": "k-0335",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "文字と式",
+    "tags": [
+      "しき"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "x × 4 = 52 の xは？",
+    "choices": [
+      "12",
+      "13",
+      "48"
+    ],
+    "answer": "13",
+    "hint": "かけ算の 答えから、もとの 数を 求めるには？"
+  },
+  {
+    "id": "k-0336",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "文字と式",
+    "tags": [
+      "しき"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "x ÷ 6 = 9 の xは？",
+    "choices": [
+      "1.5",
+      "15",
+      "54"
+    ],
+    "answer": "54",
+    "hint": "わり算の 式を、かけ算の 式に なおして みよう。"
+  },
+  {
+    "id": "k-0337",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "分数のかけ算",
+    "tags": [
+      "ぶんすう"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "5分の2 × 3 は？",
+    "choices": [
+      "5分の6",
+      "15分の2",
+      "15分の6"
+    ],
+    "answer": "5分の6",
+    "hint": "分母は そのままで、分子に かけよう。"
+  },
+  {
+    "id": "k-0338",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "分数のかけ算",
+    "tags": [
+      "ぶんすう"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "4分の3 × 9分の2 は？",
+    "choices": [
+      "6分の1",
+      "13分の5",
+      "8分の27"
+    ],
+    "answer": "6分の1",
+    "hint": "かける 前に 約分すると、計算が かんたんに なるよ。"
+  },
+  {
+    "id": "k-0339",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "分数のわり算",
+    "tags": [
+      "ぶんすう"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "5分の3 ÷ 4分の1 は？",
+    "choices": [
+      "20分の3",
+      "5分の12",
+      "3分の20"
+    ],
+    "answer": "5分の12",
+    "hint": "わる数の 分母と 分子を 入れかえて かけよう。"
+  },
+  {
+    "id": "k-0340",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "分数のわり算",
+    "tags": [
+      "ぶんすう",
+      "ぶんしょうだい"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "3分の2Lの ペンキで、5分の4m²の かべを ぬれます。1Lでは 何m² ぬれる？",
+    "choices": [
+      "15分の8m²",
+      "5分の6m²",
+      "6分の5m²"
+    ],
+    "answer": "5分の6m²",
+    "hint": "1Lあたりを 求めるから、ぬれる 面積 ÷ ペンキの 量 だね。"
+  },
+  {
+    "id": "k-0341",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "比",
+    "tags": [
+      "ひ"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "12:18 を かんたんな 比に すると？",
+    "choices": [
+      "2:3",
+      "3:2",
+      "3:4"
+    ],
+    "answer": "2:3",
+    "hint": "12と 18を、同じ 数で できるだけ わろう。"
+  },
+  {
+    "id": "k-0342",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "比",
+    "tags": [
+      "ひ"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "3:5 = 12:□ の □は？",
+    "choices": [
+      "14",
+      "20",
+      "36"
+    ],
+    "answer": "20",
+    "hint": "3を 何倍すると 12に なるかな？"
+  },
+  {
+    "id": "k-0343",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "比",
+    "tags": [
+      "ひ"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "比 4:5 の 比の値は？",
+    "choices": [
+      "5分の4",
+      "4分の5",
+      "9分の4"
+    ],
+    "answer": "5分の4",
+    "hint": "比の値は、前の 数 ÷ 後ろの 数 だよ。"
+  },
+  {
+    "id": "k-0344",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "比",
+    "tags": [
+      "ひ",
+      "ぶんしょうだい"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "長さ 72cmの リボンを、姉と 妹で 5:3に 分けます。姉の 分は 何cm？",
+    "choices": [
+      "27cm",
+      "40cm",
+      "45cm"
+    ],
+    "answer": "45cm",
+    "hint": "全体を 5 + 3 = 8 と 見て 考えよう。"
+  },
+  {
+    "id": "k-0345",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "拡大図と縮図",
+    "tags": [
+      "ずけい"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "2倍の 拡大図では、角の 大きさは どう なる？",
+    "choices": [
+      "2倍に なる",
+      "変わらない",
+      "半分に なる"
+    ],
+    "answer": "変わらない",
+    "hint": "拡大図は、形を 変えずに 大きく した 図 だよ。"
+  },
+  {
+    "id": "k-0346",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "拡大図と縮図",
+    "tags": [
+      "しゅくず"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "縮尺 2万5000分の1の 地図で 4cmの 長さは、実際には 何m？",
+    "choices": [
+      "100m",
+      "1000m",
+      "10000m"
+    ],
+    "answer": "1000m",
+    "hint": "まず、実際の 長さを cmで 求めよう。"
+  },
+  {
+    "id": "k-0347",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "円の面積",
+    "tags": [
+      "えん",
+      "めんせき"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "半径 5cmの 円の 面積は？（円周率は 3.14）",
+    "choices": [
+      "15.7cm²",
+      "31.4cm²",
+      "78.5cm²"
+    ],
+    "answer": "78.5cm²",
+    "hint": "円の 面積は、半径 × 半径 × 円周率 だよ。"
+  },
+  {
+    "id": "k-0348",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "円の面積",
+    "tags": [
+      "えん",
+      "めんせき"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "直径 12cmの 円の 面積は？（円周率は 3.14）",
+    "choices": [
+      "37.68cm²",
+      "113.04cm²",
+      "452.16cm²"
+    ],
+    "answer": "113.04cm²",
+    "hint": "まず 半径を 求めよう。"
+  },
+  {
+    "id": "k-0349",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "円の面積",
+    "tags": [
+      "えん",
+      "めんせき"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "半径 10cmの 円を 4等分した 形 1つ分の 面積は？（円周率は 3.14）",
+    "choices": [
+      "15.7cm²",
+      "78.5cm²",
+      "157cm²"
+    ],
+    "answer": "78.5cm²",
+    "hint": "まず、円 全体の 面積を 求めよう。"
+  },
+  {
+    "id": "k-0350",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "角柱と円柱の体積",
+    "tags": [
+      "たいせき"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "底面積が 15cm²、高さ 8cmの 三角柱の 体積は？",
+    "choices": [
+      "23cm³",
+      "60cm³",
+      "120cm³"
+    ],
+    "answer": "120cm³",
+    "hint": "角柱の 体積は、底面積 × 高さ だよ。"
+  },
+  {
+    "id": "k-0351",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "角柱と円柱の体積",
+    "tags": [
+      "たいせき"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "底面の 半径が 3cm、高さ 10cmの 円柱の 体積は？（円周率は 3.14）",
+    "choices": [
+      "94.2cm³",
+      "188.4cm³",
+      "282.6cm³"
+    ],
+    "answer": "282.6cm³",
+    "hint": "まず、底面の 円の 面積を 求めよう。"
+  },
+  {
+    "id": "k-0352",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "比例と反比例",
+    "tags": [
+      "ひれい"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "yが xに 比例する とき、xが 3倍に なると yは？",
+    "choices": [
+      "3倍に なる",
+      "3分の1に なる",
+      "変わらない"
+    ],
+    "answer": "3倍に なる",
+    "hint": "比例の 意味を 思い出そう。"
+  },
+  {
+    "id": "k-0353",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "比例と反比例",
+    "tags": [
+      "ひれい"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "yが xに 反比例する とき、xが 2倍に なると yは？",
+    "choices": [
+      "2倍に なる",
+      "2分の1に なる",
+      "変わらない"
+    ],
+    "answer": "2分の1に なる",
+    "hint": "反比例は、xと yを かけた 数が いつも 同じ だよ。"
+  },
+  {
+    "id": "k-0354",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "比例と反比例",
+    "tags": [
+      "ひれい"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "y = 4 × x で、yが 36の とき xは？",
+    "choices": [
+      "9",
+      "32",
+      "144"
+    ],
+    "answer": "9",
+    "hint": "4に 何を かけると 36に なるかな？"
+  },
+  {
+    "id": "k-0355",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "比例と反比例",
+    "tags": [
+      "ひれい"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "面積が 24cm²の 長方形の、たてを x cm、横を y cmと します。xが 6の とき、yは？",
+    "choices": [
+      "4",
+      "18",
+      "144"
+    ],
+    "answer": "4",
+    "hint": "たて × 横 = 24 だね。"
+  },
+  {
+    "id": "k-0356",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "比例と反比例",
+    "tags": [
+      "ひれい",
+      "ぶんしょうだい"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "くぎ 20本の 重さが 50gでした。同じ くぎ 300gでは 何本？",
+    "choices": [
+      "60本",
+      "120本",
+      "750本"
+    ],
+    "answer": "120本",
+    "hint": "300gは 50gの 何倍かな？"
+  },
+  {
+    "id": "k-0357",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "データの活用",
+    "unit": "並べ方と組み合わせ方",
+    "tags": [
+      "ならべかた"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "A、B、Cの 3人が 1列に 並ぶ 並び方は 何通り？",
+    "choices": [
+      "3通り",
+      "6通り",
+      "9通り"
+    ],
+    "answer": "6通り",
+    "hint": "先頭が Aの ときを まず 書き出して みよう。"
+  },
+  {
+    "id": "k-0358",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "データの活用",
+    "unit": "並べ方と組み合わせ方",
+    "tags": [
+      "くみあわせ"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "A、B、C、Dの 4チームが、どの チームとも 1回ずつ 試合を します。試合は ぜんぶで 何試合？",
+    "choices": [
+      "6試合",
+      "8試合",
+      "12試合"
+    ],
+    "answer": "6試合",
+    "hint": "Aと Bの 試合と、Bと Aの 試合は 同じ だよ。"
+  },
+  {
+    "id": "k-0359",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "データの活用",
+    "unit": "並べ方と組み合わせ方",
+    "tags": [
+      "ならべかた"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "1、2、3、4の 4まいの カードから 2まい 選んで、2けたの 整数を 作ります。整数は 何通り できる？",
+    "choices": [
+      "6通り",
+      "12通り",
+      "16通り"
+    ],
+    "answer": "12通り",
+    "hint": "十の位を 決めると、一の位は 何通りかな？"
+  },
+  {
+    "id": "k-0360",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "データの活用",
+    "unit": "データの調べ方",
+    "tags": [
+      "データ"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "4、7、7、2、9、7、3、1 の 最ひん値は？",
+    "choices": [
+      "5",
+      "5.5",
+      "7"
+    ],
+    "answer": "7",
+    "hint": "最ひん値は、いちばん 多く 出て くる 値 だよ。"
+  },
+  {
+    "id": "k-0361",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "データの活用",
+    "unit": "データの調べ方",
+    "tags": [
+      "データ"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "6人の 記録（秒）12、15、9、20、11、16 の 中央値は？",
+    "choices": [
+      "12秒",
+      "13.5秒",
+      "15秒"
+    ],
+    "answer": "13.5秒",
+    "hint": "小さい じゅんに 並べて、まん中を 見よう。人数が ぐう数の ときは？"
+  },
+  {
+    "id": "k-0362",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "データの活用",
+    "unit": "データの調べ方",
+    "tags": [
+      "データ"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "8、12、10、14、6 の 平均値は？",
+    "choices": [
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": "10",
+    "hint": "ぜんぶ たして、こ数で わろう。"
+  },
+  {
+    "id": "k-0363",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "データの活用",
+    "unit": "データの調べ方",
+    "tags": [
+      "グラフ"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "記録を いくつかの 区間に 分けて、それぞれの 区間に 入る 数を 柱の 高さで 表した グラフは？",
+    "choices": [
+      "柱状グラフ",
+      "折れ線グラフ",
+      "円グラフ"
+    ],
+    "answer": "柱状グラフ",
+    "hint": "ヒストグラムとも いうよ。"
+  },
+  {
+    "id": "k-0467",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "「宇宙」の 読み方は？",
+    "choices": [
+      "うちゅう",
+      "うちゅ",
+      "うちょう"
+    ],
+    "answer": "うちゅう",
+    "hint": "星や 月が ある、地球の 外の 世界 だよ。"
+  },
+  {
+    "id": "k-0468",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "「延長」の 読み方は？",
+    "choices": [
+      "えんちょう",
+      "えんなが",
+      "えんちょ"
+    ],
+    "answer": "えんちょう",
+    "hint": "時間や 長さを のばす ことだよ。"
+  },
+  {
+    "id": "k-0469",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "「忘れる」の 読み方は？",
+    "choices": [
+      "わすれる",
+      "ぼうれる",
+      "なくれる"
+    ],
+    "answer": "わすれる",
+    "hint": "覚えて いた ことが 思い出せなく なる ことだよ。"
+  },
+  {
+    "id": "k-0470",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "「暖かい」の 読み方は？",
+    "choices": [
+      "あたたかい",
+      "だんかい",
+      "あつかい"
+    ],
+    "answer": "あたたかい",
+    "hint": "春の 日ざしの ような ようす だよ。"
+  },
+  {
+    "id": "k-0471",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "「川に 沿って 歩く」の「沿って」の 読み方は？",
+    "choices": [
+      "そって",
+      "えんって",
+      "ぞって"
+    ],
+    "answer": "そって",
+    "hint": "川の ふちに 合わせて 進む ようす だよ。"
+  },
+  {
+    "id": "k-0472",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "「若者」の 読み方は？",
+    "choices": [
+      "わかもの",
+      "じゃくしゃ",
+      "わかしゃ"
+    ],
+    "answer": "わかもの",
+    "hint": "年が 若い 人の ことだよ。"
+  },
+  {
+    "id": "k-0473",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "「裏口」の 読み方は？",
+    "choices": [
+      "うらぐち",
+      "りぐち",
+      "うらくち"
+    ],
+    "answer": "うらぐち",
+    "hint": "家の 後ろがわに ある 出入り口 だよ。"
+  },
+  {
+    "id": "k-0474",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "「穀物」の 読み方は？",
+    "choices": [
+      "こくもつ",
+      "こくぶつ",
+      "かくもつ"
+    ],
+    "answer": "こくもつ",
+    "hint": "米や 麦などの ことだよ。"
+  },
+  {
+    "id": "k-0475",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "「税金を 納める」の「納める」の 読み方は？",
+    "choices": [
+      "おさめる",
+      "のうめる",
+      "つとめる"
+    ],
+    "answer": "おさめる",
+    "hint": "お金や 物を、決められた ところへ わたす ことだよ。"
+  },
+  {
+    "id": "k-0476",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "「臨時」の 読み方は？",
+    "choices": [
+      "りんじ",
+      "りんとき",
+      "しんじ"
+    ],
+    "answer": "りんじ",
+    "hint": "いつもとは ちがう、その時だけの ことだよ。"
+  },
+  {
+    "id": "k-0477",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "「批評」の 読み方は？",
+    "choices": [
+      "ひひょう",
+      "ひへい",
+      "ひひょ"
+    ],
+    "answer": "ひひょう",
+    "hint": "よい 点や 悪い 点を 言う ことだよ。"
+  },
+  {
+    "id": "k-0478",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "「著しい」の 読み方は？",
+    "choices": [
+      "いちじるしい",
+      "ちょしい",
+      "あらわしい"
+    ],
+    "answer": "いちじるしい",
+    "hint": "目立って はっきり して いる ようす だよ。"
+  },
+  {
+    "id": "k-0479",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "「勇気を 奮う」の「奮う」の 読み方は？",
+    "choices": [
+      "ふるう",
+      "ふんう",
+      "うばう"
+    ],
+    "answer": "ふるう",
+    "hint": "心を 強く 持つ ようす だよ。"
+  },
+  {
+    "id": "k-0480",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "6年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "「花を 供える」の「供える」の 読み方は？",
+    "choices": [
+      "そなえる",
+      "きょうえる",
+      "ともえる"
+    ],
+    "answer": "そなえる",
+    "hint": "神様や 仏様の 前に 物を おく ことだよ。"
+  },
+  {
+    "id": "k-0481",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "「たんじょうび」を 漢字で 書くと どれ？",
+    "choices": [
+      "誕生日",
+      "延生日",
+      "誕性日"
+    ],
+    "answer": "誕生日",
+    "hint": "「たん」は ごんべんの 漢字だよ。"
+  },
+  {
+    "id": "k-0482",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "「ほうもん」を 漢字で 書くと どれ？",
+    "choices": [
+      "訪問",
+      "防問",
+      "訪門"
+    ],
+    "answer": "訪問",
+    "hint": "人の 家を たずねる ことだよ。"
+  },
+  {
+    "id": "k-0483",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "「わすれもの」を 漢字で 書くと どれ？",
+    "choices": [
+      "忘れ物",
+      "亡れ物",
+      "志れ物"
+    ],
+    "answer": "忘れ物",
+    "hint": "下に「心」が つく 漢字だよ。"
+  },
+  {
+    "id": "k-0484",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "「たまご」を 漢字で 書くと どれ？",
+    "choices": [
+      "卵",
+      "印",
+      "乱"
+    ],
+    "answer": "卵",
+    "hint": "鳥が うむ ものだよ。"
+  },
+  {
+    "id": "k-0485",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 6,
+    "question": "「すがた」を 漢字で 書くと どれ？",
+    "choices": [
+      "姿",
+      "委",
+      "資"
+    ],
+    "answer": "姿",
+    "hint": "下に「女」が つく 漢字だよ。"
+  },
+  {
+    "id": "k-0486",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "「こきゅう」を 漢字で 書くと どれ？",
+    "choices": [
+      "呼吸",
+      "呼級",
+      "平吸"
+    ],
+    "answer": "呼吸",
+    "hint": "息を すったり はいたり する ことだよ。"
+  },
+  {
+    "id": "k-0487",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "「たんけん」を 漢字で 書くと どれ？",
+    "choices": [
+      "探検",
+      "深検",
+      "採検"
+    ],
+    "answer": "探検",
+    "hint": "「たん」は てへんの 漢字だよ。"
+  },
+  {
+    "id": "k-0488",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "「けいさつ」を 漢字で 書くと どれ？",
+    "choices": [
+      "警察",
+      "敬察",
+      "警際"
+    ],
+    "answer": "警察",
+    "hint": "「けい」の 下に「言」が つくよ。"
+  },
+  {
+    "id": "k-0489",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "「ずのう」を 漢字で 書くと どれ？",
+    "choices": [
+      "頭脳",
+      "頭能",
+      "頭肺"
+    ],
+    "answer": "頭脳",
+    "hint": "「のう」は 月へんの 漢字だよ。"
+  },
+  {
+    "id": "k-0490",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "「せんもん」を 漢字で 書くと どれ？",
+    "choices": [
+      "専門",
+      "博門",
+      "専問"
+    ],
+    "answer": "専門",
+    "hint": "「もん」に「口」は 入らないよ。"
+  },
+  {
+    "id": "k-0491",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 6,
+    "question": "「きけん」を 漢字で 書くと どれ？",
+    "choices": [
+      "危険",
+      "危検",
+      "危験"
+    ],
+    "answer": "危険",
+    "hint": "あぶない ことだよ。"
+  },
+  {
+    "id": "k-0492",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "「てんらんかい」を 漢字で 書くと どれ？",
+    "choices": [
+      "展覧会",
+      "展覚会",
+      "転覧会"
+    ],
+    "answer": "展覧会",
+    "hint": "作品を ならべて 見せる 会 だよ。"
+  },
+  {
+    "id": "k-0493",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "「こうふん」を 漢字で 書くと どれ？",
+    "choices": [
+      "興奮",
+      "興粉",
+      "講奮"
+    ],
+    "answer": "興奮",
+    "hint": "「ふん」は「奮う」の 漢字だよ。"
+  },
+  {
+    "id": "k-0494",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "「たんにん」を 漢字で 書くと どれ？",
+    "choices": [
+      "担任",
+      "担仕",
+      "単任"
+    ],
+    "answer": "担任",
+    "hint": "クラスを 受け持つ 先生の ことだよ。"
+  },
+  {
+    "id": "k-0495",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "6年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 6,
+    "question": "「しゅうのう」を 漢字で 書くと どれ？",
+    "choices": [
+      "収納",
+      "収約",
+      "修納"
+    ],
+    "answer": "収納",
+    "hint": "「のう」は「納める」の 漢字だよ。"
+  }
+]

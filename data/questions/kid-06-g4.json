@@ -1,0 +1,1243 @@
+[
+  {
+    "id": "k-0259",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "大きな数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "1億は 1000万を いくつ 集めた 数ですか？",
+    "choices": [
+      "10",
+      "100",
+      "1000"
+    ],
+    "answer": "10",
+    "hint": "1000万、2000万、3000万…と 数えて、1億に なるまで いくつ かな？"
+  },
+  {
+    "id": "k-0260",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "大きな数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "1兆は 1億の 何倍ですか？",
+    "choices": [
+      "1000倍",
+      "10000倍",
+      "100000倍"
+    ],
+    "answer": "10000倍",
+    "hint": "1億、10億、100億、1000億、1兆 と 位を 数えよう。"
+  },
+  {
+    "id": "k-0261",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "大きな数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "5000万 + 7000万 は？",
+    "choices": [
+      "1億2000万",
+      "1兆2000万",
+      "1億2000"
+    ],
+    "answer": "1億2000万",
+    "hint": "1000万が 5こと 7こ。1000万が 10こで 1億 だよ。"
+  },
+  {
+    "id": "k-0262",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "大きな数",
+    "tags": [
+      "かず"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "4億3000万を 10倍した 数は？",
+    "choices": [
+      "43億",
+      "430億",
+      "4億30万"
+    ],
+    "answer": "43億",
+    "hint": "10倍すると、位が 1つ 上がるよ。"
+  },
+  {
+    "id": "k-0263",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算",
+    "tags": [
+      "わりざん"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "84 ÷ 4 は いくつ？",
+    "choices": [
+      "21",
+      "22",
+      "24"
+    ],
+    "answer": "21",
+    "hint": "80 ÷ 4 と 4 ÷ 4 に 分けて 考えよう。"
+  },
+  {
+    "id": "k-0264",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算",
+    "tags": [
+      "わりざん"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "96 ÷ 3 は いくつ？",
+    "choices": [
+      "30",
+      "32",
+      "33"
+    ],
+    "answer": "32",
+    "hint": "90 ÷ 3 と 6 ÷ 3 に 分けて 考えよう。"
+  },
+  {
+    "id": "k-0265",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算",
+    "tags": [
+      "わりざん"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "156 ÷ 12 は いくつ？",
+    "choices": [
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": "13",
+    "hint": "12 × 10 = 120。のこりの 36は 12の いくつ分？"
+  },
+  {
+    "id": "k-0266",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算",
+    "tags": [
+      "わりざん"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "100 ÷ 7 の 商と あまりは？",
+    "choices": [
+      "14 あまり 2",
+      "13 あまり 9",
+      "15 あまり 5"
+    ],
+    "answer": "14 あまり 2",
+    "hint": "あまりは わる数の 7より 小さく なるよ。"
+  },
+  {
+    "id": "k-0267",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "わり算",
+    "tags": [
+      "わりざん"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "735 ÷ 21 は いくつ？",
+    "choices": [
+      "33",
+      "35",
+      "37"
+    ],
+    "answer": "35",
+    "hint": "21を 20と 見て、商の 見当を つけよう。"
+  },
+  {
+    "id": "k-0268",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "がい数",
+    "tags": [
+      "がいすう"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "3628を 四しゃ五入して、百の位までの がい数に すると？",
+    "choices": [
+      "3000",
+      "3600",
+      "3700"
+    ],
+    "answer": "3600",
+    "hint": "百の位の 1つ下の 位を 見よう。"
+  },
+  {
+    "id": "k-0269",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "がい数",
+    "tags": [
+      "がいすう"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "四しゃ五入して 十の位までの がい数に すると 80に なる 整数の うち、いちばん 大きい 数は？",
+    "choices": [
+      "79",
+      "84",
+      "85"
+    ],
+    "answer": "84",
+    "hint": "一の位が いくつまでなら 80の ままかな？"
+  },
+  {
+    "id": "k-0270",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "小数",
+    "tags": [
+      "しょうすう"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "3.48の 100分の1の位の 数字は？",
+    "choices": [
+      "3",
+      "4",
+      "8"
+    ],
+    "answer": "8",
+    "hint": "小数点から 右へ 1つめが 10分の1の位 だよ。"
+  },
+  {
+    "id": "k-0271",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "小数のたし算とひき算",
+    "tags": [
+      "しょうすう"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "2.36 + 1.5 は いくつ？",
+    "choices": [
+      "2.51",
+      "3.41",
+      "3.86"
+    ],
+    "answer": "3.86",
+    "hint": "位を そろえて たそう。"
+  },
+  {
+    "id": "k-0272",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "小数のたし算とひき算",
+    "tags": [
+      "しょうすう"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "4 - 1.25 は いくつ？",
+    "choices": [
+      "2.75",
+      "3.25",
+      "3.85"
+    ],
+    "answer": "2.75",
+    "hint": "4を 4.00と 考えよう。"
+  },
+  {
+    "id": "k-0273",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "計算のきまり",
+    "tags": [
+      "しき"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "30 - 6 × 4 は いくつ？",
+    "choices": [
+      "6",
+      "24",
+      "96"
+    ],
+    "answer": "6",
+    "hint": "かけ算を 先に 計算するよ。"
+  },
+  {
+    "id": "k-0274",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "計算のきまり",
+    "tags": [
+      "しき"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "25 × 36 を くふうして 計算すると？",
+    "choices": [
+      "600",
+      "900",
+      "1200"
+    ],
+    "answer": "900",
+    "hint": "36を 4 × 9 と 考えると 計算しやすいよ。"
+  },
+  {
+    "id": "k-0275",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "計算のきまり",
+    "tags": [
+      "しき"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "(48 + 12) ÷ 6 - 4 は いくつ？",
+    "choices": [
+      "6",
+      "30",
+      "46"
+    ],
+    "answer": "6",
+    "hint": "( )の 中を いちばん 先に 計算しよう。"
+  },
+  {
+    "id": "k-0276",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "分数",
+    "tags": [
+      "ぶんすう"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "3分の5を 帯分数で 表すと？",
+    "choices": [
+      "1と3分の1",
+      "1と3分の2",
+      "2と3分の1"
+    ],
+    "answer": "1と3分の2",
+    "hint": "3分の3で 1。のこりは いくつ？"
+  },
+  {
+    "id": "k-0277",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "分数",
+    "tags": [
+      "ぶんすう"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "5分の3 + 5分の4 は？ 帯分数で 答えよう。",
+    "choices": [
+      "1と5分の2",
+      "1と5分の3",
+      "10分の7"
+    ],
+    "answer": "1と5分の2",
+    "hint": "5分の1が いくつ分 あるかを 考えよう。"
+  },
+  {
+    "id": "k-0278",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "数と計算",
+    "unit": "分数",
+    "tags": [
+      "ぶんすう"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "2と4分の1 - 4分の3 は？",
+    "choices": [
+      "1と4分の2",
+      "1と4分の3",
+      "2と4分の2"
+    ],
+    "answer": "1と4分の2",
+    "hint": "2と4分の1を、1と4分の5に なおして みよう。"
+  },
+  {
+    "id": "k-0279",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "角の大きさ",
+    "tags": [
+      "かく"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "1回転（ひとまわり）の 角度は 何度？",
+    "choices": [
+      "90度",
+      "180度",
+      "360度"
+    ],
+    "answer": "360度",
+    "hint": "直角が いくつ分 かな？"
+  },
+  {
+    "id": "k-0280",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "角の大きさ",
+    "tags": [
+      "かく"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "直角は 何度？",
+    "choices": [
+      "45度",
+      "90度",
+      "180度"
+    ],
+    "answer": "90度",
+    "hint": "三角じょうぎの 直角の かどを 思い出そう。"
+  },
+  {
+    "id": "k-0281",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "垂直と平行",
+    "tags": [
+      "ずけい"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "2本の 直線が 直角に 交わって いるとき、この 2本の 直線は どう なって いると いう？",
+    "choices": [
+      "すい直",
+      "平行",
+      "対角線"
+    ],
+    "answer": "すい直",
+    "hint": "平行な 直線は、どこまで のばしても 交わらないよ。"
+  },
+  {
+    "id": "k-0282",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "四角形",
+    "tags": [
+      "ずけい"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "4つの 辺の 長さが みんな 等しい 四角形は どれ？",
+    "choices": [
+      "台形",
+      "平行四辺形",
+      "ひし形"
+    ],
+    "answer": "ひし形",
+    "hint": "正方形も この なかまに 入るよ。"
+  },
+  {
+    "id": "k-0283",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "四角形",
+    "tags": [
+      "ずけい"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "向かい合った 1組の 辺だけが 平行な 四角形を 何と いう？",
+    "choices": [
+      "台形",
+      "平行四辺形",
+      "ひし形"
+    ],
+    "answer": "台形",
+    "hint": "2組とも 平行なのは 平行四辺形 だよ。"
+  },
+  {
+    "id": "k-0284",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "面積",
+    "tags": [
+      "めんせき"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "1辺が 6cmの 正方形の 面積は？",
+    "choices": [
+      "12cm²",
+      "24cm²",
+      "36cm²"
+    ],
+    "answer": "36cm²",
+    "hint": "正方形の 面積は、1辺 × 1辺 で 求められるよ。"
+  },
+  {
+    "id": "k-0285",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "面積",
+    "tags": [
+      "めんせき"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "たて 8cm、横 15cmの 長方形の 面積は？",
+    "choices": [
+      "23cm²",
+      "46cm²",
+      "120cm²"
+    ],
+    "answer": "120cm²",
+    "hint": "長方形の 面積は、たて × 横 だよ。"
+  },
+  {
+    "id": "k-0286",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "面積",
+    "tags": [
+      "めんせき",
+      "たんい"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "1m²は 何cm²？",
+    "choices": [
+      "100cm²",
+      "1000cm²",
+      "10000cm²"
+    ],
+    "answer": "10000cm²",
+    "hint": "1mは 100cm。1辺 100cmの 正方形を 考えよう。"
+  },
+  {
+    "id": "k-0287",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "測定",
+    "unit": "面積",
+    "tags": [
+      "めんせき",
+      "たんい"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "1a（アール）は 何m²？",
+    "choices": [
+      "10m²",
+      "100m²",
+      "1000m²"
+    ],
+    "answer": "100m²",
+    "hint": "1aは、1辺が 10mの 正方形の 面積 だよ。"
+  },
+  {
+    "id": "k-0288",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "直方体と立方体",
+    "tags": [
+      "ずけい"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "さいころの ように、正方形だけで かこまれた 形を 何と いう？",
+    "choices": [
+      "直方体",
+      "立方体",
+      "円柱"
+    ],
+    "answer": "立方体",
+    "hint": "直方体は、長方形や 正方形で かこまれた 形 だよ。"
+  },
+  {
+    "id": "k-0289",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "図形",
+    "unit": "直方体と立方体",
+    "tags": [
+      "ずけい"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "直方体で、1つの 面に すい直な 辺は 何本ある？",
+    "choices": [
+      "2本",
+      "4本",
+      "8本"
+    ],
+    "answer": "4本",
+    "hint": "その 面の 4つの かどから 出て いる 辺を 見よう。"
+  },
+  {
+    "id": "k-0290",
+    "status": "published",
+    "mode": "kid",
+    "subject": "さんすう",
+    "domain": "データの活用",
+    "unit": "折れ線グラフ",
+    "tags": [
+      "グラフ"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "1日の 気温の 変わり方を 表すのに いちばん 合う グラフは？",
+    "choices": [
+      "ぼうグラフ",
+      "折れ線グラフ",
+      "円グラフ"
+    ],
+    "answer": "折れ線グラフ",
+    "hint": "時間と ともに 上がったり 下がったり する ようすが 見やすい グラフ だよ。"
+  },
+  {
+    "id": "k-0413",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "4年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "「失敗」の 読み方は？",
+    "choices": [
+      "しっぱい",
+      "しつはい",
+      "しっぱ"
+    ],
+    "answer": "しっぱい",
+    "hint": "うまく いかない ことだよ。"
+  },
+  {
+    "id": "k-0414",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "4年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "「希望」の 読み方は？",
+    "choices": [
+      "きぼう",
+      "きもう",
+      "けぼう"
+    ],
+    "answer": "きぼう",
+    "hint": "こう なって ほしいと ねがう ことだよ。"
+  },
+  {
+    "id": "k-0415",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "4年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "「材料」の 読み方は？",
+    "choices": [
+      "ざいりょう",
+      "さいりょう",
+      "ざいりょ"
+    ],
+    "answer": "ざいりょう",
+    "hint": "ものを 作る もとに なる ものだよ。"
+  },
+  {
+    "id": "k-0416",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "4年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "「健康」の 読み方は？",
+    "choices": [
+      "けんこう",
+      "けんこ",
+      "けいこう"
+    ],
+    "answer": "けんこう",
+    "hint": "体が 元気で ある ことだよ。"
+  },
+  {
+    "id": "k-0417",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "4年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "「静か」の 読み方は？",
+    "choices": [
+      "しずか",
+      "せいか",
+      "じょうか"
+    ],
+    "answer": "しずか",
+    "hint": "音が しない ようすだよ。"
+  },
+  {
+    "id": "k-0418",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "4年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "「改札口」の 読み方は？",
+    "choices": [
+      "かいさつぐち",
+      "かいさつこう",
+      "かいさつくち"
+    ],
+    "answer": "かいさつぐち",
+    "hint": "駅で きっぷを 通す ところ だよ。"
+  },
+  {
+    "id": "k-0419",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "4年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "「浴びる」の 読み方は？",
+    "choices": [
+      "あびる",
+      "よくびる",
+      "うびる"
+    ],
+    "answer": "あびる",
+    "hint": "シャワーを ○○○ と 使うよ。"
+  },
+  {
+    "id": "k-0420",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "4年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "「必ず」の 読み方は？",
+    "choices": [
+      "かならず",
+      "ひつず",
+      "かなら"
+    ],
+    "answer": "かならず",
+    "hint": "「ぜったいに」と いう いみ だよ。"
+  },
+  {
+    "id": "k-0421",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "4年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "「試験」の 読み方は？",
+    "choices": [
+      "しけん",
+      "しげん",
+      "しっけん"
+    ],
+    "answer": "しけん",
+    "hint": "テストの ことだよ。"
+  },
+  {
+    "id": "k-0422",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "4年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "「街灯」の 読み方は？",
+    "choices": [
+      "がいとう",
+      "かいとう",
+      "まちあかり"
+    ],
+    "answer": "がいとう",
+    "hint": "夜の 道を てらす あかり だよ。"
+  },
+  {
+    "id": "k-0423",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "4年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "「漁業」の 読み方は？",
+    "choices": [
+      "ぎょぎょう",
+      "りょうぎょう",
+      "ぎょうぎょう"
+    ],
+    "answer": "ぎょぎょう",
+    "hint": "魚や 貝を とる 仕事 だよ。"
+  },
+  {
+    "id": "k-0424",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の読み",
+    "unit": "4年の漢字",
+    "tags": [
+      "よみ"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "「省く」の 読み方は？",
+    "choices": [
+      "はぶく",
+      "しょうく",
+      "かえりみく"
+    ],
+    "answer": "はぶく",
+    "hint": "いらない ものを 取りのぞく ことだよ。"
+  },
+  {
+    "id": "k-0425",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "「つめたい」を 漢字で 書くと どれ？",
+    "choices": [
+      "冷たい",
+      "令たい",
+      "治たい"
+    ],
+    "answer": "冷たい",
+    "hint": "にすい（こおりを 表す 2てん）が つくよ。"
+  },
+  {
+    "id": "k-0426",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "「なかま」を 漢字で 書くと どれ？",
+    "choices": [
+      "仲間",
+      "中間",
+      "体間"
+    ],
+    "answer": "仲間",
+    "hint": "いっしょに 何かを する 人たちの ことだよ。"
+  },
+  {
+    "id": "k-0427",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "「はたらく」を 漢字で 書くと どれ？",
+    "choices": [
+      "働く",
+      "動く",
+      "重く"
+    ],
+    "answer": "働く",
+    "hint": "仕事を する ことだよ。「うごく」とは ちがう 漢字だよ。"
+  },
+  {
+    "id": "k-0428",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "「せつめい」を 漢字で 書くと どれ？",
+    "choices": [
+      "説明",
+      "話明",
+      "読明"
+    ],
+    "answer": "説明",
+    "hint": "ごんべんの 漢字だよ。右がわの 形に 注意しよう。"
+  },
+  {
+    "id": "k-0429",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 1,
+    "grade": 4,
+    "question": "「りょうり」を 漢字で 書くと どれ？",
+    "choices": [
+      "料理",
+      "科理",
+      "量理"
+    ],
+    "answer": "料理",
+    "hint": "米へんの 漢字だよ。"
+  },
+  {
+    "id": "k-0430",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "「かんさつ」を 漢字で 書くと どれ？",
+    "choices": [
+      "観察",
+      "関察",
+      "観札"
+    ],
+    "answer": "観察",
+    "hint": "よく 見る ことだよ。「見」が 入って いる 漢字を さがそう。"
+  },
+  {
+    "id": "k-0431",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "「ねがう」を 漢字で 書くと どれ？",
+    "choices": [
+      "願う",
+      "頭う",
+      "顔う"
+    ],
+    "answer": "願う",
+    "hint": "右がわは どれも 同じ 形だよ。左がわに 注意しよう。"
+  },
+  {
+    "id": "k-0432",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "「きろく」を 漢字で 書くと どれ？",
+    "choices": [
+      "記録",
+      "記緑",
+      "起録"
+    ],
+    "answer": "記録",
+    "hint": "「ろく」は 金へんの 漢字だよ。"
+  },
+  {
+    "id": "k-0433",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "「せいこう」を 漢字で 書くと どれ？",
+    "choices": [
+      "成功",
+      "生功",
+      "正功"
+    ],
+    "answer": "成功",
+    "hint": "「せい」は「かんせい（完せい）」の「せい」と 同じ 漢字だよ。"
+  },
+  {
+    "id": "k-0434",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "「まんぞく」を 漢字で 書くと どれ？",
+    "choices": [
+      "満足",
+      "万足",
+      "満速"
+    ],
+    "answer": "満足",
+    "hint": "「まん」は さんずいの 漢字だよ。"
+  },
+  {
+    "id": "k-0435",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 2,
+    "grade": 4,
+    "question": "「つづく」を 漢字で 書くと どれ？",
+    "choices": [
+      "続く",
+      "読く",
+      "緑く"
+    ],
+    "answer": "続く",
+    "hint": "いとへんの 漢字だよ。"
+  },
+  {
+    "id": "k-0436",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "「わかれる」を 漢字で 書くと どれ？",
+    "choices": [
+      "別れる",
+      "列れる",
+      "例れる"
+    ],
+    "answer": "別れる",
+    "hint": "右がわは りっとう（刀の なかま）だよ。"
+  },
+  {
+    "id": "k-0437",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "「えいよう」を 漢字で 書くと どれ？",
+    "choices": [
+      "栄養",
+      "英養",
+      "栄要"
+    ],
+    "answer": "栄養",
+    "hint": "「えい」は 木が 入った 漢字だよ。"
+  },
+  {
+    "id": "k-0438",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "「かくち」を 漢字で 書くと どれ？",
+    "choices": [
+      "各地",
+      "名地",
+      "客地"
+    ],
+    "answer": "各地",
+    "hint": "「それぞれの 場所」と いう いみ だよ。"
+  },
+  {
+    "id": "k-0439",
+    "status": "published",
+    "mode": "kid",
+    "subject": "こくご",
+    "domain": "漢字の書き",
+    "unit": "4年の漢字",
+    "tags": [
+      "かき"
+    ],
+    "difficulty": 3,
+    "grade": 4,
+    "question": "「くんれん」を 漢字で 書くと どれ？",
+    "choices": [
+      "訓練",
+      "順練",
+      "訓連"
+    ],
+    "answer": "訓練",
+    "hint": "「れん」は いとへんの 漢字だよ。"
+  }
+]

@@ -74,10 +74,12 @@ export const FEVER_ATTACK = 1.5;
 
 /**
  * 問題の「つよさ」1〜9。むずかしい問題ほど大きなダメージになる。
- * kid：学年とステップ（1年ステップ1 = 1 … 3年ステップ3 = 9）。adult：むずかしさ 1〜3 を 2・4・6 に。
+ * kid：学年とステップ（1年ステップ1 = 1 … 3年ステップ3 = 9）。4年より上も 9 まで
+ * （モンスターの HP は学年で変わらないので、上の学年で 一撃に ならないように）。adult：むずかしさ 1〜3 を 2・4・6 に。
  */
+export const KID_POWER_MAX = 9;
 export function powerOf(q: Pick<Question, "mode" | "difficulty" | "grade">): number {
-  if (q.mode === "kid") return ((q.grade ?? 1) - 1) * 3 + q.difficulty;
+  if (q.mode === "kid") return Math.min(KID_POWER_MAX, ((q.grade ?? 1) - 1) * 3 + q.difficulty);
   return q.difficulty * 2;
 }
 
