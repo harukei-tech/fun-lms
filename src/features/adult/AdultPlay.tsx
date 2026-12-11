@@ -11,7 +11,7 @@ import { SoundToggle } from "../fx/SoundToggle";
 import { AdultFeedback, ADULT_OSHII, ADULT_PRAISE, pick } from "./AdultFeedback";
 import { AdultResult, type Answer } from "./AdultResult";
 import { useBattle } from "../adventure/useBattle";
-import { BattlePanel } from "../adventure/BattlePanel";
+import { BattleStage } from "../adventure/BattleStage";
 import { useAdultData } from "./useAdultData";
 import { FEVER_AT, isFever } from "../../engine/growth";
 import { domainIcon } from "../home/domainIcons";
@@ -171,7 +171,7 @@ function AdultSession({ params, onAgain }: { params: URLSearchParams; onAgain: (
         <Link to="/adult" className="back-link">← 中断</Link>
         <SoundToggle mode="adult" />
       </div>
-      <BattlePanel mode="adult" dungeon={battle.dungeon} state={battle.state} fx={battle.fx} turn={index} log={battle.log} />
+      <BattleStage mode="adult" dungeon={battle.dungeon} state={battle.state} fx={battle.fx} turn={index} log={battle.log} fever={isFever(combo)} />
       <FeverGauge mode="adult" combo={combo} />
       {stamp && <Stamp key={stamp.id} mode="adult" info={stamp} />}
       <QuestionCard

@@ -2,8 +2,11 @@ import { lapHp, lastBoss, runGoal, type AdventureState, type Dungeon, type Treas
 import type { Mode } from "../../schema/question";
 import { loadAdventure } from "../../storage/adventure";
 import { DUNGEONS } from "./dungeons";
-import { floorLabel } from "./BattlePanel";
 import type { BattleLog } from "./useBattle";
+
+export function floorLabel(mode: Mode, floor: number, total: number) {
+  return mode === "kid" ? `ちか ${floor + 1}かい / ${total}` : `B${floor + 1}F / ${total}`;
+}
 
 export const RARITY_LABEL = { N: "ノーマル", R: "レア", SR: "スーパーレア" } as const;
 

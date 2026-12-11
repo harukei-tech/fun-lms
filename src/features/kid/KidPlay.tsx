@@ -13,7 +13,7 @@ import { isComboMilestone } from "../fx/Combo";
 import { kidDomainLabel, kidLevels, kidPool, kidSubjectName } from "./kidData";
 import { KidResult } from "./KidResult";
 import { useBattle } from "../adventure/useBattle";
-import { BattlePanel } from "../adventure/BattlePanel";
+import { BattleStage } from "../adventure/BattleStage";
 import { domainIcon } from "../home/domainIcons";
 import { FeverAura, FeverGauge, FeverIntro, QuestionBanner, scrollIntoViewRef, Stamp, useScrollTopOn, type StampInfo, type StepResult } from "../play/PlayParts";
 
@@ -224,7 +224,7 @@ export function KidPlay() {
         <Link to="/kid" className="back-link">← やめる</Link>
         <SoundToggle />
       </div>
-      <BattlePanel mode="kid" dungeon={battle.dungeon} state={battle.state} fx={battle.fx} turn={index} log={battle.log} />
+      <BattleStage mode="kid" dungeon={battle.dungeon} state={battle.state} fx={battle.fx} turn={index} log={battle.log} fever={isFever(combo)} />
       <FeverGauge mode="kid" combo={combo} />
       {stamp && <Stamp key={stamp.id} mode="kid" info={stamp} />}
 
